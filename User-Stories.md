@@ -59,9 +59,9 @@ Apres validation, un pop-up de confirmation s'affiche et l'utilisateur est redir
 - US05 : En tant qu'utilisateur, je souhaite avoir un bouton demande, afin d'accéder à une page de création de demande d'aide.
 - US06 : En tant qu'utilisateur, je souhaite avoir un formulaire de demande d'aide, afin de faire une demande d'aide avec les informations suivantes : nom de la tâche, description détaillée(optionnelle), domaines d'aide, remunération et lieu(code postal).<br>
 Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer :
-	- dans 3 champ texte, le nom de la tâche, une éventuelle description de la tâche ou autres informations, le code postal.
-	- une liste avec des boutons radios des différents domaines(bricolage, courses, tâches ménagères, jardinerie et transport).
-	- une liste déroulante pour la rémunération avec comme choix : oui ou non.
+- dans 3 champ texte, le nom de la tâche, une éventuelle description de la tâche ou autres informations, le code postal.
+- une liste avec des boutons radios des différents domaines(bricolage, courses, tâches ménagères, jardinerie et transport).
+- une liste déroulante pour la rémunération avec comme choix : oui ou non.
 	(GORTZ Gaëtan)
 
 - US07 : En tant qu'utilisateur, je souhaite avoir une liste de toutes les demandes soumises, afin de choisir quel demande répond à mes envies.
@@ -69,9 +69,9 @@ Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer :
 - US09 : En tant qu'utilisateur, je souhaite avoir un bouton sur la page d'informations supplémentaires, afin de signaler l'acceptation de la demande.
 - US10 : En tant qu'utilisateur, je souhaite avoir un filtre, afin de trier les demandes en fonction de mes envies(rémunération, domaine de tâche et localité).<br>
 Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
-		- La première liste sera pour la remunération, il y aura 3 options : oui, non ou quelconque.
-		- La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
-		- La troisième liste sera pour la localisation, il y aura les différentes provinces.
+- La première liste sera pour la remunération, il y aura 3 options : oui, non ou quelconque.
+- La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
+- La troisième liste sera pour la localisation, il y aura les différentes provinces.
 	(LUK Brian)
 	
 - US11 : En tant qu'utilisateur, je souhaite avoir un chat écrit dans l'application, afin de pouvoir communiquer avec l'aidant/demandeur.
