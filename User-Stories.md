@@ -46,19 +46,19 @@ Notre application a pour but premier de palier aux difficultés rencontrées par
 - US01 : En tant qu'utilisateur, je souhaite avoir sur l'accueil un bouton d'inscription, afin d'accéder à la page d'inscription.
 - US02 : En tant qu'utilisateur, je souhaite avoir sur l'accueil un bouton de connection, afin d'acceder à la page de connection.
 - US03 : En tant qu'utilisateur, je souhaite avoir un formulaire d'inscription, afin de créer un profil avec les informations suivantes : nom, prénom, mail, téléphone, mot de passe et une confirmation du mot de passe.<br>
-Pour cette userstory, l'idée est de permettre à l'utilisateur de créer un compte qui contiendraient les informations ci-dessus, une fois valider, un pop-up de confirmation de création s'affiche, aprés cela, l'utilisateur retourne à la page d'accueil pour se connecter à son compte.
+  Pour cette userstory, l'idée est de permettre à l'utilisateur de créer un compte qui contiendraient les informations ci-dessus, une fois valider, un pop-up de confirmation de création s'affiche, aprés cela, l'utilisateur retourne à la page d'accueil pour se connecter à son compte.
 	(TEMMERMAN François)
 	
 - US?? : En tant qu'utilisateur, je souhaite avoir un bouton permettant d'accéder à ma page de profil, afin d'avoir accés à mes données personnelles.
 - US?? : En tant qu'utilisateur, je souhaite pouvoir modifier ma page de profil, afin de remplir les informations complémentaires/optionnelles et remplacer une information plus valide.
 - US04 : En tant qu'utilisateur, je souhaite avoir un formulaire de connection, afin d'accéder à ma page de profil grâce aux informations suivantes : mail et mot de passe.<br>
-Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer dans un champ texte, leur mail et un champ texte, leur mot de passe, afin de se connecter au compte correspondant à ces informations.<br>
-Apres validation, un pop-up de confirmation s'affiche et l'utilisateur est redirigé vers la page de son profil.
+  Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer dans un champ texte, leur mail et un champ texte, leur mot de passe, afin de se connecter au compte correspondant à ces informations.<br>
+  Apres validation, un pop-up de confirmation s'affiche et l'utilisateur est redirigé vers la page de son profil.
 	(MAGNES Simon)
 
 - US05 : En tant qu'utilisateur, je souhaite avoir un bouton demande, afin d'accéder à une page de création de demande d'aide.
 - US06 : En tant qu'utilisateur, je souhaite avoir un formulaire de demande d'aide, afin de faire une demande d'aide avec les informations suivantes : nom de la tâche, description détaillée(optionnelle), domaines d'aide, remunération et lieu(code postal).<br>
-Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer :
+  Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer :
   - dans 3 champ texte, le nom de la tâche, une éventuelle description de la tâche ou autres informations, le code postal.
   - une liste avec des boutons radios des différents domaines(bricolage, courses, tâches ménagères, jardinerie et transport).
   - une liste déroulante pour la rémunération avec comme choix : oui ou non.
@@ -68,7 +68,7 @@ Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer :
 - US08 : En tant qu'utilisateur, je souhaite avoir cliquer sur les différents demandes, afin d'obtenir les informations supplémentaires de la demande(description et lieu).
 - US09 : En tant qu'utilisateur, je souhaite avoir un bouton sur la page d'informations supplémentaires, afin de signaler l'acceptation de la demande.
 - US10 : En tant qu'utilisateur, je souhaite avoir un filtre, afin de trier les demandes en fonction de mes envies(rémunération, domaine de tâche et localité).<br>
-Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
+  Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
   - La première liste sera pour la remunération, il y aura 3 options : oui, non ou quelconque.
   - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
   - La troisième liste sera pour la localisation, il y aura les différentes provinces.
@@ -78,14 +78,14 @@ Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes
 - US12 : En tant qu'utilisateur, je souhaite avoir la possibilité d'appeler via l'application l'aidant/demandeur, afin de pouvoir communiquer oralement sans échange de numéro de téléphone.
 - US?? : En tant qu'utilisateur, je souhaite avoir un moyen d'obtenir un lieu de rendez-vous avec son accord, afin de savoir où me rendre.
 - US15 : En tant qu'utilisateur, je souhaite avoir un système GPS dans l'application, afin de me guider au lieu de rendez-vous.<br>
-Pour cette userstory, l'idée est de mettre à disposition pour l'aidant un système de GPS le guidant de sa position jusqu'à l'addresse de rendez-vous.
+  Pour cette userstory, l'idée est de mettre à disposition pour l'aidant un système de GPS le guidant de sa position jusqu'à l'addresse de rendez-vous.
 	(DE COCK Maxime)
 
 - US13 : En tant qu'utilisateur, je souhaite avoir un système de notation à la fin de la requête, afin de noter la prestation de l'aidant.
 (En tant qu'utilisateur, je souhaite avoir un bouton de signalisation sur la page de profil d'utilisateur) // à voir
 - US14 : En tant qu'utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte innaproprié.<br>
-Pour cette userstory, l'idée est de permettre à l'utilisateur d'envoyé un signalement aux administrateurs avec une description de la raison du signalement.<br>
-Cela permettra aux administrateurs de bannir/bloquer l'utilisateur si celui obtient un nombre conséquent de signalement.
+  Pour cette userstory, l'idée est de permettre à l'utilisateur d'envoyé un signalement aux administrateurs avec une description de la raison du signalement.<br>
+  Cela permettra aux administrateurs de bannir/bloquer l'utilisateur si celui obtient un nombre conséquent de signalement.
 	(NAMUROIS Thomas)
 	
 - US?? : En tant qu'utilisateur, je souhaite avoir un pop-up lors de la signalisation, afin de décrire l'acte abusive ou/et comportement d'un utilisateur.
