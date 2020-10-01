@@ -1,15 +1,5 @@
 # Titre : NeedHelp?
 
-# Description :
-	
-Certaines personnes se retrouvent souvent confrontés à des difficultés dans leurs tâches du quotidien à cause d'un accident ou d'un handicap. Nous pouvons citer comme exemples, les déplacements liés aux courses et rendez-vous médicaux, les différents travaux d’entretien du domicile, aides ménagères, ...etc.
-
-Notre application a pour but premier de palier aux difficultés rencontrées par ces personnes en leurs permettant de demander une aide. Nous aurions donc sur cette application mobile et web, deux profils :
-
-- Le demandeur : s’inscrit sur l’application en tant que demandeur d'aide, en faisant cela, il a la possibilité d'appeler à tout moment une aide extérieur (pour une tâche ou un déplacement) sous forme d'annonce que tout les aidants reçevront dans les alentours.
-
-- L’aidant : s’inscrit sur l’application en tant que personne valide. De ce fait, il peut recevoir une notification indiquant que quelqu’un a besoin d’aide dans les alentours.
-
 # Besoins :
 
 ## 1. Accueil
