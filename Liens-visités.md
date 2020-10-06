@@ -16,6 +16,13 @@
 # Sécurité
 
 
+# API
+- https://openclassrooms.com/fr/courses/3306901-creez-des-pages-web-interactives-avec-javascript/3722361-utilisez-des-api-web
+- https://happycoding.io/tutorials/java-server/rest-api
+-
+
+
+
 
 
 # Mockup
