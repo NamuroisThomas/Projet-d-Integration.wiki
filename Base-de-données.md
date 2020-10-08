@@ -4,10 +4,10 @@
 
 # Explications du diagramme
 La table _utilisateurs_, elle contient tous les utilisateurs qui se sont inscrits sur l'application. Dans cette table, nous retrouvons : 
-- _idUtilisateur_ : 
-- _nomUtilisateur_ : 
-- _prenomUtilisateur_ : 
-- _mailUtilisateur_ : 
+- _idUtilisateur_ : il s'agit d'un _integer_, il permet de le représenter de manière unique, il s'auto-incrémente.
+- _nomUtilisateur_ :  il s'agit d'un _string_, c'est le nom de l'utilisateur.
+- _prenomUtilisateur_ : il s'agit d'un _string_, c'est le prénom de l'utilisateur.
+- _mailUtilisateur_ : il s'agit de l'adresse mail de l'utilisateur, elle sert à identifier l'utilisateur lors de la connexion.
 - _telUtilisateur_ : 
 - _mdpUtilisateur_ : 
 - _idStatus_ : 
