@@ -24,7 +24,13 @@
 - https://medium.com/@AnkitMaheshwariIn/call-rest-api-web-services-using-angular-and-rxjs-4f00e833a65
 - https://medium.com/javascript-in-plain-english/create-rest-api-web-services-using-node-js-and-express-js-with-crud-operations-ff790d6ae030
 
-
+# Intégration continue
+- https://www.jenkins.io/
+- https://fr.wikipedia.org/wiki/Jenkins_(logiciel)
+- https://www.lemagit.fr/conseil/Bien-comprendre-les-bases-de-Jenkins
+- https://jenkins-le-guide-complet.github.io/html/sect-first-steps-starting.html
+- https://linuxize.com/post/how-to-install-jenkins-on-ubuntu-18-04/
+- https://www.jenkins.io/doc/book/system-administration/viewing-logs/
 
 
 
