@@ -31,6 +31,13 @@
 - https://jenkins-le-guide-complet.github.io/html/sect-first-steps-starting.html
 - https://linuxize.com/post/how-to-install-jenkins-on-ubuntu-18-04/
 - https://www.jenkins.io/doc/book/system-administration/viewing-logs/
+- https://learning.postman.com/docs/running-collections/using-newman-cli/integration-with-jenkins/
+- https://blog.postman.com/how-to-write-powerful-automated-api-tests-with-postman-newman-and-jenkins/
+- https://www.freecodecamp.org/news/steps-you-should-take-to-build-a-healthy-angular-project-84eea6608d5f/
+- https://medium.com/aubergine-solutions/continuous-integration-for-angular-with-angular-cli-jenkins-phantomjs-34a870fa096f
+- https://medium.com/@ravivalecha30/continuous-integration-and-deployment-of-angular-application-using-jenkins-on-aws-ec2-19de3e3c7f3b
+- 
+
 
 
 
