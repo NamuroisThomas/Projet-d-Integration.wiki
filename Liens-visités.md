@@ -23,6 +23,12 @@
 - https://angular.io/guide/http
 - https://medium.com/@AnkitMaheshwariIn/call-rest-api-web-services-using-angular-and-rxjs-4f00e833a65
 - https://medium.com/javascript-in-plain-english/create-rest-api-web-services-using-node-js-and-express-js-with-crud-operations-ff790d6ae030
+- https://juristr.com/blog/2016/11/configure-proxy-api-angular-cli/
+- https://levelup.gitconnected.com/fixing-cors-errors-with-angular-cli-proxy-e5e0ef143f85
+- https://www.youtube.com/watch?v=3JflsnMN3GQ&ab_channel=phpstepbystep
+- https://tutorialedge.net/javascript/angularjs/interacting-with-apis-using-http-angularjs/
+- 
+- 
 
 # Intégration continue
 - https://www.jenkins.io/
