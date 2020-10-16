@@ -1,5 +1,6 @@
 # 62.210.130.145:3000
 
+-----------
 ## API GET
 -----------
 
@@ -25,6 +26,7 @@ obtention d'une demande sur base de son id dans la table demande
 
 obtention de toutes les données d'un utilisateur sur base du mail, permet aussi de voir si le mail à déjà été encodé dans la base de donnée 
 
+-----------
 ## API POST
 ------------
 
@@ -47,6 +49,7 @@ dans le cadre du projet cela nous permettra d'envoyer à la base de données le 
 dans le cadre du projet cela nous permettra de mettre un avertissement à un utilisateur en fonction de son mail
 --> cet avertissement 
 
+-------------
 ## API DELETE
 -------------
 
