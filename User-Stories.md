@@ -51,8 +51,9 @@
   Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer :
   - dans 3 champ texte, le nom de la tâche, une éventuelle description de la tâche ou autres informations, le code postal.
   - une liste avec des boutons radios des différents domaines(bricolage, courses, tâches ménagères, jardinerie et transport).
-  - une liste déroulante pour la rémunération avec comme choix : oui ou non.
-	**(GORTZ Gaëtan)**
+  - une liste déroulante pour la rémunération avec comme choix : oui ou non.<br><br>
+Il y aura un bouton "valider" qui validera nos choix et enverra via une API post les demandes dans la base de donnée. Si cela a fonctionné, une fenêtre alerte sera affiché avec comme message "demande envoyé", sinon un message de l'erreur s'affichera à la place. Une fois le message alerte affiché, la page se rafraîchit et l'utilisateur pourra renvoyer une demande s'il le souhaite.
+	**(LUK Brian)**
 
 - US07 : En tant qu'utilisateur, je souhaite avoir une liste de toutes les demandes soumises, afin de choisir quel demande répond à mes envies.
 - US08 : En tant qu'utilisateur, je souhaite avoir cliquer sur les différents demandes, afin d'obtenir les informations supplémentaires de la demande(description et lieu).
@@ -61,9 +62,8 @@
   Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
   - La première liste sera pour la rémunération, il y aura 3 options : oui, non ou quelconque.
   - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
-  - La troisième liste sera pour la localisation, il y aura les différentes provinces.<br>
-Il y aura un bouton "valider" qui validera nos choix et enverra via une API post les demandes dans la base de donnée. Si cela a fonctionné, une fenêtre alerte sera affiché avec comme message "demande envoyé", sinon un message de l'erreur s'affichera à la place. Une fois le message alerte affiché, la page se rafraîchit et l'utilisateur pourra renvoyer une demande s'il le souhaite.
-	**(LUK Brian)**
+  - La troisième liste sera pour la localisation, il y aura les différentes provinces.
+	**(GORTZ Gaëtan)**
 	
 - US11 : En tant qu'utilisateur, je souhaite avoir un chat écrit dans l'application, afin de pouvoir communiquer avec l'aidant/demandeur.
 - US12 : En tant qu'utilisateur, je souhaite avoir la possibilité d'appeler via l'application l'aidant/demandeur, afin de pouvoir communiquer oralement sans échange de numéro de téléphone.
