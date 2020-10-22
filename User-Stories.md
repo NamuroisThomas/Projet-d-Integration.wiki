@@ -53,7 +53,7 @@ Une fois connecté, la page connexion sera remplacé, un bouton "se déconnecter
   - dans 3 champ texte, le nom de la tâche, une éventuelle description de la tâche ou autres informations, le code postal.
   - une liste avec des boutons radios des différents domaines(bricolage, courses, tâches ménagères, jardinerie et transport).
   - une liste déroulante pour la rémunération avec comme choix : oui ou non.<br><br>
-Il y aura un bouton "valider" qui validera nos choix et enverra via une API post les demandes dans la base de donnée. Si cela a fonctionné, une fenêtre alerte sera affiché avec comme message "demande envoyé", sinon un message de l'erreur s'affichera à la place. Une fois le message alerte affiché, la page se rafraîchit et l'utilisateur pourra renvoyer une demande s'il le souhaite.
+Il y aura un bouton "valider" qui validera nos choix et enverra via une API POST les demandes dans la base de donnée. Si cela a fonctionné, une fenêtre alerte sera affiché avec comme message "demande envoyé", sinon un message de l'erreur s'affichera à la place. Une fois le message alerte affiché, la page se rafraîchit et l'utilisateur pourra renvoyer une demande s'il le souhaite.
 	**(LUK Brian)**
 
 - US07 : En tant qu'utilisateur, je souhaite avoir une liste de toutes les demandes soumises, afin de choisir quel demande répond à mes envies.
