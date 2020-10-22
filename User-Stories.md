@@ -36,7 +36,7 @@
 - US01 : En tant qu'utilisateur, je souhaite avoir sur l'accueil un bouton d'inscription, afin d'accéder à la page d'inscription.
 - US02 : En tant qu'utilisateur, je souhaite avoir sur l'accueil un bouton de connection, afin d'acceder à la page de connection.
 - US03 : En tant qu'utilisateur, je souhaite avoir un formulaire d'inscription, afin de créer un profil avec les informations suivantes : nom, prénom, mail, téléphone, mot de passe et une confirmation du mot de passe.<br>
-  Pour cette userstory, l'idée est de permettre à l'utilisateur de créer un compte qui contiendraient les informations ci-dessus, une fois valider, un pop-up de confirmation de création s'affiche, aprés cela, l'utilisateur retourne à la page d'accueil pour se connecter à son compte.
+  Pour cette userstory, l'idée est de permettre à l'utilisateur de créer un compte qui contiendraient les informations ci-dessus, une fois valider, un pop-up de confirmation de création s'affiche, si jamais l'utilisateur met des valeurs non conforme aux champs demandés (exemple: pas de @xxx.com dans email ou des lettres dans le champs numéro), un pop-up s'affiche pour indiquer les erreurs. Les données sont envoyés via une API post et stocker dans la base de données.
 	**(TEMMERMAN François)**
 	
 - US?? : En tant qu'utilisateur, je souhaite avoir un bouton permettant d'accéder à ma page de profil, afin d'avoir accés à mes données personnelles.
