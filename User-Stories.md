@@ -39,11 +39,11 @@
   Pour cette userstory, l'idée est de permettre à l'utilisateur de créer un compte qui contiendraient les informations ci-dessus, une fois valider, un pop-up de confirmation de création s'affiche, si jamais l'utilisateur met des valeurs non conforme aux champs demandés (exemple: pas de @xxx.com dans email ou des lettres dans le champs numéro), un pop-up s'affiche pour indiquer les erreurs. Les données sont envoyés via une API post et stocker dans la base de données.
 	**(TEMMERMAN François)**
 	
-- US?? : En tant qu'utilisateur, je souhaite avoir un bouton permettant d'accéder à ma page de profil, afin d'avoir accés à mes données personnelles.
+- US?? : En tant qu'utilisateur, je souhaite avoir un bouton permettant d'accéder à ma page de profil, afin d'avoir accès à mes données personnelles.
 - US?? : En tant qu'utilisateur, je souhaite pouvoir modifier ma page de profil, afin de remplir les informations complémentaires/optionnelles et remplacer une information plus valide.
-- US04 : En tant qu'utilisateur, je souhaite avoir un formulaire de connection, afin d'accéder à ma page de profil grâce aux informations suivantes : mail et mot de passe.<br>
+- US04 : En tant qu'utilisateur, je souhaite avoir un formulaire de connexion, afin d'accéder à ma page de profil grâce aux informations suivantes : mail et mot de passe.<br>
   Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer dans un champ texte, leur mail et un champ texte, leur mot de passe, afin de se connecter au compte correspondant à ces informations.<br>
-  Apres validation, un pop-up de confirmation s'affiche et l'utilisateur est redirigé vers la page de son profil.
+  Apres validation, l'utilisateur est redirigé vers une page qui confirme sa connexion. Pour ce faire, on regarde grâce à la méthode GET via l'API, si le nom d'utilisateur et le mot de passe existent et correspondent, l'utilisateur sera connecté à son compte. Si jamais les informations n'existent pas, un pop-up apparaît et indique que le nom d'utilisateur existe pas, si elle existe mais que le mot de passe corresponde pas, le pop-up affichera un message pour indiquer que l'utilisateur s'est trompé de mot de passe.
 	**(MAGNES Simon)**
 
 - US05 : En tant qu'utilisateur, je souhaite avoir un bouton demande, afin d'accéder à une page de création de demande d'aide.
@@ -62,7 +62,8 @@ Il y aura un bouton "valider" qui validera nos choix et enverra via une API post
   Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
   - La première liste sera pour la rémunération, il y aura 3 options : oui, non ou quelconque.
   - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
-  - La troisième liste sera pour la localisation, il y aura les différentes provinces.
+  - La troisième liste sera pour la localisation, il y aura les différentes provinces.<br><br>
+Pour ce faire, on ira chercher les informations dans l'API grâce à la méthode GET, il s'agira juste des différents statements SQL avec la méthode WHERE selon nos besoins. Une fois valider, la page se rafraîchit et la nouvelle liste apparaît.
 	**(GORTZ Gaëtan)**
 	
 - US11 : En tant qu'utilisateur, je souhaite avoir un chat écrit dans l'application, afin de pouvoir communiquer avec l'aidant/demandeur.
