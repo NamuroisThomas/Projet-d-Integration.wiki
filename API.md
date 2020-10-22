@@ -1,8 +1,17 @@
-# 62.210.130.145:3000
+# API
 
+## Méthode et pourquoi
+###### explication à faire
+api en externe (route)
+pourquoi ce genre ?
 
+## Racine de l'API
+
+la racine de notre API se trouve sur l'URL: 
+```
+http://62.210.130.145:3000/
+```  
 ## API GET
-
 
 permet d'obtenir des information venant de la base de données.
 
