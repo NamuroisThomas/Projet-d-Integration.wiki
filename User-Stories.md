@@ -61,7 +61,7 @@
   Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
   - La première liste sera pour la rémunération, il y aura 3 options : oui, non ou quelconque.
   - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
-  - La troisième liste sera pour la localisation, il y aura les différentes provinces.
+  - La troisième liste sera pour la localisation, il y aura les différentes provinces.<br>
 Il y aura un bouton "valider" qui validera nos choix et enverra via une API post les demandes dans la base de donnée. Si cela a fonctionné, une fenêtre alerte sera affiché avec comme message "demande envoyé", sinon un message de l'erreur s'affichera à la place. Une fois le message alerte affiché, la page se rafraîchit et l'utilisateur pourra renvoyer une demande s'il le souhaite.
 	**(LUK Brian)**
 	
