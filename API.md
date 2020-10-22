@@ -11,15 +11,17 @@ la racine de notre API se trouve sur l'URL:
 ``` http://62.210.130.145:3000/ ```  
 ## API GET
 
-permet d'obtenir des information venant de la base de données.
+Permet d'obtenir des information venant de la base de données.
 
 ### GET user by mail
 
-obtention du nom et du prénom de l'utilisateur sur base de son mail dans la table utilisateurs
+L'API GET user by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresse mail] ```
+Obtention du nom et du prénom de l'utilisateur sur base de son mail dans la table utilisateurs
 
 ### GET mdp by mail
 
-obtention de mot de passe de l'utilisateur sur base de son mail dans la table utilisateurs
+L'API GET mdp by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresse mail] ```
+Obtention de mot de passe de l'utilisateur sur base de son mail dans la table utilisateurs
 
 ### GET demande all
 
