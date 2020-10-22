@@ -59,9 +59,10 @@
 - US09 : En tant qu'utilisateur, je souhaite avoir un bouton sur la page d'informations supplémentaires, afin de signaler l'acceptation de la demande.
 - US10 : En tant qu'utilisateur, je souhaite avoir un filtre, afin de trier les demandes en fonction de mes envies(rémunération, domaine de tâche et localité).<br>
   Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
-  - La première liste sera pour la remunération, il y aura 3 options : oui, non ou quelconque.
+  - La première liste sera pour la rémunération, il y aura 3 options : oui, non ou quelconque.
   - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
   - La troisième liste sera pour la localisation, il y aura les différentes provinces.
+Il y aura un bouton "valider" qui validera nos choix et enverra via une API post les demandes dans la base de donnée. Si cela a fonctionné, une fenêtre alerte sera affiché avec comme message "demande envoyé", sinon un message de l'erreur s'affichera à la place. Une fois le message alerte affiché, la page se rafraîchit et l'utilisateur pourra renvoyer une demande s'il le souhaite.
 	**(LUK Brian)**
 	
 - US11 : En tant qu'utilisateur, je souhaite avoir un chat écrit dans l'application, afin de pouvoir communiquer avec l'aidant/demandeur.
