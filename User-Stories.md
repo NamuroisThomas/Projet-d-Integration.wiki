@@ -41,9 +41,10 @@
 	
 - US?? : En tant qu'utilisateur, je souhaite avoir un bouton permettant d'accéder à ma page de profil, afin d'avoir accès à mes données personnelles.
 - US?? : En tant qu'utilisateur, je souhaite pouvoir modifier ma page de profil, afin de remplir les informations complémentaires/optionnelles et remplacer une information plus valide.
-- US04 : En tant qu'utilisateur, je souhaite avoir un formulaire de connexion, afin d'accéder à ma page de profil grâce aux informations suivantes : mail et mot de passe.<br>
+- US04 : En tant qu'utilisateur, je souhaite avoir un formulaire de connexion, afin d'accéder à ma page de profil grâce aux informations suivantes : mail et mot de passe.<br><br>
   Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer dans un champ texte, leur mail et un champ texte, leur mot de passe, afin de se connecter au compte correspondant à ces informations.<br>
-  Apres validation, l'utilisateur est redirigé vers une page qui confirme sa connexion. Pour ce faire, on regarde grâce à la méthode GET via l'API, si le nom d'utilisateur et le mot de passe existent et correspondent, l'utilisateur sera connecté à son compte. Si jamais les informations n'existent pas, un pop-up apparaît et indique que le nom d'utilisateur existe pas, si elle existe mais que le mot de passe corresponde pas, le pop-up affichera un message pour indiquer que l'utilisateur s'est trompé de mot de passe.
+  Apres validation, l'utilisateur est redirigé vers une page qui confirme sa connexion. Pour ce faire, on regarde grâce à la méthode GET via l'API, si le nom d'utilisateur et le mot de passe existent et correspondent, l'utilisateur sera connecté à son compte. Si jamais les informations n'existent pas, un pop-up apparaît et indique que le nom d'utilisateur existe pas, si elle existe mais que le mot de passe corresponde pas, le pop-up affichera un message pour indiquer que l'utilisateur s'est trompé de mot de passe.<br>
+Une fois connecté, la page connexion sera remplacé, un bouton "se déconnecter" s'affichera à la place pour pouvoir se déconnecter de son compte pour plus de sécurité.
 	**(MAGNES Simon)**
 
 - US05 : En tant qu'utilisateur, je souhaite avoir un bouton demande, afin d'accéder à une page de création de demande d'aide.
