@@ -7,6 +7,13 @@
 # MySQL
 - 
 
+# PHP / Apache
+- https://askubuntu.com/questions/1025667/apache2-welcome-page-not-showing
+- https://serverfault.com/questions/175738/apache-server-not-broadcasting-to-internet
+- https://unix.stackexchange.com/questions/545629/unable-to-access-apache-webserver-from-local-home-network
+- https://www.apachelounge.com/viewtopic.php?t=7648
+- https://forum.ubuntu-fr.org/viewtopic.php?id=1171421
+- https://www.php.net/manual/fr/pdo.connections.php
 
 
 # Android Studio
