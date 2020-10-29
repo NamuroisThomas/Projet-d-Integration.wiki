@@ -15,35 +15,39 @@ Permet d'obtenir des information venant de la base de données.
 
 ### GET user by mail
 
-L'API GET user by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresseMail] ```
+L'API GET user by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[mailUtilisateur] ```
 
 Obtention du nom et du prénom de l'utilisateur sur base de son mail dans la table utilisateurs
 
 ### GET mdp by mail
 
-L'API GET mdp by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresseMail] ```
+L'API GET mdp by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[mailUtilisateur] ```
 
 Obtention de mot de passe de l'utilisateur sur base de son mail dans la table utilisateurs
 
 ### GET demande all
 
+L'API GET demande all se trouve sur l'url: ``` http://62.210.130.145:3000/demandes ```
+
 obtention d'une liste de toute les demandes 
 
 ### GET demande by id 
 
+L'API GET demande by id se trouve sur l'url: ``` http://62.210.130.145:3000/demandes?idDemande=[id] ```
+
 obtention d'une demande sur base de son id dans la table demande 
 
-### GET mail exist
+### GET mail Exist
+
+L'API GET mail Exist se trouve sur l'url: ``` http://62.210.130.145:3000/mailExist?mail=[mailUtilisateur] ```
 
 obtention de toutes les données d'un utilisateur sur base du mail, permet aussi de voir si le mail à déjà été encodé dans la base de donnée 
 
-
 ## API POST
 
-
-permet d'envoyer les donnée d'un formulaire vers la base de donnée.
-
 ### POST inscription
+
+L'API POST inscription se trouve sur l'url: ``` http://62.210.130.145:3000/mailExist?mail=[mailUtilisateur] ```
 
 dans le cadre du projet cela nous permettra d'envoyer les données du formulaire d'inscription vers la table utilisateur  
 
