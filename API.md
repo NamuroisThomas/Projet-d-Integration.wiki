@@ -15,12 +15,14 @@ Permet d'obtenir des information venant de la base de données.
 
 ### GET user by mail
 
-L'API GET user by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresse mail] ```
+L'API GET user by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresse mail] 
+```
 Obtention du nom et du prénom de l'utilisateur sur base de son mail dans la table utilisateurs
 
 ### GET mdp by mail
 
-L'API GET mdp by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresse mail] ```
+L'API GET mdp by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[adresse mail] 
+```
 Obtention de mot de passe de l'utilisateur sur base de son mail dans la table utilisateurs
 
 ### GET demande all
