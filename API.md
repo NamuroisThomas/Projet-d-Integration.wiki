@@ -11,8 +11,7 @@ la racine de notre API se trouve sur l'URL:
 ``` http://62.210.130.145:3000/ ```  
 ## API GET
 
-Permet d'obtenir des information venant de la base de données.
-
+Les requêtes GET vont permettre d'obtenir les informations stockées dans la base de données.
 ### GET user by mail
 
 L'API GET user by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[mailUtilisateur] ```
