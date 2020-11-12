@@ -3,9 +3,7 @@
 ## Racine de l'API
 
 Notre API se trouve sur notre serveur, elle est accesible via le port 3000 de celui-ci. L'URL d'accès est :  
-``` http://62.210.130.145:3000/ ```  
-ou
-``` needhelpephec.site:3000/ ```
+``` http://62.210.130.145:3000/ ```  ou  ``` needhelpephec.site:3000/ ```
 
 ## API méthodes GET
 Les requêtes GET vont permettre d'obtenir les informations stockées dans la base de données, parfois il est possible de spécifier des paramètres afin de limiter les données qui sont retournées.
