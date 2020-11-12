@@ -61,9 +61,9 @@ Il y aura un bouton "valider" qui validera nos choix et enverra via une API POST
 - US09 : En tant qu'utilisateur, je souhaite avoir un bouton sur la page d'informations supplémentaires, afin de signaler l'acceptation de la demande.
 - US10 : En tant qu'utilisateur, je souhaite avoir un filtre, afin de trier les demandes en fonction de mes envies(rémunération, domaine de tâche et localité).<br>
   Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
-  - La première liste sera pour la rémunération, il y aura 3 options : oui, non ou quelconque.
+  - La première liste sera pour la rémunération, il y aura 2 options : oui ou non.
   - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
-  - La troisième liste sera pour la localisation, il y aura les différentes provinces.<br><br>
+  - La troisième liste sera par ordre de date ou par désordre.<br><br>
 Pour ce faire, on ira chercher les informations dans l'API grâce à la méthode GET, il s'agira juste des différents statements SQL avec la méthode WHERE selon nos besoins. Une fois valider, la page se rafraîchit et la nouvelle liste apparaît.
 	**(LUK Brian)**
 	
