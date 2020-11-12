@@ -65,7 +65,7 @@ Il y aura un bouton "valider" qui validera nos choix et enverra via une API POST
   - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
   - La troisième liste sera pour la localisation, il y aura les différentes provinces.<br><br>
 Pour ce faire, on ira chercher les informations dans l'API grâce à la méthode GET, il s'agira juste des différents statements SQL avec la méthode WHERE selon nos besoins. Une fois valider, la page se rafraîchit et la nouvelle liste apparaît.
-	**(GORTZ Gaëtan)**
+	**(LUK Brian)**
 	
 - US11 : En tant qu'utilisateur, je souhaite avoir un chat écrit dans l'application, afin de pouvoir communiquer avec l'aidant/demandeur.
 - US12 : En tant qu'utilisateur, je souhaite avoir la possibilité d'appeler via l'application l'aidant/demandeur, afin de pouvoir communiquer oralement sans échange de numéro de téléphone.
