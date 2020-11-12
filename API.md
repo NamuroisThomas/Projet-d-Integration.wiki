@@ -1,21 +1,18 @@
 # API
 
-## Méthode et pourquoi
-###### explication à faire
-api en externe (route)
-pourquoi ce genre ?
-
 ## Racine de l'API
 
-la racine de notre API se trouve sur l'URL: 
+Notre API se trouve sur notre serveur, elle est accesible via le port 3000 de celui-ci. L'URL d'accès est :  
 ``` http://62.210.130.145:3000/ ```  
-## API GET
+ou
+``` needhelpephec.site:3000/ ```
 
-Les requêtes GET vont permettre d'obtenir les informations stockées dans la base de données.
+## API méthodes GET
+Les requêtes GET vont permettre d'obtenir les informations stockées dans la base de données, parfois il est possible de spécifier des paramètres afin de limiter les données qui sont retournées.
 ### GET user by mail
-
-L'API GET user by mail se trouve sur l'url: ``` http://62.210.130.145:3000/utilisateur?mail=[mailUtilisateur] ```
-
+Cette méthode permet de retourner les informations sur un utilisateur à partir de son adresse mail.
+L'URL d'accès est : ``` http://62.210.130.145:3000/utilisateur?mail=[mailUtilisateur] ```
+Le paramètre qu'il faut fournir est l'email de l'utilisateur dont on veut les informations.
 Obtention du nom et du prénom de l'utilisateur sur base de son mail dans la table utilisateurs
 
 ### GET mdp by mail
