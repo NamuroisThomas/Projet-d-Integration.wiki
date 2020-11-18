@@ -36,7 +36,7 @@
 
 En tant qu’utilisateur, je souhaite pouvoir m’inscrire, afin de pouvoir me créer un compte et d'accéder aux fonctionnalités du site web.
 
-<g>Description :</g><br>
+Description :<br>
 L’inscription devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer des informations à leur sujet.
 Par exemple : nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
 L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est déjà présent dans la base de données, l'inscription sera refusée. 
@@ -51,7 +51,7 @@ La méthode utilisé lors de l’inscription est la méthode post Inscription ve
 
 En tant qu’utilisateur, je souhaite pouvoir m’inscrire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
 
-Description : 
+Description : <br>
 L’inscription devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer des informations à leur sujet.
 Par exemple : nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
 L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est déjà présent dans la base de données, l'inscription sera refusée. 
@@ -64,7 +64,7 @@ La méthode utilisé lors de l’inscription est la méthode post Inscription ve
 
 En tant qu’utilisateur, je souhaite pouvoir me connecter au site web, afin d’avoir accès à mon compte et de pouvoir commencer à utiliser le site.
 
-Description : 
+Description : <br>
 La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
 Si l’un des champs n’est pas complet, le bouton de connexion n’est pas cliquable.
 Si l’adresse mail n’est pas connue, le site affiche un pop-up avec l’information « mail inexistant vous devez créer un compte. ». 
@@ -77,7 +77,7 @@ La méthode utilisé lors de la connexion est la méthode GET mailExist de venan
 
 En tant qu’utilisateur, je souhaite pouvoir me connecter à l’application mobile, afin d’avoir accès à mon compte et de pouvoir commencer à utiliser le site.
 
-Description : 
+Description : <br>
 La connexion devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
 Si l’un des champs n’est pas complet, le bouton de connexion est cliquable, mais un message d’erreur apparaîtra « saisie incorrect ».
 Si l’adresse mail n’est pas connue, l’application affiche un message avec l’information « mail inconnu ». 
@@ -90,7 +90,7 @@ La méthode utilisé lors de la connexion est la méthode GET mailExist de venan
 
 En tant qu’utilisateur, je souhaite pouvoir formuler une demande, afin de recevoir l’aide d’une personne utilisant le site web. 
 
-Description : 
+Description : <br>
 La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 Si l’un des champs n’est pas rempli, le bouton n’est pas cliquable. 
 Lors de l’envoi aucun pop-up, la tâche est envoyée directement dans la base de données.
@@ -102,7 +102,7 @@ La méthode utilisée pour l’inscription des demandes est la méthode POST dem
 
 En tant qu’utilisateur, je souhaite pouvoir formuler une demande, afin de recevoir l’aide d’une personne utilisant l’application. 
 
-Description : 
+Description : <br>
 La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 
 La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : titre de la demande, description de la demande, catégorie et code postal.
@@ -111,7 +111,7 @@ La méthode utilisée pour l’inscription des demandes est la méthode POST dem
 
 En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
 
-Description :
+Description : <br>
 L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client. 
 Cet affichage doit se faire sous la forme de liste affichant titre, catégorie, date ainsi qu’un bouton pour accéder au détail.
 
@@ -121,7 +121,7 @@ Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET d
 
 En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
 
-Description :
+Description : <br>
 Lors de l’affichage de la liste des demandes d’aide, un bouton détail présent dans chaque demande est cliquable pour réunir plus d’information sur la demande.
 Ce bouton mène vers une page contenant toutes les informations de la demande, ainsi que des informations sur l’utilisateur (nom, prénom). 
 Un bouton permettant de retourner sur la liste des demandes est présent sur la page afin de faciliter le la navigation de l’utilisateur.
@@ -132,7 +132,7 @@ La méthode utilisée pour l’affichage des détails est la méthode GET demand
 
 En tant qu’utilisateur, je souhaite pouvoir trier les demandes d’aide, afin de pouvoir plus facilement choisir parmi les demandes celles que je peux accomplir. 
 
-Description :
+Description : <br>
 Ce tri doit se faire sous plusieurs critères soit par catégorie de demande, soit la compensation ou non de la tâche, soit par date (croissant ou décroissant) d’inscription de la tâche.  
 
 La méthode utilisée pour le tri est la méthode GET demande (avec ou sans paramètre) venant de l’API. Cette méthode renvoi toutes les demandes trier dans l’ordre d’inscription de la tâche dans la base de données lorsque l’on introduit aucun paramètre. Un tri est faisable sur les catégories, les codes postaux, les id de tache et les dates.   
@@ -142,14 +142,15 @@ La méthode utilisée pour le tri est la méthode GET demande (avec ou sans para
 
 En tant qu’utilisateur, je souhaite pouvoir modifier ma page de profil, afin de modifier mes informations ou ajouter de nouvelle information à mon sujet. 
 
-Description :
+Description : <br>
 Les utilisateurs doivent être connecté à leur compte afin de pouvoir modifier leur profil, ils pourront modifier leur information à propos de leur mot de passe, description, numéro de téléphone et adresse mail.
 
 La méthode utilisée pour l’affichage du profil est la même que pour la connexion à savoir GET mailExist qui renvoi toutes les informations de l’utilisateur en fonction de son mail.
 
 -US07 : localisation 
 En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
-Description :
+
+Description : <br>
 Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. 
 (Maxime De Cock)
 
@@ -157,21 +158,21 @@ Les utilisateurs doivent avoir accès à une information de géolocalisation et 
 
 En tant qu’utilisateur, je souhaite pouvoir conclure une demande lorsque la personne qui m’a aidé à fini la tâche, afin que cette tâche n’apparaisse dans les tâches en cours de l’utilisateur.
 
-Description :
+Description : <br>
 L’utilisateur doit-être capable de stopper la tâche qu’il a donné à un autre utilisateur lorsque celle-ci est finie. 
 
 -US09 : accepte demande
 
 En tant qu’utilisateur, je souhaite pouvoir accepter une demande formulée par un autre utilisateur, afin de commencer à aider mon prochain.
 
-Description :
+Description : <br>
 Lorsque l’utilisateur est en train de parcourir la liste de demande, l’utilisateur peut entrer dans les détails d’une demande et accepter la demande dans cette page 
 
 -US10 : signalisation 
 
 En tant qu’utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte inapproprié.
 
-Description :
+Description : <br>
 L’utilisateur doit pouvoir envoyer un signalement aux administrateurs avec une description de la raison du signalement. 
 Après coup, les administrateurs décideront de bannir ou bloquer l’utilisateur en question 
 En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé ou bloqué.
@@ -181,20 +182,21 @@ En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé 
 
 En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’un, je puisse afficher les demandes que j’ai accepté dans une liste, afin de savoir quelles tâches il me reste à accomplir.
 
-Description :
+Description : <br>
 Tout comme la liste de demande, l’utilisateur doit-être capable de voir celle(s) qu’il a acceptée(s), l’affichage sera le même que l’affichage de la liste de demande, avec l’accès à détails si l’utilisateur qui veut aider à oublier la tâche qu’il avait au préalable accepté. 
 
 -US11 : notation
 
 En tant qu’utilisateur, je souhaite pouvoir noter la personne qui m’a aidé lorsque je conclu la tâche, afin de pouvoir valoriser son travail aux autres utilisateurs.
 
-Description :
+Description : <br>
 Lorsque l’utilisateur arrête la tâche il faut qu’un pop-up ou un message apparaisse afin de pouvoir noter la personne qui l’a aidé. 
 
 -US12 : contact
 
 En tant qu’utilisateur, je souhaite avoir un page ou je pourrais contacter les administrateurs, afin de les prévenir si je rencontre un problème ou un bug. 
-Description :
+
+Description : <br>
 À la simple pression d’un bouton l’utilisateur doit pouvoir se rendre sur une page nommé « page de contact » et en rentrant des informations de type adresse mail, nom, Prénom ainsi qu’une description du problème rencontré, doit pouvoir envoyer un mail à l’équipe. 
 
 - US?? : En tant qu'utilisateur, je souhaite pouvoir bloquer un utilisateur, afin de ne plus communiquer avec celui-ci.
