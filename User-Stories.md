@@ -30,62 +30,177 @@
 - 7.4. Je dois pouvoir supprimer/bloquer un utilisateur malveillant
 - 7.5. je dois pouvoir contacter un administrateur du site en cas de problèmes ou de bugs.
 	
-
 # Userstories :
 
-- US01 : En tant qu'utilisateur, je souhaite avoir sur l'accueil un bouton d'inscription, afin d'accéder à la page d'inscription.
-- US02 : En tant qu'utilisateur, je souhaite avoir sur l'accueil un bouton de connection, afin d'acceder à la page de connection.
-- US03 : En tant qu'utilisateur, je souhaite avoir un formulaire d'inscription, afin de créer un profil avec les informations suivantes : nom, prénom, mail, téléphone, mot de passe et une confirmation du mot de passe.<br>
-  Pour cette userstory, l'idée est de permettre à l'utilisateur de créer un compte qui contiendraient les informations ci-dessus, une fois valider, un pop-up de confirmation de création s'affiche, si jamais l'utilisateur met des valeurs non conforme aux champs demandés (exemple: pas de @xxx.com dans email ou des lettres dans le champs numéro), un pop-up s'affiche pour indiquer les erreurs. Les données sont envoyés via une API post et stocker dans la base de données.
-	**(TEMMERMAN François)**
-	
-- US?? : En tant qu'utilisateur, je souhaite avoir un bouton permettant d'accéder à ma page de profil, afin d'avoir accès à mes données personnelles.
-- US?? : En tant qu'utilisateur, je souhaite pouvoir modifier ma page de profil, afin de remplir les informations complémentaires/optionnelles et remplacer une information plus valide.
-- US04 : En tant qu'utilisateur, je souhaite avoir un formulaire de connexion, afin d'accéder à ma page de profil grâce aux informations suivantes : mail et mot de passe.<br><br>
-  Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer dans un champ texte, leur mail et un champ texte, leur mot de passe, afin de se connecter au compte correspondant à ces informations.<br>
-  Apres validation, l'utilisateur est redirigé vers une page qui confirme sa connexion. Pour ce faire, on regarde grâce à la méthode GET via l'API, si le nom d'utilisateur et le mot de passe existent et correspondent, l'utilisateur sera connecté à son compte. Si jamais les informations n'existent pas, un pop-up apparaît et indique que le nom d'utilisateur existe pas, si elle existe mais que le mot de passe corresponde pas, le pop-up affichera un message pour indiquer que l'utilisateur s'est trompé de mot de passe.<br>
-Une fois connecté, la page connexion sera remplacé, un bouton "se déconnecter" s'affichera à la place pour pouvoir se déconnecter de son compte pour plus de sécurité.
-	**(MAGNES Simon)**
+-US01 : inscription (web)
 
-- US05 : En tant qu'utilisateur, je souhaite avoir un bouton demande, afin d'accéder à une page de création de demande d'aide.
-- US06 : En tant qu'utilisateur, je souhaite avoir un formulaire de demande d'aide, afin de faire une demande d'aide avec les informations suivantes : nom de la tâche, description détaillée(optionnelle), domaines d'aide, remunération et lieu(code postal).<br>
-  Pour cette userstory, l'idée est de permettre à l'utilisateur de insérer :
-  - dans 3 champ texte, le nom de la tâche, une éventuelle description de la tâche ou autres informations, le code postal.
-  - une liste avec des boutons radios des différents domaines(bricolage, courses, tâches ménagères, jardinerie et transport).
-  - une liste déroulante pour la rémunération avec comme choix : oui ou non.<br><br>
-Il y aura un bouton "valider" qui validera nos choix et enverra via une API POST les demandes dans la base de donnée. Si cela a fonctionné, une fenêtre alerte sera affiché avec comme message "demande envoyé", sinon un message de l'erreur s'affichera à la place. Une fois le message alerte affiché, la page se rafraîchit et l'utilisateur pourra renvoyer une demande s'il le souhaite.
-	**(GORZ Gaëtan)**
+En tant qu’utilisateur, je souhaite pouvoir m’inscrire, afin de pouvoir me créer un compte et d'accéder aux fonctionnalités du site web.
 
-- US07 : En tant qu'utilisateur, je souhaite avoir une liste de toutes les demandes soumises, afin de choisir quel demande répond à mes envies.
-- US08 : En tant qu'utilisateur, je souhaite avoir cliquer sur les différents demandes, afin d'obtenir les informations supplémentaires de la demande(description et lieu).
-- US09 : En tant qu'utilisateur, je souhaite avoir un bouton sur la page d'informations supplémentaires, afin de signaler l'acceptation de la demande.
-- US10 : En tant qu'utilisateur, je souhaite avoir un filtre, afin de trier les demandes en fonction de mes envies(rémunération, domaine de tâche et localité).<br>
-  Pour cette userstory, l'idée est de mettre à disposition 3 listes déroulantes :
-  - La première liste sera pour la rémunération, il y aura 2 options : oui ou non.
-  - La deuxième liste sera pour les différents domaines de tâche : bricolage, courses, tâches ménagères, jardinerie et transport.
-  - La troisième liste sera par ordre de date ou par désordre.<br><br>
-Pour ce faire, on ira chercher les informations dans l'API grâce à la méthode GET, il s'agira juste des différents statements SQL avec la méthode WHERE selon nos besoins. Une fois valider, la page se rafraîchit et la nouvelle liste apparaît.
-	**(LUK Brian)**
-	
-- US11 : En tant qu'utilisateur, je souhaite avoir un chat écrit dans l'application, afin de pouvoir communiquer avec l'aidant/demandeur.
-- US12 : En tant qu'utilisateur, je souhaite avoir la possibilité d'appeler via l'application l'aidant/demandeur, afin de pouvoir communiquer oralement sans échange de numéro de téléphone.
-- US?? : En tant qu'utilisateur, je souhaite avoir un moyen d'obtenir un lieu de rendez-vous avec son accord, afin de savoir où me rendre.
-- US15 : En tant qu'utilisateur, je souhaite avoir un système GPS dans l'application, afin de me guider au lieu de rendez-vous.<br>
-  Pour cette userstory, l'idée est de mettre à disposition pour l'aidant un système de GPS le guidant de sa position jusqu'à l'addresse de rendez-vous.
-	**(DE COCK Maxime)**
+Description : 
+L’inscription devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer des informations à leur sujet.
+Par exemple : nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
+L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est déjà présent dans la base de données, l'inscription sera refusée. 
+Si le formulaire n’est pas rempli, le bouton d’envoi n’est pas cliquable. 
+En cas de problème au niveau de la complétion du formulaire, le site web affichera un pop-up contenant un message d’erreur.
+Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
 
-- US13 : En tant qu'utilisateur, je souhaite avoir un système de notation à la fin de la requête, afin de noter la prestation de l'aidant.
-(En tant qu'utilisateur, je souhaite avoir un bouton de signalisation sur la page de profil d'utilisateur) // à voir
-- US14 : En tant qu'utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte innaproprié.<br>
-  Pour cette userstory, l'idée est de permettre à l'utilisateur d'envoyé un signalement aux administrateurs avec une description de la raison du signalement.<br>
-  Cela permettra aux administrateurs de bannir/bloquer l'utilisateur si celui obtient un nombre conséquent de signalement.
-	**(NAMUROIS Thomas)**
+La méthode utilisé lors de l’inscription est la méthode post Inscription venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : nom, prénom, téléphone, mail et mot de passe. 
+(François Temmerman). 
+
+-US01 Bis : inscription (mobile)
+
+En tant qu’utilisateur, je souhaite pouvoir m’inscrire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
+
+Description : 
+L’inscription devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer des informations à leur sujet.
+Par exemple : nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
+L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est déjà présent dans la base de données, l'inscription sera refusée. 
+Si le formulaire n’est pas rempli, le bouton d’envoi est cliquable, mais un message d’erreur « saisie incorrecte » apparaitra au-dessus du bouton. 
+En cas de problème au niveau de la complétion du formulaire, le site web affichera un message d’erreur « saisie incorrecte ».
+
+La méthode utilisé lors de l’inscription est la méthode post Inscription venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : nom, prénom, téléphone, mail et mot de passe. 
 	
-- US?? : En tant qu'utilisateur, je souhaite avoir un pop-up lors de la signalisation, afin de décrire l'acte abusive ou/et comportement d'un utilisateur.
+-US02 : connexion (web)
+
+En tant qu’utilisateur, je souhaite pouvoir me connecter au site web, afin d’avoir accès à mon compte et de pouvoir commencer à utiliser le site.
+
+Description : 
+La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
+Si l’un des champs n’est pas complet, le bouton de connexion n’est pas cliquable.
+Si l’adresse mail n’est pas connue, le site affiche un pop-up avec l’information « mail inexistant vous devez créer un compte. ». 
+Si l’adresse est correcte, mais que le mot de passe est incorrect, le site affiche un pop-up avec l’information « mot de passe incorrect. ». 
+Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi et un bouton de déconnexion apparait.  
+
+La méthode utilisé lors de la connexion est la méthode GET mailExist de venant de l’API. Cette API va rechercher toutes les informations d’un utilisateur en fonction du mail envoyé. 
+
+-US02 bis : connexion (mobile)
+
+En tant qu’utilisateur, je souhaite pouvoir me connecter à l’application mobile, afin d’avoir accès à mon compte et de pouvoir commencer à utiliser le site.
+
+Description : 
+La connexion devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
+Si l’un des champs n’est pas complet, le bouton de connexion est cliquable, mais un message d’erreur apparaîtra « saisie incorrect ».
+Si l’adresse mail n’est pas connue, l’application affiche un message avec l’information « mail inconnu ». 
+Si l’adresse est correcte, mais que le mot de passe est incorrect, l’application affiche un pop-up avec l’information « mot de passe incorrect. ».  
+
+La méthode utilisé lors de la connexion est la méthode GET mailExist de venant de l’API. Cette méthode va rechercher toutes les informations d’un utilisateur en fonction du mail envoyé
+(Simon Magnes)
+ 
+-US03 : Demande d’aide (web)
+
+En tant qu’utilisateur, je souhaite pouvoir formuler une demande, afin de recevoir l’aide d’une personne utilisant le site web. 
+
+Description : 
+La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
+Si l’un des champs n’est pas rempli, le bouton n’est pas cliquable. 
+Lors de l’envoi aucun pop-up, la tâche est envoyée directement dans la base de données.
+
+La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : titre de la demande, description de la demande, catégorie et code postal.
+(Luk Brian)
+
+-US03 Bis : demande d’aide (mobile)
+
+En tant qu’utilisateur, je souhaite pouvoir formuler une demande, afin de recevoir l’aide d’une personne utilisant l’application. 
+
+Description : 
+La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
+
+La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : titre de la demande, description de la demande, catégorie et code postal.
+
+-US04 : Liste demande d’aide
+
+En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
+
+Description :
+L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client. 
+Cet affichage doit se faire sous la forme de liste affichant titre, catégorie, date ainsi qu’un bouton pour accéder au détail.
+
+Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET demandes et GET categories venant de l’API. Ces méthodes renvoient respectivement toutes les demandes et toutes les catégories.  
+
+-US04.1 : Détail liste
+
+En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
+
+Description :
+Lors de l’affichage de la liste des demandes d’aide, un bouton détail présent dans chaque demande est cliquable pour réunir plus d’information sur la demande.
+Ce bouton mène vers une page contenant toutes les informations de la demande, ainsi que des informations sur l’utilisateur (nom, prénom). 
+Un bouton permettant de retourner sur la liste des demandes est présent sur la page afin de faciliter le la navigation de l’utilisateur.
+
+La méthode utilisée pour l’affichage des détails est la méthode GET demande by id venant de l’API. Cette méthode renvoi toutes les informations d’une demande via son id. 
+
+-US04.2 : Tri liste
+
+En tant qu’utilisateur, je souhaite pouvoir trier les demandes d’aide, afin de pouvoir plus facilement choisir parmi les demandes celles que je peux accomplir. 
+
+Description :
+Ce tri doit se faire sous plusieurs critères soit par catégorie de demande, soit la compensation ou non de la tâche, soit par date (croissant ou décroissant) d’inscription de la tâche.  
+
+La méthode utilisée pour le tri est la méthode GET demande (avec ou sans paramètre) venant de l’API. Cette méthode renvoi toutes les demandes trier dans l’ordre d’inscription de la tâche dans la base de données lorsque l’on introduit aucun paramètre. Un tri est faisable sur les catégories, les codes postaux, les id de tache et les dates.   
+(Gaëtan Gortz)
+
+-US06 : profil
+
+En tant qu’utilisateur, je souhaite pouvoir modifier ma page de profil, afin de modifier mes informations ou ajouter de nouvelle information à mon sujet. 
+
+Description :
+Les utilisateurs doivent être connecté à leur compte afin de pouvoir modifier leur profil, ils pourront modifier leur information à propos de leur mot de passe, description, numéro de téléphone et adresse mail.
+
+La méthode utilisée pour l’affichage du profil est la même que pour la connexion à savoir GET mailExist qui renvoi toutes les informations de l’utilisateur en fonction de son mail.
+
+-US07 : localisation 
+En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
+Description :
+Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. 
+(Maxime De Cock)
+
+-US08 : clôture tache
+
+En tant qu’utilisateur, je souhaite pouvoir conclure une demande lorsque la personne qui m’a aidé à fini la tâche, afin que cette tâche n’apparaisse dans les tâches en cours de l’utilisateur.
+
+Description :
+L’utilisateur doit-être capable de stopper la tâche qu’il a donné à un autre utilisateur lorsque celle-ci est finie. 
+
+-US09 : accepte demande
+
+En tant qu’utilisateur, je souhaite pouvoir accepter une demande formulée par un autre utilisateur, afin de commencer à aider mon prochain.
+
+Description :
+Lorsque l’utilisateur est en train de parcourir la liste de demande, l’utilisateur peut entrer dans les détails d’une demande et accepter la demande dans cette page 
+
+-US10 : signalisation 
+
+En tant qu’utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte inapproprié.
+
+Description :
+L’utilisateur doit pouvoir envoyer un signalement aux administrateurs avec une description de la raison du signalement. 
+Après coup, les administrateurs décideront de bannir ou bloquer l’utilisateur en question 
+En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé ou bloqué.
+(Thomas Namurois) 
+
+-US10 : demande acceptée
+
+En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’un, je puisse afficher les demandes que j’ai accepté dans une liste, afin de savoir quelles tâches il me reste à accomplir.
+
+Description :
+Tout comme la liste de demande, l’utilisateur doit-être capable de voir celle(s) qu’il a acceptée(s), l’affichage sera le même que l’affichage de la liste de demande, avec l’accès à détails si l’utilisateur qui veut aider à oublier la tâche qu’il avait au préalable accepté. 
+
+-US11 : notation
+
+En tant qu’utilisateur, je souhaite pouvoir noter la personne qui m’a aidé lorsque je conclu la tâche, afin de pouvoir valoriser son travail aux autres utilisateurs.
+
+Description :
+Lorsque l’utilisateur arrête la tâche il faut qu’un pop-up ou un message apparaisse afin de pouvoir noter la personne qui l’a aidé. 
+
+-US12 : contact
+
+En tant qu’utilisateur, je souhaite avoir un page ou je pourrais contacter les administrateurs, afin de les prévenir si je rencontre un problème ou un bug. 
+Description :
+À la simple pression d’un bouton l’utilisateur doit pouvoir se rendre sur une page nommé « page de contact » et en rentrant des informations de type adresse mail, nom, Prénom ainsi qu’une description du problème rencontré, doit pouvoir envoyer un mail à l’équipe. 
+
 - US?? : En tant qu'utilisateur, je souhaite pouvoir bloquer un utilisateur, afin de ne plus communiquer avec celui-ci.
-- US?? : (En tant qu'administrateur, je souhaite supprimer un utilisateur, afin de rendre l'application plus saine.)
-- US?? : En tant qu'utilisateur, je souhaite avoir un bouton de deconnection, afin de mieux sécuriser mon compte.
-- US?? : En tant qu'utilisateur, je souhaite avoir une page de contact, afin de conctacter le support de l'application en cas de problèmes ou de bugs.
+
+- US?? : En tant qu'utilisateur, je souhaite avoir un bouton de deconnexion, afin de mieux sécuriser mon compte.
+
 - US?? : En tant qu'utilisateur, je dois pouvoir avoir une liste de toutes les demandes acceptées en cours, afin de voir les informations des demandes à tout moment.
 
 
