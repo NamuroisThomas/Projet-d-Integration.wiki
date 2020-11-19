@@ -49,7 +49,7 @@ La méthode utilisé lors de l’inscription est la méthode post Inscription ve
 
 -US01 Bis : inscription (mobile)
 
-En tant qu’utilisateur, je souhaite pouvoir m’inscrire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
+En tant qu’utilisateur, je souhaite avoir accès à un formulaire d'inscription afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
 
 Description : <br>
 L’inscription devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer des informations à leur sujet.
