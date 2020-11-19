@@ -58,11 +58,11 @@ L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est
 Si le formulaire n’est pas rempli, le bouton d’envoi est cliquable, mais un message d’erreur « saisie incorrecte » apparaitra au-dessus du bouton. 
 En cas de problème au niveau de la complétion du formulaire, le site web affichera un message d’erreur « saisie incorrecte ».
 
-La méthode utilisé lors de l’inscription est la méthode post Inscription venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : nom, prénom, téléphone, mail et mot de passe. 
+La méthode utilisée lors de l'inscription est la récupération des informations via des classes java, ainsi que l'utilisation d'un script php afin d'envoyer directement sur la base de données.
 	
 -US02 : connexion (web)
 
-En tant qu’utilisateur, je souhaite pouvoir me connecter au site web, afin d’avoir accès à mon compte et de pouvoir commencer à utiliser le site.
+En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
 Description : <br>
 La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
@@ -75,7 +75,7 @@ La méthode utilisé lors de la connexion est la méthode GET mailExist de venan
 
 -US02 bis : connexion (mobile)
 
-En tant qu’utilisateur, je souhaite pouvoir me connecter à l’application mobile, afin d’avoir accès à mon compte et de pouvoir commencer à utiliser le site.
+En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur l'application mobile, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
 Description : <br>
 La connexion devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
