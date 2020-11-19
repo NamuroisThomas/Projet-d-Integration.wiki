@@ -136,6 +136,15 @@ Un bouton permettant de retourner sur la liste des demandes est présent sur la 
 
 La méthode utilisée pour l’affichage des détails est la méthode GET demande by id venant de l’API. Cette méthode renvoi toutes les informations d’une demande via son id. 
 
+-US04.1 Bis : Détail liste(mobile)
+
+En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
+
+Description : <br>
+Lors de l’affichage de la liste des demandes d’aide, nous voudrions rendre les demandes cliquables. Lorsqu'une demande est sélectionner, l'affichage de celle-ci s'étend afin que l'utilisateur puisse voir plus d'informations concernant la demande.
+
+Il faudra donc récupérer les informations via le script php et les traiter via les classes java adéquates pour enfin les afficher sur l'application.
+
 -US04.2 : Tri liste
 
 En tant qu’utilisateur, je souhaite pouvoir trier les demandes d’aide, afin de pouvoir plus facilement choisir parmi les demandes celles que je peux accomplir. 
