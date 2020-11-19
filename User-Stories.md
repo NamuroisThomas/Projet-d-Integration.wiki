@@ -83,12 +83,12 @@ Si l’un des champs n’est pas complet, le bouton de connexion est cliquable, 
 Si l’adresse mail n’est pas connue, l’application affiche un message avec l’information « mail inconnu ». 
 Si l’adresse est correcte, mais que le mot de passe est incorrect, l’application affiche un pop-up avec l’information « mot de passe incorrect. ».  
 
-La méthode utilisé lors de la connexion est la méthode GET mailExist de venant de l’API. Cette méthode va rechercher toutes les informations d’un utilisateur en fonction du mail envoyé
+Dans cette situation nous allons, via le script php et une classe java, comparer les informations encodés dans l'application par l'utilisateur, avec les informations présentes dans la bases de données. L'utilisateur pourra se connecter seulement si les informations qu'il a encodé correspondent à une des entrées dans la base de données.
 (Simon Magnes)
  
 -US03 : Demande d’aide (web)
 
-En tant qu’utilisateur, je souhaite pouvoir formuler une demande, afin de recevoir l’aide d’une personne utilisant le site web. 
+En tant qu’utilisateur, je souhaite pouvoir afficher une demande d'aide sur le site, afin que celle-ci soit afficher dans la liste des demandes et qu'une personne puisse l'accepter. 
 
 Description : <br>
 La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
@@ -96,17 +96,17 @@ Si l’un des champs n’est pas rempli, le bouton n’est pas cliquable.
 Lors de l’envoi aucun pop-up, la tâche est envoyée directement dans la base de données.
 
 La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : titre de la demande, description de la demande, catégorie et code postal.
-(Luk Brian)
+(Gaëtan Gortz)
 
 -US03 Bis : demande d’aide (mobile)
 
-En tant qu’utilisateur, je souhaite pouvoir formuler une demande, afin de recevoir l’aide d’une personne utilisant l’application. 
+En tant qu’utilisateur, je souhaite pouvoir afficher une demande d'aide dans l'application, afin que celle-ci soit afficher dans la liste des demandes et qu'une personne puisse l'accepter.
 
 Description : <br>
-La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
+La création d'une nouvelle demande d’aide devrait se faire à partir d’un bouton présent sur la liste des demandes, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, défraiement, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 
-La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : titre de la demande, description de la demande, catégorie et code postal.
-(Gaëtan Gortz)
+Lors de la création d'une nouvelle demande, nous récupérons et traitons les informations grâce à des class java. Pour envoyer les informations sur la base de données, nous passons par un script php;
+
 
 -US04 : Liste demande d’aide
 
@@ -117,6 +117,13 @@ L’affichage en question ne doit pas contenir toutes les demandes en une seule 
 Cet affichage doit se faire sous la forme de liste affichant titre, catégorie, date ainsi qu’un bouton pour accéder au détail.
 
 Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET demandes et GET categories venant de l’API. Ces méthodes renvoient respectivement toutes les demandes et toutes les catégories.  
+
+-US04 Bis: Liste demande d’aide(mobile)
+
+En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
+
+L'affichage en question n'affichera que certaines informations relatives aux demandes. Les utilisateurs ne verrons que le titre, la catégorie, et la date de publication de la demandes avec la possibilité d'en accepter grâce à un bouton. Il sera aussi possible de se déconnecter via un bouton et par le même système, accéder à la création d'une nouvelle demande.
+
 
 -US04.1 : Détail liste
 
