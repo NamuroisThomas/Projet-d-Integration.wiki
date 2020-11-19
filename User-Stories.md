@@ -106,7 +106,7 @@ Description : <br>
 La création d'une nouvelle demande d’aide devrait se faire à partir d’un bouton présent sur la liste des demandes, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, défraiement, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 
 Lors de la création d'une nouvelle demande, nous récupérons et traitons les informations grâce à des class java. Pour envoyer les informations sur la base de données, nous passons par un script php;
-
+(Thomas Namurois) 
 
 -US04 : Liste demande d’aide
 
@@ -193,7 +193,6 @@ Description : <br>
 L’utilisateur doit pouvoir envoyer un signalement aux administrateurs avec une description de la raison du signalement. 
 Après coup, les administrateurs décideront de bannir ou bloquer l’utilisateur en question 
 En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé ou bloqué.
-(Thomas Namurois) 
 
 -US10 : demande acceptée
 
