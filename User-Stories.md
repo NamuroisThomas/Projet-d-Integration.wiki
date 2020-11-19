@@ -122,7 +122,7 @@ Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET d
 
 En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
 
-L'affichage en question n'affichera que certaines informations relatives aux demandes. Les utilisateurs ne verrons que le titre, la catégorie, et la date de publication de la demandes avec la possibilité d'en accepter grâce à un bouton. Il sera aussi possible de se déconnecter via un bouton et par le même système, accéder à la création d'une nouvelle demande.
+L'affichage en question n'affichera que certaines informations relatives aux demandes. Les utilisateurs ne verrons que le titre, la catégorie, et la date de publication de la demandes avec la possibilité d'en accepter grâce à un bouton. Il sera aussi possible de se déconnecter via un bouton et par le même système, accéder à la création d'une nouvelle demande. Pour chaque demande dans la liste, il est affiché un bouton qui permettra d'accepter la demande, la date de cette demande et le titre de celle-ci.
 
 
 -US04.1 : Détail liste
