@@ -49,11 +49,28 @@ Naturellement Simon a été désigné Product Owner car c'est lui qui a la meill
 
 
 # Sprint 2 - 2 octobre au 15 octobre
-##Réunion 05/10/2020
+## Réunion 05/10/2020
 Début des problèmes pour lier la base de données à l'application mobile. Les autres groupes ont avancés sur leur différentes attributions. L'équipe de l'API répond aux demande de requêtes de l'équipe web, par contre elle ne trouve pas de solution pour la communication avec l'application mobile.
 
+## Coaching 08/10/2020
+Pas beaucoup d'avancement constaté suite aux problèmes de liaison base de données - application.<br>
+Il faut revoir les users stories afin de les détailler un peu plus.<br>
+Le wiki doit être mis à jour.
+Beaucoup d'heures sont consacrées mais les problèmes ne sont pas solutionnés.
+Le rapport du coaching se trouve [ici](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20coaching/RC%20-%20201008.txt).
+
+## Cours 08/10/2020
+Le groupe web continue d'avancer car il ne rencontre pas de problèmes et fait appel à l'équipe API en cas de besoin.<br>
+L'équipe API et application essayent [différentes méthodes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20r%C3%A9unions/RR%20-%20201008.txt) pour permettre la communication.<br>
+La volonté d'aboutir à un projet concluant est toujours présente bien que le moral soit affaibli par les problèmes.<br>
+
+## Réunion 14/10/2020
+Nous avons [défini](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20r%C3%A9unions/RR%20-%20201014.txt) qui allait parler de quel partie du projet lors de la démonstration afin d'éviter les blancs entre les différents orateurs. Nous avons également défini un fil conducteur que nous allons suivre pour ne plus mélanger la partie technique de la démonstration.
+
+## Démo 15/10/2020
 
 
+## Cours 15/10/2020
 
 # Sprint 3 - 16 octobre au 29 octobre
 
