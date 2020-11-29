@@ -113,8 +113,8 @@ Lors de la création d'une nouvelle demande, nous récupérons et traitons les i
 En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
 
 Description : <br>
-L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client. 
-Cet affichage doit se faire sous la forme de liste affichant titre, catégorie, date ainsi qu’un bouton pour accéder au détail.
+L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client, on a donc décidé d'entre mettre 10 demandes par pages. 
+Cet affichage doit se faire sous la forme de liste affichant défraiement, catégorie, date ainsi qu’un bouton pour accéder au détail.
 
 Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET demandes et GET categories venant de l’API. Ces méthodes renvoient respectivement toutes les demandes et toutes les catégories.  
 
