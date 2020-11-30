@@ -44,7 +44,7 @@ Si le formulaire n’est pas rempli, le bouton d’envoi n’est pas cliquable.
 En cas de problème au niveau de la complétion du formulaire, le site web affichera un pop-up contenant un message d’erreur.
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
 
-La méthode utilisé lors de l’inscription est la méthode post Inscription venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : nom, prénom, téléphone, mail et mot de passe. 
+La méthode utilisé lors de l’inscription est la méthode post Inscription venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : nom, prénom, téléphone, mail et mot de passe. <br>
 (François Temmerman). 
 
 **_-US01 Bis : inscription (mobile)_**
@@ -83,7 +83,7 @@ Si l’un des champs n’est pas complet, le bouton de connexion est cliquable, 
 Si l’adresse mail n’est pas connue, l’application affiche un message avec l’information « mail inconnu ». 
 Si l’adresse est correcte, mais que le mot de passe est incorrect, l’application affiche un pop-up avec l’information « mot de passe incorrect. ».  
 
-Dans cette situation nous allons, via le script php et une classe java, comparer les informations encodés dans l'application par l'utilisateur, avec les informations présentes dans la bases de données. L'utilisateur pourra se connecter seulement si les informations qu'il a encodé correspondent à une des entrées dans la base de données.
+Dans cette situation nous allons, via le script php et une classe java, comparer les informations encodés dans l'application par l'utilisateur, avec les informations présentes dans la bases de données. L'utilisateur pourra se connecter seulement si les informations qu'il a encodé correspondent à une des entrées dans la base de données.<br>
 (Simon Magnes)
  
 **_-US03 : Demande d’aide (web)_**
@@ -95,7 +95,7 @@ La demande d’aide devrait se faire à partir d’un bouton présent sur le sit
 Si l’un des champs n’est pas rempli, le bouton n’est pas cliquable. 
 Lors de l’envoi un pop-up annonce que la tâche est envoyée à la base de données.
 
-La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande les informations suivantes : l'id de l'utilisateur, titre de la demande, description de la demande, catégorie et code postal.
+La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande les informations suivantes : l'id de l'utilisateur, titre de la demande, description de la demande, catégorie et code postal. <br>
 (Gaëtan Gortz)
 
 **_-US03 Bis : demande d’aide (mobile)_**
@@ -105,7 +105,7 @@ En tant qu’utilisateur, je souhaite pouvoir afficher une demande d'aide dans l
 Description : <br>
 La création d'une nouvelle demande d’aide devrait se faire à partir d’un bouton présent sur la liste des demandes, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, défraiement, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 
-Lors de la création d'une nouvelle demande, nous récupérons et traitons les informations grâce à des class java. Pour envoyer les informations sur la base de données, nous passons par un script php;
+Lors de la création d'une nouvelle demande, nous récupérons et traitons les informations grâce à des class java. Pour envoyer les informations sur la base de données, nous passons par un script php;<br>
 (Thomas Namurois) 
 
 **_-US04 : Liste demande d’aide_**
@@ -123,7 +123,7 @@ URL :
 - "http://62.210.130.145:3000/demandeDefraiement" renvoie les demandes qui ont un défraiement.
 - "http://62.210.130.145:3000/demandeNonAcceptee" renvoie toutes les demandes disponible où les aidants peuvent encore accepté.
 - "http://62.210.130.145:3000/demandeAcceptee" renvoie les demandes déjà accepté par des aidants.
-- "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.
+- "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre. <br>
 (Brian Luk)
 
 **_-US04 Bis: Liste demande d’aide(mobile)_**
@@ -144,7 +144,7 @@ Un bouton permettant de retourner à la page précédente est présent sur la pa
 
 La méthode utilisée pour l’affichage des détails est la méthode GET demande by id venant de l’API. <br>
 URL : 
-- "http://62.210.130.145:3000/demandes?idDemande=x" Cette méthode renvoi toutes les informations d’une demande via l'id qu'on rentre. 
+- "http://62.210.130.145:3000/demandes?idDemande=x" Cette méthode renvoi toutes les informations d’une demande via l'id qu'on rentre. <br>
 (Brian Luk)
 
 **_-US04.1 Bis : Détail liste(mobile)_**
@@ -170,7 +170,7 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 - "http://62.210.130.145:3000/demandeDefraiement" renvoie les demandes qui ont un défraiement.
 - "http://62.210.130.145:3000/demandeNonAcceptee" renvoie toutes les demandes disponible où les aidants peuvent encore accepté.
 - "http://62.210.130.145:3000/demandeAcceptee" renvoie les demandes déjà accepté par des aidants.
-- "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.
+- "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.<br>
 (Brian Luk)
 
 **_-US06 : profil_**
@@ -187,7 +187,7 @@ La méthode utilisée pour l’affichage du profil est la même que pour la conn
 En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
 
 Description : <br>
-Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. 
+Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. <br>
 (Maxime De Cock)
 
 **_-US08 : clôture tache_**
