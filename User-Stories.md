@@ -206,7 +206,7 @@ En tant qu’utilisateur, je souhaite pouvoir accepter une demande formulée par
 Description : <br>
 Lorsque l’utilisateur est en train de parcourir la liste de demande, l’utilisateur parcours la liste des demande et accepter la demande dans cette page 
 
-**_-US10 : signalisation _**
+**_-US10 : signalisation_**
 
 En tant qu’utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte inapproprié.
 
