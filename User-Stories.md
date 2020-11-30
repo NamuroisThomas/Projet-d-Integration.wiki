@@ -114,9 +114,16 @@ En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des
 
 Description : <br>
 L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client, on a donc décidé d'entre mettre 10 demandes par pages. 
-Cet affichage doit se faire sous la forme de liste affichant défraiement, catégorie, date ainsi qu’un bouton pour accéder au détail.
+Cet affichage doit se faire sous la forme de liste affichant le titre, la date, la catégorie, un bouton détail qui permet d'accéder à une autre page qui affiche les informations complémentaires de la demande ainsi qu’un bouton pour participer en tant qu'aidant à la demande.
+Au dessus de la liste, plusieurs boutons aligné qui permette de réorganiser l'affichage des listes selon l'option du bouton. Les différents boutons sont : "tout", "ordre par date du plus récent au plus ancien", "désordre par date du plus ancien au plus récent", "si il y a un défraiement", et une liste déroulante avec toutes les catégories.
 
-Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET demandes et GET categories venant de l’API. Ces méthodes renvoient respectivement toutes les demandes et toutes les catégories.  
+Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET venant de l’API. <br>
+URL : 
+- "http://62.210.130.145:3000/demandes" renvoies toutes les demandes existantes.
+- "http://62.210.130.145:3000/demandeDefraiement" renvoie les demandes qui ont un défraiement.
+- "http://62.210.130.145:3000/demandeNonAcceptee" renvoie toutes les demandes disponible où les aidants peuvent encore accepté.
+- "http://62.210.130.145:3000/demandeAcceptee" renvoie les demandes déjà accepté par des aidants.
+- "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.
 
 -US04 Bis: Liste demande d’aide(mobile)
 
@@ -130,11 +137,13 @@ L'affichage en question n'affichera que certaines informations relatives aux dem
 En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
 
 Description : <br>
-Lors de l’affichage de la liste des demandes d’aide, un bouton détail présent dans chaque demande est cliquable pour réunir plus d’information sur la demande.
+Lors de l’affichage de la liste des demandes d’aide, un bouton détail présent dans chaque demande est cliquable pour réunir plus d’information sur la demande comme par qui elle est accepté, la description de la demande, qui est l'auteur de la demande,...etc.
 Ce bouton mène vers une page contenant toutes les informations de la demande, ainsi que des informations sur l’utilisateur (nom, prénom). 
-Un bouton permettant de retourner sur la liste des demandes est présent sur la page afin de faciliter le la navigation de l’utilisateur.
+Un bouton permettant de retourner à la page précédente est présent sur la page en dessous des informations afin de faciliter la navigation de l’utilisateur.
 
-La méthode utilisée pour l’affichage des détails est la méthode GET demande by id venant de l’API. Cette méthode renvoi toutes les informations d’une demande via son id. 
+La méthode utilisée pour l’affichage des détails est la méthode GET demande by id venant de l’API. <br>
+URL : 
+- "http://62.210.130.145:3000/demandes?idDemande=x" Cette méthode renvoi toutes les informations d’une demande via l'id qu'on rentre. 
 
 -US04.1 Bis : Détail liste(mobile)
 
@@ -153,6 +162,13 @@ Description : <br>
 Ce tri doit se faire sous plusieurs critères soit par catégorie de demande, soit la compensation ou non de la tâche, soit par date (croissant ou décroissant) d’inscription de la tâche.  
 
 La méthode utilisée pour le tri est la méthode GET demande (avec ou sans paramètre) venant de l’API. Cette méthode renvoi toutes les demandes trier dans l’ordre d’inscription de la tâche dans la base de données lorsque l’on introduit aucun paramètre. Un tri est faisable sur les catégories, les codes postaux, les id de tache et les dates.   
+
+URL est la même que l'US04 : liste demande d'aide : <br>
+- "http://62.210.130.145:3000/demandes" renvoies toutes les demandes existantes.
+- "http://62.210.130.145:3000/demandeDefraiement" renvoie les demandes qui ont un défraiement.
+- "http://62.210.130.145:3000/demandeNonAcceptee" renvoie toutes les demandes disponible où les aidants peuvent encore accepté.
+- "http://62.210.130.145:3000/demandeAcceptee" renvoie les demandes déjà accepté par des aidants.
+- "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.
 (Brian Luk)
 
 -US06 : profil
