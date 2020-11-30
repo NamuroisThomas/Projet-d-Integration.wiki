@@ -184,7 +184,7 @@ Les utilisateurs doivent être connecté à leur compte afin de pouvoir modifier
 
 La méthode utilisée pour l’affichage du profil est la même que pour la connexion à savoir GET mailExist qui renvoi toutes les informations de l’utilisateur en fonction de son mail.
 
-**_-US07 : localisation _**
+**_-US07 : localisation_**
 
 En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
 
