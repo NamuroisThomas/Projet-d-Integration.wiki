@@ -52,6 +52,7 @@ _Maquette :_ <br>
 <br>
 (François Temmerman). 
 </details>
+---
 
 ### **_-US01 Bis : inscription (mobile)_**
 
@@ -66,11 +67,14 @@ Si le formulaire n’est pas rempli, le bouton d’envoi est cliquable, mais un 
 En cas de problème au niveau de la complétion du formulaire, l'application affichera un message d’erreur « saisie incorrecte ».
 
 La méthode utilisée lors de l'inscription est la récupération des informations via des classes java, ainsi que l'utilisation d'un script php afin d'envoyer directement sur la base de données.
+</details>
+---
 	
 ### **_-US02 : connexion (web)_**
 
 En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
-
+<details>
+<summary>Détail</summary>
 Description : <br>
 La connexion devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
 Si l’un des champs n’est pas complet, le bouton de connexion n’est pas cliquable.
@@ -85,6 +89,7 @@ _Maquette :_ <br>
 ![deconnexion](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/deconnexion.png)
 <br>
 </details>
+---
 
 ### **_-US02 bis : connexion (mobile)_**
 
@@ -100,6 +105,7 @@ Si l’adresse est correcte, mais que le mot de passe est incorrect, l’applica
 Dans cette situation nous allons, via le script php et une classe java, comparer les informations encodés dans l'application par l'utilisateur, avec les informations présentes dans la bases de données. L'utilisateur pourra se connecter seulement si les informations qu'il a encodé correspondent à une des entrées dans la base de données.<br>
 (Simon Magnes)
  </details>
+---
 
 ### **_-US03 : Demande d’aide (web)_**
 
@@ -118,6 +124,7 @@ _Maquette :_ <br>
 <br>
 (Gaëtan Gortz)
 </details>
+---
 
 ### **_-US03 Bis : demande d’aide (mobile)_**
 
@@ -130,6 +137,7 @@ La création d'une nouvelle demande d’aide devrait se faire à partir d’un b
 Lors de la création d'une nouvelle demande, nous récupérons et traitons les informations grâce à des class java. Pour envoyer les informations sur la base de données, nous passons par un script php;<br>
 (Thomas Namurois) 
 </details>
+---
 
 ### **_-US04 : Liste demande d’aide_**
 
@@ -161,6 +169,7 @@ _Maquette :_ <br>
 <br>
 (Brian Luk)
 </details>
+---
 
 ### **_-US04 Bis: Liste demande d’aide(mobile)_**
 
@@ -169,6 +178,7 @@ En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des
 <summary> Détail </summary>
 L'affichage en question n'affichera que certaines informations relatives aux demandes. Les utilisateurs ne verrons que le titre, la catégorie, et la date de publication de la demandes avec la possibilité d'en accepter grâce à un bouton. Il sera aussi possible de se déconnecter via un bouton et par le même système, accéder à la création d'une nouvelle demande. Pour chaque demande dans la liste, il est affiché un bouton qui permettra d'accepter la demande, la date de cette demande et le titre de celle-ci.
 </details>
+---
 
 ### **_-US04.1 : Détail liste_**
 
@@ -192,6 +202,7 @@ _Maquette :_ <br>
 <br>
 (Brian Luk)
 </details>
+---
 
 ### **_-US04.1 Bis : Détail liste(mobile)_**
 
@@ -203,6 +214,8 @@ Lors de l’affichage de la liste des demandes d’aide, nous voudrions rendre l
 
 Il faudra donc récupérer les informations via le script php et les traiter via les classes java adéquates pour enfin les afficher sur l'application.
 </details>
+---
+
 ### **_-US04.2 : Tri liste_**
 
 En tant qu’utilisateur, je souhaite pouvoir trier les demandes d’aide, afin de pouvoir plus facilement choisir parmi les demandes celles que je peux accomplir. 
@@ -221,6 +234,7 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 - "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.<br>
 (Brian Luk)
 </details>
+---
 
 ### **_-US04.2 : Mes demandes**
 
@@ -236,6 +250,8 @@ _Maquette :_ <br>
 ![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/offre.png)
 <br>
 </details>
+---
+
 ### **_-US05 : Accepter une demande**
 
 En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'aider une autre personne.
@@ -244,6 +260,7 @@ En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'a
 Description:<br>
 Au niveau de la liste des demandes, il doit y avoir un bouton pour accepter la demande voulue. Lorsque on clique sur cette demande, la valeur "AcceptePar" de la demande doit être modifiée pour contenir l'id de l'utilisateur ayant accepter cette demande.
 </details>
+---
 
 ### **_-US06 : profil_**
 
@@ -259,6 +276,7 @@ _Maquette :_ <br>
 ![profil](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/profil.png)
 <br>
 </details>
+---
 
 ### **_-US06 BIS : profil (Mobile)**
 
@@ -272,6 +290,7 @@ La page doit comporter un bouton modifier, qui lorsqu'il sera cliqué, vérifier
 Si ils sont mal rempli, un pop-up affichera un message d'erreur <br>
 Si ils sont rempli correctement, les information modifiées seront envoyé à la base de donnée via le script php.
 </details>
+---
 
 ### **_-US07 : localisation_**
 
@@ -282,6 +301,7 @@ Description : <br>
 Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. <br>
 (Maxime De Cock)
 </details>
+---
 
 ### **_-US08 : clôture tache_**
 
@@ -291,6 +311,7 @@ En tant qu’utilisateur, je souhaite pouvoir conclure une demande lorsque la pe
 Description : <br>
 L’utilisateur doit-être capable de stopper la tâche qu’il a donné à un autre utilisateur lorsque celle-ci est finie. 
 </details>
+---
 
 ### **_-US09 : accepte demande_**
 
@@ -300,6 +321,7 @@ En tant qu’utilisateur, je souhaite pouvoir accepter une demande formulée par
 Description : <br>
 Lorsque l’utilisateur est en train de parcourir la liste de demande, l’utilisateur parcours la liste des demande et accepter la demande dans cette page 
 </details>
+---
 
 ### **_-US10 : signalisation_**
 
@@ -311,6 +333,7 @@ L’utilisateur doit pouvoir envoyer un signalement aux administrateurs avec une
 Après coup, les administrateurs décideront de bannir ou bloquer l’utilisateur en question 
 En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé ou bloqué.
 </details>
+---
 
 ### **_-US10 : demande acceptée_**
 
@@ -320,6 +343,7 @@ En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’
 Description : <br>
 Tout comme la liste de demande, l’utilisateur doit-être capable de voir celle(s) qu’il a acceptée(s), l’affichage sera le même que l’affichage de la liste de demande, avec l’accès à détails si l’utilisateur qui veut aider à oublier la tâche qu’il avait au préalable accepté. 
 </details>
+---
 
 ### **_-US10 BIS: demande acceptée (Mobile)_**
 
@@ -329,6 +353,7 @@ En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’
 Description : <br>
 Lorsque on se trouve sur la [page Home](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), Il y a un bouton "En cours", lorsque l'on clique sur celui-ci, on est redirigé vers une page contenant une liste contenant uniquement les demandes que l'on a accepté. Cette liste suit le même principe d'affichage que la liste complète des demandes d'aide
 </details>
+---
 
 ### **_-US11 : notation_**
 
@@ -338,6 +363,7 @@ En tant qu’utilisateur, je souhaite pouvoir noter la personne qui m’a aidé 
 Description : <br>
 Lorsque l’utilisateur arrête la tâche il faut qu’un pop-up ou un message apparaisse afin de pouvoir noter la personne qui l’a aidé. 
 </details>
+---
 
 ### **_-US12 : contact_**
 
@@ -353,6 +379,7 @@ _Maquette :_ <br>
 <br>
 
 </details>
+---
 - US?? : En tant qu'utilisateur, je souhaite pouvoir bloquer un utilisateur, afin de ne plus communiquer avec celui-ci.
 
 - US?? : En tant qu'utilisateur, je souhaite avoir un bouton de deconnexion, afin de mieux sécuriser mon compte.
