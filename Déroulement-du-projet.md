@@ -135,18 +135,38 @@ Brian termine les différents filtres sur l'affichage des demandes en web (US04)
 Gaëtan et François préparent la présentation de l'aspect RSE du projet.
 
 ## Démo du 19/11
+Le client était très content de l'état d'avancement. 
+- En effet, le web permet de s'inscrire, se connecter, voir la liste des demandes aides, accepter une demande d'aide et contacter notre page de support.
+- L'application mobile permet également de s'inscrire, se connecter et lister les demandes de la base de données.
+Le client souhaite que nous avencions pour la VoIP et ainsi que voir s'il y aurait moyen de trier sur base de la distance.
+
+## Coaching du 19/11
+Simon a pu présenter sa user story (US01) sur l'application mobile. Les autres personnes prêtes n'ont pas eu cette chance étant donné que le cours était déjà fini.
 
 
 ## Réunion du 19/11
 Sprint rétrospective : 
+Le web a bien avancé car beaucoup de user stories ont pu être corrigées et finies.<br>
+L'application mobile suit son cours et évolue bien, un dernier coup de boost sera donné pour rattraper le web.<br>
+Le rythme de croisière se poursuit pour la plupart d'entre nous. Certains continuent de faire des recherches pour la VoIP et le chat (US05).
 
 Préparation sprint 5 : 
-
-
-
-
+Brian va appliquer une pagination sur la liste des demandes d'aides (US04).<br>
+Simon et Thomas vont s'attaquer à la page de demande d'aide (US06) sur l'application mobile.<br>
+Gaëtan va faire la demande d'aide sur le web (US06).
+François et Maxime avancent sur le chat (US05).
 
 # Sprint 5 - 20 novembre au 3 décembre
+## Réunion 23/11
+Fin de la préparation pour la défense de l'aspect RSE de notre projet.
+Mise en place de la page d'acceuil du site web dans une première version.
 
 ## Présentation RSE 24/11
 Notre projet ressemble à celui du groupe 4. Nous devons bien définir notre groupe cible afin de nous différencier. Nous devons également nous démarquer de ce qui existe déjà sur le marché. Les [notes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Lien%20RSE.txt) qui ont servies à notre présentations sont dans les documents.
+
+## Réunion 25/11
+Le web et l'API travaillent ensemble pour l'affichage en pagination et l'acceptation des demandes.
+
+## Coaching 26/11
+Présentation des users stories de Simon (US01M) Brian (US04W), François(US01W), Gaëtan(US06W).
+Dans l'ensemble, les critères d'acceptations ne sont pas toujours bien définis dans une section à part de la US. Pas de présence des tests unitaires.
