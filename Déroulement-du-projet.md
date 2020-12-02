@@ -168,5 +168,28 @@ Notre projet ressemble à celui du groupe 4. Nous devons bien définir notre gro
 Le web et l'API travaillent ensemble pour l'affichage en pagination et l'acceptation des demandes.
 
 ## Coaching 26/11
-Présentation des users stories de Simon (US01M) Brian (US04W), François(US01W), Gaëtan(US03W).
-Dans l'ensemble, les critères d'acceptations ne sont pas toujours bien définis dans une section à part de la US. Pas de présence des tests unitaires.
+Présentation des users stories de Simon (US01M) Brian (US04W), François(US01W), Gaëtan(US03W).<br>
+Dans l'ensemble, les critères d'acceptations ne sont pas toujours bien définis dans une section à part de la US. Pas de présence des tests unitaires.<br>
+Rapport complet disponible [ici](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20coaching/RC%20-%20201116.txt)
+
+## Réunion 26/11
+L'équipe qui travaille sur le chat (US05) doit avancer.<br>
+L'équipe qui travaille sur l'application mobile finit l'acceptation de la demande(US09), le profil(US06), la liste des demandes(US04).<br>
+L'équipe qui travaille sur le web termine la pagination de la liste des demandes d'aide (US04).<br>
+Le wiki doit contenir tous les rapports de réunions, les retours de coaching qui sont manuscrits dans les documents.<br>
+
+## Réunion du 02/12
+L'application mobile est bien avancée et prête pour la démo du 03/12.<br>
+La pagination est en place sur le site web.<br>
+Le serveur VoIP est configuré mais nécessite encore des tests.<br>
+Le wiki demande encore de l'investissement de tous les membres.<br>
+
+## Démo du 03/12
+
+
+## Réunion du 03/12
+Sprint rétrospective : 
+
+Préparation pour la démo du finale : 
+
+
