@@ -52,10 +52,12 @@ _Maquette :_ <br>
 <br>
 (François Temmerman). 
 </details>
-**_-US01 Bis : inscription (mobile)_**
+
+### **_-US01 Bis : inscription (mobile)_**
 
 En tant qu’utilisateur, je souhaite avoir accès à un formulaire d'inscription afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 L’inscription devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer les informations suivantes à leur sujet.
 nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
@@ -82,11 +84,12 @@ _Maquette :_ <br>
 ![connexion](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/connexion.png)
 ![deconnexion](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/deconnexion.png)
 <br>
-
-**_-US02 bis : connexion (mobile)_**
+</details>
+### **_-US02 bis : connexion (mobile)_**
 
 En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur l'application mobile, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 La connexion devrait se faire à partir d’un bouton présent sur la page d'accueil de l’application mobile, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
 Si l’un des champs n’est pas complet, le bouton de connexion est cliquable, mais un message d’erreur apparaîtra « saisie incorrect ».
@@ -95,11 +98,12 @@ Si l’adresse est correcte, mais que le mot de passe est incorrect, l’applica
 
 Dans cette situation nous allons, via le script php et une classe java, comparer les informations encodés dans l'application par l'utilisateur, avec les informations présentes dans la bases de données. L'utilisateur pourra se connecter seulement si les informations qu'il a encodé correspondent à une des entrées dans la base de données.<br>
 (Simon Magnes)
- 
-**_-US03 : Demande d’aide (web)_**
+ </details>
+### **_-US03 : Demande d’aide (web)_**
 
 En tant qu’utilisateur, je souhaite pouvoir afficher une demande d'aide sur le site, afin que celle-ci soit afficher dans la liste des demandes et qu'une personne puisse l'accepter. 
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 Si l’un des champs n’est pas rempli, le bouton n’est pas cliquable. 
@@ -111,21 +115,23 @@ _Maquette :_ <br>
 ![demaide des aides](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/demandeAide.png)
 <br>
 (Gaëtan Gortz)
-
-**_-US03 Bis : demande d’aide (mobile)_**
+</details>
+### **_-US03 Bis : demande d’aide (mobile)_**
 
 En tant qu’utilisateur, je souhaite pouvoir créer une nouvelle demande d'aide dans l'application, afin que celle-ci soit affichée dans la liste des demandes et qu'une personne puisse l'accepter.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 La création d'une nouvelle demande d’aide devrait se faire à partir d’un bouton présent sur la liste des demandes, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, défraiement, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 
 Lors de la création d'une nouvelle demande, nous récupérons et traitons les informations grâce à des class java. Pour envoyer les informations sur la base de données, nous passons par un script php;<br>
 (Thomas Namurois) 
-
-**_-US04 : Liste demande d’aide_**
+</details>
+### **_-US04 : Liste demande d’aide_**
 
 En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
-
+<details>
+<summary> Détail </summary>
 _Description :_ <br>
 L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client, on a donc décidé d'entre mettre 10 demandes par pages. <br>
 Cet affichage doit se faire sous la forme de liste affichant le titre, la date, la catégorie, un bouton détail et un bouton pour accepter la demande.<br>
@@ -150,18 +156,20 @@ _Maquette :_ <br>
 ![liste de demande](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/listeDemande.png)
 <br>
 (Brian Luk)
-
-**_-US04 Bis: Liste demande d’aide(mobile)_**
+</details>
+### **_-US04 Bis: Liste demande d’aide(mobile)_**
 
 En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
-
+<details>
+<summary> Détail </summary>
 L'affichage en question n'affichera que certaines informations relatives aux demandes. Les utilisateurs ne verrons que le titre, la catégorie, et la date de publication de la demandes avec la possibilité d'en accepter grâce à un bouton. Il sera aussi possible de se déconnecter via un bouton et par le même système, accéder à la création d'une nouvelle demande. Pour chaque demande dans la liste, il est affiché un bouton qui permettra d'accepter la demande, la date de cette demande et le titre de celle-ci.
+</details>
 
-
-**_-US04.1 : Détail liste_**
+### **_-US04.1 : Détail liste_**
 
 En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Lors de l’affichage de la liste des demandes d’aide, un bouton détail présent dans chaque demande est cliquable pour réunir plus d’information sur la demande comme par qui elle est accepté, la description de la demande, qui est l'auteur de la demande,...etc.
 Ce bouton mène vers une page contenant toutes les informations de la demande, ainsi que des informations sur l’utilisateur (nom, prénom).<br>
@@ -178,21 +186,23 @@ _Maquette :_ <br>
 ![detail des demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/detail.png)
 <br>
 (Brian Luk)
+</details>
 
-
-**_-US04.1 Bis : Détail liste(mobile)_**
+### **_-US04.1 Bis : Détail liste(mobile)_**
 
 En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Lors de l’affichage de la liste des demandes d’aide, nous voudrions rendre les demandes cliquables. Lorsqu'une demande est sélectionner, on arrive sur une nouvelles page reprenant les informations suivantes: la date où la demande à été introduite, le titre de la demande, la description de la demandes, le défraiement, le code postal et la catégorie de cette demande.  .
 
 Il faudra donc récupérer les informations via le script php et les traiter via les classes java adéquates pour enfin les afficher sur l'application.
-
-**_-US04.2 : Tri liste_**
+</details>
+### **_-US04.2 : Tri liste_**
 
 En tant qu’utilisateur, je souhaite pouvoir trier les demandes d’aide, afin de pouvoir plus facilement choisir parmi les demandes celles que je peux accomplir. 
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Ce tri doit se faire sous plusieurs critères soit par catégorie de demande, soit la compensation ou non de la tâche, soit par date (croissant ou décroissant) d’inscription de la tâche.  
 
@@ -205,11 +215,12 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 - "http://62.210.130.145:3000/demandeAcceptee" renvoie les demandes déjà accepté par des aidants.
 - "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.<br>
 (Brian Luk)
-
-**_-US04.2 : Mes demandes**
+</details>
+### **_-US04.2 : Mes demandes**
 
 En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
-
+<details>
+<summary> Détail </summary>
 Description:
 Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis l'écran [Home Page](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), sélectionner un bouton mes demandes qui dirige l'utilisateur vers un nouvel écran contenant la liste de ses propres demandes construite de la même manière que la liste de toutes les demandes.
 
@@ -218,18 +229,20 @@ Il aura à disposition un bouton lié à une demande permettant de la supprimer.
 _Maquette :_ <br>
 ![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/offre.png)
 <br>
-
-**_-US05 : Accepter une demande**
+</details>
+### **_-US05 : Accepter une demande**
 
 En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'aider une autre personne.
-
+<details>
+<summary> Détail </summary>
 Description:<br>
 Au niveau de la liste des demandes, il doit y avoir un bouton pour accepter la demande voulue. Lorsque on clique sur cette demande, la valeur "AcceptePar" de la demande doit être modifiée pour contenir l'id de l'utilisateur ayant accepter cette demande.
-
-**_-US06 : profil_**
+</details>
+### **_-US06 : profil_**
 
 En tant qu’utilisateur, je souhaite pouvoir modifier ma page de profil, afin de modifier mes informations ou ajouter de nouvelle information à mon sujet. 
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Les utilisateurs doivent être connecté à leur compte afin de pouvoir modifier leur profil, ils pourront modifier leur information à propos de leur mot de passe, description, numéro de téléphone et adresse mail.
 
@@ -238,81 +251,92 @@ La méthode utilisée pour l’affichage du profil est la même que pour la conn
 _Maquette :_ <br>
 ![profil](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/profil.png)
 <br>
-
-**_-US06 BIS : profil (Mobile)**
+</details>
+### **_-US06 BIS : profil (Mobile)**
 
 En tant qu’utilisateur, je souhaite accéder à mon profil afin de vérifier les informations me concernant et/ou modifier celles-ci. 
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Afin d'accéder à mon profil, je dois être connecter. Sur la page home de l'application ([Maquettes page home)](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg) en cliquant sur le bouton profil, on accède à une nouvelle page contenant un formulaire déjà rempli avec nos informations reprenant les champs suivants: nom, prénom, mail, numéro de téléphone et mot de passe. Ces champs sont éditable pour permettre à un utilisateurs de modifier les information de son profil. 
 
 La page doit comporter un bouton modifier, qui lorsqu'il sera cliqué, vérifiera si les champs sont correctement remplis. <br>
 Si ils sont mal rempli, un pop-up affichera un message d'erreur <br>
 Si ils sont rempli correctement, les information modifiées seront envoyé à la base de donnée via le script php.
-
-**_-US07 : localisation_**
+</details>
+### **_-US07 : localisation_**
 
 En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. <br>
 (Maxime De Cock)
-
-**_-US08 : clôture tache_**
+</details>
+### **_-US08 : clôture tache_**
 
 En tant qu’utilisateur, je souhaite pouvoir conclure une demande lorsque la personne qui m’a aidé à fini la tâche, afin que cette tâche n’apparaisse dans les tâches en cours de l’utilisateur.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 L’utilisateur doit-être capable de stopper la tâche qu’il a donné à un autre utilisateur lorsque celle-ci est finie. 
-
-**_-US09 : accepte demande_**
+</details>
+### **_-US09 : accepte demande_**
 
 En tant qu’utilisateur, je souhaite pouvoir accepter une demande formulée par un autre utilisateur sur la page des listes des demandes, afin de commencer à aider mon prochain.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Lorsque l’utilisateur est en train de parcourir la liste de demande, l’utilisateur parcours la liste des demande et accepter la demande dans cette page 
-
-**_-US10 : signalisation_**
+</details>
+### **_-US10 : signalisation_**
 
 En tant qu’utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte inapproprié.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 L’utilisateur doit pouvoir envoyer un signalement aux administrateurs avec une description de la raison du signalement. 
 Après coup, les administrateurs décideront de bannir ou bloquer l’utilisateur en question 
 En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé ou bloqué.
-
-**_-US10 : demande acceptée_**
+</details>
+### **_-US10 : demande acceptée_**
 
 En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’un, je puisse afficher les demandes que j’ai accepté dans une liste, afin de savoir quelles tâches il me reste à accomplir.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Tout comme la liste de demande, l’utilisateur doit-être capable de voir celle(s) qu’il a acceptée(s), l’affichage sera le même que l’affichage de la liste de demande, avec l’accès à détails si l’utilisateur qui veut aider à oublier la tâche qu’il avait au préalable accepté. 
-
-**_-US10 BIS: demande acceptée (Mobile)_**
+</details>
+### **_-US10 BIS: demande acceptée (Mobile)_**
 
 En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’un, je puisse afficher les demandes que j’ai accepté dans une liste, afin de savoir quelles tâches il me reste à accomplir.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Lorsque on se trouve sur la [page Home](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), Il y a un bouton "En cours", lorsque l'on clique sur celui-ci, on est redirigé vers une page contenant une liste contenant uniquement les demandes que l'on a accepté. Cette liste suit le même principe d'affichage que la liste complète des demandes d'aide
-
-**_-US11 : notation_**
+</details>
+### **_-US11 : notation_**
 
 En tant qu’utilisateur, je souhaite pouvoir noter la personne qui m’a aidé lorsque je conclu la tâche, afin de pouvoir valoriser son travail aux autres utilisateurs.
-
+<details>
+<summary> Détail </summary>
 Description : <br>
 Lorsque l’utilisateur arrête la tâche il faut qu’un pop-up ou un message apparaisse afin de pouvoir noter la personne qui l’a aidé. 
-
-**_-US12 : contact_**
+</details>
+### **_-US12 : contact_**
 
 En tant qu’utilisateur, je souhaite avoir un page ou je pourrais contacter les administrateurs, afin de les prévenir si je rencontre un problème ou un bug. 
+<details>
+<summary> Détail </summary>
 
+Description : <br>
+À la simple pression d’un bouton l’utilisateur doit pouvoir se rendre sur une page nommé « page de contact » et en rentrant des informations de type adresse mail, nom, Prénom ainsi qu’une description du problème rencontré, doit pouvoir envoyer un mail à l’équipe. 
+<br>
 _Maquette :_ <br>
 ![contact](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/contactPage.png)
 <br>
 
-Description : <br>
-À la simple pression d’un bouton l’utilisateur doit pouvoir se rendre sur une page nommé « page de contact » et en rentrant des informations de type adresse mail, nom, Prénom ainsi qu’une description du problème rencontré, doit pouvoir envoyer un mail à l’équipe. 
-
+</details>
 - US?? : En tant qu'utilisateur, je souhaite pouvoir bloquer un utilisateur, afin de ne plus communiquer avec celui-ci.
 
 - US?? : En tant qu'utilisateur, je souhaite avoir un bouton de deconnexion, afin de mieux sécuriser mon compte.
