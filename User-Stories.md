@@ -30,12 +30,13 @@
 - 7.4. Je dois pouvoir supprimer/bloquer un utilisateur malveillant
 - 7.5. je dois pouvoir contacter un administrateur du site en cas de problèmes ou de bugs.
 	
-# Userstories :
+# Userstories : 
 
 _**-US01 : inscription (web)**_
 
 En tant qu’utilisateur, je souhaite pouvoir m’inscrire, afin de pouvoir me créer un compte et d'accéder aux fonctionnalités du site web.
-
+<details>
+<summary> Détail </summary>
 Description :<br>
 L’inscription devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer des informations à leur sujet.
 Par exemple : nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
@@ -50,7 +51,7 @@ _Maquette :_ <br>
 ![inscription](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/inscription.png)
 <br>
 (François Temmerman). 
-
+</details>
 **_-US01 Bis : inscription (mobile)_**
 
 En tant qu’utilisateur, je souhaite avoir accès à un formulaire d'inscription afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
