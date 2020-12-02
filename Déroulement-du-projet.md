@@ -152,8 +152,8 @@ Le rythme de croisière se poursuit pour la plupart d'entre nous. Certains conti
 
 Préparation sprint 5 : 
 Brian va appliquer une pagination sur la liste des demandes d'aides (US04).<br>
-Simon et Thomas vont s'attaquer à la page de demande d'aide (US06) sur l'application mobile.<br>
-Gaëtan va faire la demande d'aide sur le web (US06).
+Simon et Thomas vont s'attaquer à la page de demande d'aide (US03) sur l'application mobile.<br>
+Gaëtan va faire la demande d'aide sur le web (US03).
 François et Maxime avancent sur le chat (US05).
 
 # Sprint 5 - 20 novembre au 3 décembre
@@ -168,5 +168,5 @@ Notre projet ressemble à celui du groupe 4. Nous devons bien définir notre gro
 Le web et l'API travaillent ensemble pour l'affichage en pagination et l'acceptation des demandes.
 
 ## Coaching 26/11
-Présentation des users stories de Simon (US01M) Brian (US04W), François(US01W), Gaëtan(US06W).
+Présentation des users stories de Simon (US01M) Brian (US04W), François(US01W), Gaëtan(US03W).
 Dans l'ensemble, les critères d'acceptations ne sont pas toujours bien définis dans une section à part de la US. Pas de présence des tests unitaires.
