@@ -112,11 +112,16 @@ Lors de la création d'une nouvelle demande, nous récupérons et traitons les i
 
 En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
 
-Description : <br>
+_Description :_ <br>
 L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client, on a donc décidé d'entre mettre 10 demandes par pages. <br>
-Cet affichage doit se faire sous la forme de liste affichant le titre, la date, la catégorie, un bouton détail qui permet d'accéder à une autre page qui affiche les informations complémentaires de la demande ainsi qu’un bouton pour participer en tant qu'aidant à la demande.<br>
-Au dessus de la liste, plusieurs boutons aligné qui permette de réorganiser l'affichage des listes selon l'option du bouton. Les différents boutons sont : "tout", "ordre par date du plus récent au plus ancien", "désordre par date du plus ancien au plus récent", "si il y a un défraiement", et une liste déroulante avec toutes les catégories. <br>
-Si il y a une erreur dans l'accès à l'API, le site renvoie un message pour prévenir les utilisateurs à l'endroit où doit apparaître les listes de revenir plus tard.
+Cet affichage doit se faire sous la forme de liste affichant le titre, la date, la catégorie, un bouton détail et un bouton pour accepter la demande.<br>
+Au dessus de la liste, plusieurs boutons aligné qui sert à filtrer les demandes. Les différents boutons sont : "tout", "ordre par date du plus récent au plus ancien", "désordre par date du plus ancien au plus récent", "si il y a un défraiement", "demande accepté", et une liste déroulante avec toutes les catégories. <br>
+
+
+_Critères d'acceptation :_ <br>
+En cliquant sur les différents boutons de filtrage, la liste de demande se réorganise automatiquement, le bouton "tout" nous affiche toutes les demandes qui ne sont pas accepté encore, le bouton par ordre de date nous affiche toutes les demandes non-accepté du plus récent au plus ancien, le bouton désordre par date nous affiche du plus ancien au plus récent, le bouton "demande accepté" nous affiche les demandes déjà accepté par d'autres utilisateurs/aidant et une liste déroulante où se trouve toutes les catégories et qui nous affiche les listes selon la catégorie choisi. <br>
+Le bouton détail sur les demandes de la liste nous renvoie dans une autre page où se trouve les informations complémentaires de la demande et le bouton "accepte demande" nous accepte la demande et rafraîchit la page pour que la demande ne se trouve plus sur les différents filtre à part celle de "demande accepté". <br>
+Si il y a une erreur dans l'accès à l'API, le site renvoie un message pour prévenir les utilisateurs, à l'endroit où doit apparaître les listes, de revenir plus tard.
 
 Les méthodes utilisées pour l’affichage de la liste sont les méthodes GET venant de l’API. <br>
 URL : 
@@ -140,8 +145,10 @@ En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au s
 
 Description : <br>
 Lors de l’affichage de la liste des demandes d’aide, un bouton détail présent dans chaque demande est cliquable pour réunir plus d’information sur la demande comme par qui elle est accepté, la description de la demande, qui est l'auteur de la demande,...etc.
-Ce bouton mène vers une page contenant toutes les informations de la demande, ainsi que des informations sur l’utilisateur (nom, prénom). 
-Un bouton permettant de retourner à la page précédente est présent sur la page en dessous des informations afin de faciliter la navigation de l’utilisateur. <br>
+Ce bouton mène vers une page contenant toutes les informations de la demande, ainsi que des informations sur l’utilisateur (nom, prénom).<br>
+
+_Critères d'acceptation :_ <br>
+Un bouton "retour à la liste" se trouve en dessous des informations afin de faciliter la navigation de l’utilisateur et nous permet de revenir à la page précédente. <br>
 Si il y a une erreur dans l'accès à l'API, le site renvoie un message pour prévenir les utilisateurs à l'endroit où doit apparaître les détails de revenir plus tard.
 
 La méthode utilisée pour l’affichage des détails est la méthode GET demande by id venant de l’API. <br>
