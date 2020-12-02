@@ -159,7 +159,7 @@ Lors de la création d'une nouvelle demande, nous récupérons et traitons les i
 
 ---
 
-### **_-US04 : Liste demande d’aide_**
+### **_-US04 : Liste demande d’aide (web)_**
 
 En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
 
@@ -207,7 +207,7 @@ L'affichage en question n'affichera que certaines informations relatives aux dem
 
 ---
 
-### **_-US04.1 : Détail liste_**
+### **_-US04.1 : Détail liste (web)_**
 
 En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
 <details>
@@ -282,7 +282,7 @@ Au niveau de la liste des demandes, il doit y avoir un bouton pour accepter la d
 
 ---
 
-### **_-US06 : profil_**
+### **_-US06 : profil (web)_**
 
 En tant qu’utilisateur, je souhaite pouvoir modifier ma page de profil, afin de modifier mes informations ou ajouter de nouvelle information à mon sujet. 
 
@@ -301,7 +301,7 @@ _Maquette :_ <br>
 
 ---
 
-### **_-US06 BIS : profil (Mobile)**
+### **_-US06 BIS : profil (mobile)**
 
 En tant qu’utilisateur, je souhaite accéder à mon profil afin de vérifier les informations me concernant et/ou modifier celles-ci. 
 
@@ -309,16 +309,20 @@ En tant qu’utilisateur, je souhaite accéder à mon profil afin de vérifier l
 <summary> Détail </summary>
 
 _Description :_ <br>
-Afin d'accéder à mon profil, je dois être connecter. Sur la page home de l'application ([Maquettes page home)](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg) en cliquant sur le bouton profil, on accède à une nouvelle page contenant un formulaire déjà rempli avec nos informations reprenant les champs suivants: nom, prénom, mail, numéro de téléphone et mot de passe. Ces champs sont éditable pour permettre à un utilisateurs de modifier les information de son profil.  <br>
+Afin d'accéder à mon profil, je dois être connecter. Sur la page home de l'application en cliquant sur le bouton profil, on accède à une nouvelle page contenant un formulaire déjà rempli avec nos informations reprenant les champs suivants: nom, prénom, mail, numéro de téléphone et mot de passe. Ces champs sont éditable pour permettre à un utilisateurs de modifier les information de son profil.  <br>
 
 La page doit comporter un bouton modifier, qui lorsqu'il sera cliqué, vérifiera si les champs sont correctement remplis. <br>
 Si ils sont mal rempli, un pop-up affichera un message d'erreur <br>
-Si ils sont rempli correctement, les information modifiées seront envoyé à la base de donnée via le script php.
+Si ils sont rempli correctement, les information modifiées seront envoyé à la base de donnée via le script php. <br>
+
+_Maquette :_ <br>
+![profil](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg)
+<br>
 </details>
 
 ---
 
-### **_-US07 : Mes demandes_**
+### **_-US07 : Mes demandes (web)_**
 
 En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
 
@@ -336,7 +340,7 @@ _Maquette :_ <br>
 </details>
 
 ---
-### **_-US07 : Mes demandes (Mobile)_**
+### **_-US07 : Mes demandes BIS (mobile)_**
 
 En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
 
@@ -381,7 +385,7 @@ Lorsque l’utilisateur est en train de parcourir la liste de demande, l’utili
 ---
 
 
-### **_-US10 : demande acceptée_**
+### **_-US10 : demande acceptée (web)_**
 
 En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’un, je puisse afficher les demandes que j’ai accepté dans une liste, afin de savoir quelles tâches il me reste à accomplir.
 
@@ -402,7 +406,12 @@ En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’
 <summary> Détail </summary>
 
 _Description :_ <br>
-Lorsque on se trouve sur la [page Home](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), Il y a un bouton "En cours", lorsque l'on clique sur celui-ci, on est redirigé vers une page contenant une liste contenant uniquement les demandes que l'on a accepté. Cette liste suit le même principe d'affichage que la liste complète des demandes d'aide
+Lorsque on se trouve sur la, Il y a un bouton "En cours", lorsque l'on clique sur celui-ci, on est redirigé vers une page contenant une liste contenant uniquement les demandes que l'on a accepté. Cette liste suit le même principe d'affichage que la liste complète des demandes d'aide <br>
+
+_Maquette :_ <br>
+![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg)
+<br>
+
 </details>
 
 ---
