@@ -305,6 +305,10 @@ Lorsque l’utilisateur arrête la tâche il faut qu’un pop-up ou un message a
 
 En tant qu’utilisateur, je souhaite avoir un page ou je pourrais contacter les administrateurs, afin de les prévenir si je rencontre un problème ou un bug. 
 
+_Maquette :_ <br>
+![contact](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/contactPage.png)
+<br>
+
 Description : <br>
 À la simple pression d’un bouton l’utilisateur doit pouvoir se rendre sur une page nommé « page de contact » et en rentrant des informations de type adresse mail, nom, Prénom ainsi qu’une description du problème rencontré, doit pouvoir envoyer un mail à l’équipe. 
 
