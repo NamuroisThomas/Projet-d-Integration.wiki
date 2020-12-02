@@ -200,6 +200,7 @@ En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des
 
 <details>
 <summary> Détail </summary>
+_Description :_ <br>
 
 L'affichage en question n'affichera que certaines informations relatives aux demandes. Les utilisateurs ne verrons que le titre, la catégorie, et la date de publication de la demandes avec la possibilité d'en accepter grâce à un bouton. Il sera aussi possible de se déconnecter via un bouton et par le même système, accéder à la création d'une nouvelle demande. Pour chaque demande dans la liste, il est affiché un bouton qui permettra d'accepter la demande, la date de cette demande et le titre de celle-ci.
 </details>
@@ -268,25 +269,6 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 
 ---
 
-### **_-US04.2 : Mes demandes**
-
-En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
-
-<details>
-<summary> Détail </summary>
-
-_Description:_ <br>
-Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis l'écran [Home Page](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), sélectionner un bouton mes demandes qui dirige l'utilisateur vers un nouvel écran contenant la liste de ses propres demandes construite de la même manière que la liste de toutes les demandes.
-
-Il aura à disposition un bouton lié à une demande permettant de la supprimer. <br>
-
-_Maquette :_ <br>
-![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/offre.png)
-<br>
-</details>
-
----
-
 ### **_-US05 : Accepter une demande**
 
 En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'aider une autre personne.
@@ -335,17 +317,21 @@ Si ils sont rempli correctement, les information modifiées seront envoyé à la
 </details>
 
 ---
+### **_-US07 : Mes demandes_**
 
-### **_-US07 : localisation_**
-
-En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
+En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
 
 <details>
 <summary> Détail </summary>
 
-_Description :_ <br>
-Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. <br>
-(Maxime De Cock)
+_Description:_ <br>
+Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis l'écran [Home Page](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), sélectionner un bouton mes demandes qui dirige l'utilisateur vers un nouvel écran contenant la liste de ses propres demandes construite de la même manière que la liste de toutes les demandes.
+
+Il aura à disposition un bouton lié à une demande permettant de la supprimer. <br>
+
+_Maquette :_ <br>
+![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/offre.png)
+<br>
 </details>
 
 ---
@@ -445,6 +431,20 @@ _Maquette :_ <br>
 ![contact](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/contactPage.png)
 <br>
 
+</details>
+
+---
+
+### **_-US13 : localisation_**
+
+En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
+
+<details>
+<summary> Détail </summary>
+
+_Description :_ <br>
+Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. <br>
+(Maxime De Cock)
 </details>
 
 ---
