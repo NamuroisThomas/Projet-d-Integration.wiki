@@ -183,6 +183,15 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 - "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.<br>
 (Brian Luk)
 
+**_-US04.2 : Mes demandes**
+
+En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
+
+Description:
+Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis l'écran [Home Page](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), sélectionner un bouton mes demandes qui dirige l'utilisateur vers un nouvel écran contenant la liste de ses propres demandes construite de la même manière que la liste de toutes les demandes.
+
+Il aura à disposition un bouton lié à une demande permettant de la supprimer.
+
 **_-US05 : Accepter une demande**
 
 En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'aider une autre personne.
