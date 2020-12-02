@@ -32,7 +32,7 @@
 	
 # Userstories : 
 
-[#](#anchors-in-markdown) _**-US01 : inscription (web)**_
+### _**-US01 : inscription (web)**_
 
 En tant qu’utilisateur, je souhaite pouvoir m’inscrire, afin de pouvoir me créer un compte et d'accéder aux fonctionnalités du site web.
 <details>
