@@ -248,6 +248,13 @@ En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’
 Description : <br>
 Tout comme la liste de demande, l’utilisateur doit-être capable de voir celle(s) qu’il a acceptée(s), l’affichage sera le même que l’affichage de la liste de demande, avec l’accès à détails si l’utilisateur qui veut aider à oublier la tâche qu’il avait au préalable accepté. 
 
+**_-US10 BIS: demande acceptée (Mobile)_**
+
+En tant qu’utilisateur, je souhaite que lorsque je décide d’aider quelqu’un, je puisse afficher les demandes que j’ai accepté dans une liste, afin de savoir quelles tâches il me reste à accomplir.
+
+Description : <br>
+Lorsque on se trouve sur la [page Home](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), Il y a un bouton "En cours", lorsque l'on clique sur celui-ci, on est redirigé vers une page contenant une liste contenant uniquement les demandes que l'on a accepté. Cette liste suit le même principe d'affichage que la liste complète des demandes d'aide
+
 **_-US11 : notation_**
 
 En tant qu’utilisateur, je souhaite pouvoir noter la personne qui m’a aidé lorsque je conclu la tâche, afin de pouvoir valoriser son travail aux autres utilisateurs.
