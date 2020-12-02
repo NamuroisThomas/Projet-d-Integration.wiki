@@ -317,6 +317,7 @@ Si ils sont rempli correctement, les information modifiées seront envoyé à la
 </details>
 
 ---
+
 ### **_-US07 : Mes demandes_**
 
 En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
@@ -325,12 +326,30 @@ En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de t
 <summary> Détail </summary>
 
 _Description:_ <br>
-Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis l'écran [Home Page](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg), sélectionner un bouton mes demandes qui dirige l'utilisateur vers un nouvel écran contenant la liste de ses propres demandes construite de la même manière que la liste de toutes les demandes.
+Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis la barre de navigation, sélectionner un bouton mes offres qui dirige l'utilisateur vers un nouvel écran contenant la liste de ses propres demandes construite de la même manière que la liste de toutes les demandes.
+
+Il aura à disposition un bouton lié à une demande permettant de la supprimer si elle est accompli ou si elle est a pas pu être accepté avant la date limite. <br>
+
+_Maquette :_ <br>
+![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/offre.png)
+<br>
+</details>
+
+---
+### **_-US07 : Mes demandes (Mobile)_**
+
+En tant qu'utilisateur ,je souhaite avoir la possibilité d'avoir une liste de toutes les demandes d'aides que j'ai émises, afin d'y avoir accès plus facilement accès, pour un meilleur contrôle.
+
+<details>
+<summary> Détail </summary>
+
+_Description:_ <br>
+Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis l'écran, sélectionner un bouton mes demandes qui dirige l'utilisateur vers un nouvel écran contenant la liste de ses propres demandes construite de la même manière que la liste de toutes les demandes.
 
 Il aura à disposition un bouton lié à une demande permettant de la supprimer. <br>
 
 _Maquette :_ <br>
-![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/offre.png)
+![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg)
 <br>
 </details>
 
@@ -361,20 +380,6 @@ Lorsque l’utilisateur est en train de parcourir la liste de demande, l’utili
 
 ---
 
-### **_-US10 : signalisation_**
-
-En tant qu’utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte inapproprié.
-
-<details>
-<summary> Détail </summary>
-
-_Description :_ <br>
-L’utilisateur doit pouvoir envoyer un signalement aux administrateurs avec une description de la raison du signalement. 
-Après coup, les administrateurs décideront de bannir ou bloquer l’utilisateur en question 
-En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé ou bloqué.
-</details>
-
----
 
 ### **_-US10 : demande acceptée_**
 
@@ -435,7 +440,22 @@ _Maquette :_ <br>
 
 ---
 
-### **_-US13 : localisation_**
+### **_-US13 : signalisation_**
+
+En tant qu’utilisateur, je souhaite pouvoir signaler un autre utilisateur, afin de prévenir un abus ou un acte inapproprié.
+
+<details>
+<summary> Détail </summary>
+
+_Description :_ <br>
+L’utilisateur doit pouvoir envoyer un signalement aux administrateurs avec une description de la raison du signalement. 
+Après coup, les administrateurs décideront de bannir ou bloquer l’utilisateur en question 
+En cas de signalement abusif l’utilisateur pourrait voir son compte supprimé ou bloqué.
+</details>
+
+---
+
+### **_-US14 : localisation_**
 
 En tant qu’utilisateur, je souhaite avec son accord obtenir des informations plus précises au sujet de la localisation de la personne que j’aide afin de pouvoir me rendre plus facilement au lieu de rendez-vous.
 
