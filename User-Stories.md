@@ -52,11 +52,11 @@ La méthode utilisé lors de l’inscription est la méthode post Inscription ve
 En tant qu’utilisateur, je souhaite avoir accès à un formulaire d'inscription afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
 
 Description : <br>
-L’inscription devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer des informations à leur sujet.
-Par exemple : nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
+L’inscription devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer les informations suivantes à leur sujet.
+nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
 L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est déjà présent dans la base de données, l'inscription sera refusée. 
 Si le formulaire n’est pas rempli, le bouton d’envoi est cliquable, mais un message d’erreur « saisie incorrecte » apparaitra au-dessus du bouton. 
-En cas de problème au niveau de la complétion du formulaire, le site web affichera un message d’erreur « saisie incorrecte ».
+En cas de problème au niveau de la complétion du formulaire, l'application affichera un message d’erreur « saisie incorrecte ».
 
 La méthode utilisée lors de l'inscription est la récupération des informations via des classes java, ainsi que l'utilisation d'un script php afin d'envoyer directement sur la base de données.
 	
@@ -78,7 +78,7 @@ La méthode utilisé lors de la connexion est la méthode GET mailExist de venan
 En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur l'application mobile, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
 Description : <br>
-La connexion devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
+La connexion devrait se faire à partir d’un bouton présent sur la page d'accueil de l’application mobile, il doit rediriger les utilisateurs à une page de connexion présentant un formulaire où ils pourront rentrer leur adresse mail et leur mot de passe afin de pouvoir avoir accès à leur compte.
 Si l’un des champs n’est pas complet, le bouton de connexion est cliquable, mais un message d’erreur apparaîtra « saisie incorrect ».
 Si l’adresse mail n’est pas connue, l’application affiche un message avec l’information « mail inconnu ». 
 Si l’adresse est correcte, mais que le mot de passe est incorrect, l’application affiche un pop-up avec l’information « mot de passe incorrect. ».  
@@ -100,7 +100,7 @@ La méthode utilisée pour l’inscription des demandes est la méthode POST dem
 
 **_-US03 Bis : demande d’aide (mobile)_**
 
-En tant qu’utilisateur, je souhaite pouvoir afficher une demande d'aide dans l'application, afin que celle-ci soit afficher dans la liste des demandes et qu'une personne puisse l'accepter.
+En tant qu’utilisateur, je souhaite pouvoir créer une nouvelle demande d'aide dans l'application, afin que celle-ci soit affichée dans la liste des demandes et qu'une personne puisse l'accepter.
 
 Description : <br>
 La création d'une nouvelle demande d’aide devrait se faire à partir d’un bouton présent sur la liste des demandes, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, défraiement, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
@@ -162,7 +162,7 @@ URL :
 En tant qu’utilisateur, je souhaite pouvoir recevoir plus d’information au sujet d’une demande dans la liste de demande d’aide, afin d’avoir une idée concrète de la tâche à accomplir ou encore de pouvoir entrer en communication avec l’utilisateur.
 
 Description : <br>
-Lors de l’affichage de la liste des demandes d’aide, nous voudrions rendre les demandes cliquables. Lorsqu'une demande est sélectionner, l'affichage de celle-ci s'étend afin que l'utilisateur puisse voir plus d'informations concernant la demande.
+Lors de l’affichage de la liste des demandes d’aide, nous voudrions rendre les demandes cliquables. Lorsqu'une demande est sélectionner, on arrive sur une nouvelles page reprenant les informations suivantes: la date où la demande à été introduite, le titre de la demande, la description de la demandes, le défraiement, le code postal et la catégorie de cette demande.  .
 
 Il faudra donc récupérer les informations via le script php et les traiter via les classes java adéquates pour enfin les afficher sur l'application.
 
