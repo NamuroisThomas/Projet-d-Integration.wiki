@@ -68,16 +68,79 @@ La volonté d'aboutir à un projet concluant est toujours présente bien que le 
 Nous avons [défini](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20r%C3%A9unions/RR%20-%20201014.txt) qui allait parler de quel partie du projet lors de la démonstration afin d'éviter les blancs entre les différents orateurs. Nous avons également défini un fil conducteur que nous allons suivre pour ne plus mélanger la partie technique de la démonstration.
 
 ## Démo 15/10/2020
-
+Certaines user stories ont été présentées alors qu'elles n'étaient pas complètement finies, il faut revoir la définition of done des users stories. Même si les maquettes évoluent, il ne faut plus les représenter à chaque démo.
 
 ## Cours 15/10/2020
+Sprint rétrospective : Avec les problèmes que nous rencontrons pour lier la base de données et l'application, notre motivation diminue. Le web continue de suivre le rythme qu'il s'impose lors de la plannification, une augmentation du nombre d'users stories qui sont attribuées à chaque sprint est envisageable.<br>
+Le script de déploiement automatique du serveur est très léger et pas infaillible. Une amélioration avec l'utilisation de Jenkins est requise pour plus de robustesse.
+<br>
+Sprint planning : 
+- Thomas et Simon vont continuer d'avancer sur l'application dont l'affichage des demandes (US04) et l'inscription-connexion (US01 et US02) via l'utilisation de l'API en HTPPS.
+- Brian et François continuent d'améliorer le site en y ajoutant l'affichage des demandes (US04) ainsi que de la page de contact (US12).
+- Gaëtan s'occupe de la transformation du script de déploiement vers l'utilisation de Jenkins.
+- Maxime modifie les users stories et ajoute les requêtes API dont l'équipe web à besoin, il regarde pour mettre l'API en HTTPS pour la liaison avec l'application mobile.
 
 # Sprint 3 - 16 octobre au 29 octobre
+## Réunion 19/10/2020
+La mise en place d'HTTPS nécessite l'achat d'un nom de domaine et de certificats SSL. Cela risque de prendre du temps. Simon essaye une autre solution en passant par un script PHP.
+L'API peut être déployée automatique sur le serveur lors de chaque push sur le github.
 
+## Coaching 22/10/2020
+Nous sommes un des groupes qui avancons le moins, il faut absolument que tout le monde se mette à fond. Le Trello n'est pas à jour, les maquettes ne sont pas présentes pour chaque US. Rapport complet [ici](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20coaching/RC%20-%20201022.txt).
 
+## Réunion 22/10/2020
+La solution de passer l'API en HTTPS n'avance pas et le besoin de communication entre l'application mobile et la base de données est nécessaire pour que l'on puisse avancer.
 
+## Présentation intégration continue
+Jenkins a bien été implémenté, un plus serait d'inclure les tests pour bloquer le déploiement en cas de tests non concluants.
+
+## Réunion 28/10/2020
+Simon a su faire fonctionner un script PHP en local pour faire communiquer une base de données avec l'application mobile. Il faut maintenant la mettre sur serveur et vérifier si la connexion s'effectue tout aussi bien. Gaëtan et Simon se sont concentré la dessus afin que cela soit opérationnel pour la démo du 29 octobre.
+Préparation de la présentation du lendemain, Brian montre l'évolution du site avec la connexion fonctionnelle et la liste des demandes si finie ; Simon présente également la connexion sur mobile.
+
+## Démo 29/10/2020
+La démonstration se déroule convenablement, nous avons pu démontrer que nous avons fait les users stories que nous nous étions imposées. La connexion (US02) est fonctionnelle tant sur le web que sur l'application. L'inscription sur les web (US01) fonctionne également mais ne satisfait pas toutes les spécification de l'US.
+
+## Réunion 29/10/2020
+Sprint rétrospective : Maintenant que l'application mobile peut communiquer avec la base de données, le projet va pouvoir avancer convenablement. De plus avec le déploiement automatique, il ne faut plus se connecter à chaque fois sur le serveur pour déployer et tester en production. Les US que nous avions en retard vont pouvoir être traitées lors du prochain sprint.
+
+Planning sprint 4 : 
+- Simon va avancer sur l'inscription et la finir (US01)
+- Brian va finir la page de contact (US12) et travailler sur la page d'affichage des demandes (US04)
+- François va bosser sur la déconnexion et le chat (US05)
+- Gaëtan doit faire la demande d'aide depuis le web (US03)
+- Maxime va se renseigner sur la VoIP (US05)
+- La connexion et l'inscription seront aussi corrigées
 
 # Sprint 4 - 30 octobre au 19 novembre
+## Réunion 02/11
+Petit état d'avancement, Brian à corrigé la page de connexion et avance sur la page profil. François bosse sur le chat.
+Depuis que le script PHP existe, Simon peut avancer sur la connexion et l'inscription
+
+## Réunion 08/11
+Réunion entre la team web et API pour une mise au point des requêtes et des champs pour la liste de demandes
+
+
+## Coaching 12/11
+Les users stories ne sont toujours pas assez claires. Les rapports ne sont pas disponibles sur GitHub, il manque beaucoup de document. Il faut se baser sur la grille de cotation pour se mettre en ordre.
+
+## Réunion du 12/11
+Brian nous montre ce qu'il a fait pour la connexion et l'inscription (US01 et US02). Il continue d'avancer sur l'affichage des demandes (US04).<br>
+Simon nous explique ce qu'il a fait pour la connexion avec la base de données.<br>
+Gaëtan explique comment Jenkins fonctionne et déploie automatiquement le site et l'API.<br>
+
+## Réunion du 18/11
+Simon et Thomas ont fini de faire la demande d'aide depuis le mobile (US03). <br>
+Brian termine les différents filtres sur l'affichage des demandes en web (US04) ainsi que la page de profil (US06). <br>
+Gaëtan et François préparent la présentation de l'aspect RSE du projet.
+
+## Démo du 19/11
+
+
+## Réunion du 19/11
+Sprint rétrospective : 
+
+Préparation sprint 5 : 
 
 
 
@@ -85,6 +148,5 @@ Nous avons [défini](https://github.com/NamuroisThomas/Projet-d-Integration/blob
 
 # Sprint 5 - 20 novembre au 3 décembre
 
-
-
-# Sprint 6 - 4 décembre au 17 décembre
+## Présentation RSE 24/11
+Notre projet ressemble à celui du groupe 4. Nous devons bien définir notre groupe cible afin de nous différencier. Nous devons également nous démarquer de ce qui existe déjà sur le marché. Les [notes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Lien%20RSE.txt) qui ont servies à notre présentations sont dans les documents.
