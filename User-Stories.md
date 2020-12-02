@@ -183,6 +183,13 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 - "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre.<br>
 (Brian Luk)
 
+**_-US05 : Accepter une demande**
+
+En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'aider une autre personne.
+
+Description:<br>
+Au niveau de la liste des demandes, il doit y avoir un bouton pour accepter la demande voulue. Lorsque on clique sur cette demande, la valeur "AcceptePar" de la demande doit être modifiée pour contenir l'id de l'utilisateur ayant accepter cette demande.
+
 **_-US06 : profil_**
 
 En tant qu’utilisateur, je souhaite pouvoir modifier ma page de profil, afin de modifier mes informations ou ajouter de nouvelle information à mon sujet. 
@@ -191,6 +198,17 @@ Description : <br>
 Les utilisateurs doivent être connecté à leur compte afin de pouvoir modifier leur profil, ils pourront modifier leur information à propos de leur mot de passe, description, numéro de téléphone et adresse mail.
 
 La méthode utilisée pour l’affichage du profil est la même que pour la connexion à savoir GET mailExist qui renvoi toutes les informations de l’utilisateur en fonction de son mail.
+
+**_-US06 BIS : profil (Mobile)**
+
+En tant qu’utilisateur, je souhaite accéder à mon profil afin de vérifier les informations me concernant et/ou modifier celles-ci. 
+
+Description : <br>
+Afin d'accéder à mon profil, je dois être connecter. Sur la page home de l'application ([Maquettes page home)](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg) en cliquant sur le bouton profil, on accède à une nouvelle page contenant un formulaire déjà rempli avec nos informations reprenant les champs suivants: nom, prénom, mail, numéro de téléphone et mot de passe. Ces champs sont éditable pour permettre à un utilisateurs de modifier les information de son profil. 
+
+La page doit comporter un bouton modifier, qui lorsqu'il sera cliqué, vérifiera si les champs sont correctement remplis. <br>
+Si ils sont mal rempli, un pop-up affichera un message d'erreur <br>
+Si ils sont rempli correctement, les information modifiées seront envoyé à la base de donnée via le script php.
 
 **_-US07 : localisation_**
 
