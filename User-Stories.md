@@ -45,6 +45,10 @@ En cas de problème au niveau de la complétion du formulaire, le site web affic
 Lors de l’envoi, un pop-up avec le message « inscription complété. » et lorsque le bouton ‘ok’ du pop-up est cliqué, la page se rafraichi 
 
 La méthode utilisé lors de l’inscription est la méthode post Inscription venant de l’API. Cette méthode demande à l’utilisateur de rentrer les informations suivantes : nom, prénom, téléphone, mail et mot de passe. <br>
+
+_Maquette :_ <br>
+![inscription](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/inscription.png)
+<br>
 (François Temmerman). 
 
 **_-US01 Bis : inscription (mobile)_**
@@ -73,6 +77,11 @@ Lors de l’envoi, un pop-up s’affiche avec le message « connexion… » lo
 
 La méthode utilisé lors de la connexion est la méthode GET mailExist de venant de l’API. Cette API va rechercher toutes les informations d’un utilisateur en fonction du mail envoyé. 
 
+_Maquette :_ <br>
+![connexion](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/connexion.png)
+![deconnexion](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/deconnexion.png)
+<br>
+
 **_-US02 bis : connexion (mobile)_**
 
 En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur l'application mobile, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
@@ -96,6 +105,10 @@ Si l’un des champs n’est pas rempli, le bouton n’est pas cliquable.
 Lors de l’envoi un pop-up annonce que la tâche est envoyée à la base de données.
 
 La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande les informations suivantes : l'id de l'utilisateur, titre de la demande, description de la demande, catégorie et code postal. <br>
+
+_Maquette :_ <br>
+![demaide des aides](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/demandeAide.png)
+<br>
 (Gaëtan Gortz)
 
 **_-US03 Bis : demande d’aide (mobile)_**
@@ -131,6 +144,10 @@ URL :
 - "http://62.210.130.145:3000/demandeNonAcceptee" renvoie toutes les demandes disponible où les aidants peuvent encore accepté.
 - "http://62.210.130.145:3000/demandeAcceptee" renvoie les demandes déjà accepté par des aidants.
 - "http://62.210.130.145:3000/demandes?idCateg=x" renvoie les demandes de telle catégorie selon l'id qu'on rentre. <br>
+
+_Maquette :_ <br>
+![liste de demande](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/listeDemande.png)
+<br>
 (Brian Luk)
 
 **_-US04 Bis: Liste demande d’aide(mobile)_**
@@ -155,7 +172,12 @@ Si il y a une erreur dans l'accès à l'API, le site renvoie un message pour pr�
 La méthode utilisée pour l’affichage des détails est la méthode GET demande by id venant de l’API. <br>
 URL : 
 - "http://62.210.130.145:3000/demandes?idDemande=x" Cette méthode renvoi toutes les informations d’une demande via l'id qu'on rentre. <br>
+
+_Maquette :_ <br>
+![detail des demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/detail.png)
+<br>
 (Brian Luk)
+
 
 **_-US04.1 Bis : Détail liste(mobile)_**
 
@@ -192,6 +214,10 @@ Il faudra que l'utilisateur ayant posté une ou plusieurs demande, puisse depuis
 
 Il aura à disposition un bouton lié à une demande permettant de la supprimer.
 
+_Maquette :_ <br>
+![mes demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/offre.png)
+<br>
+
 **_-US05 : Accepter une demande**
 
 En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'aider une autre personne.
@@ -207,6 +233,10 @@ Description : <br>
 Les utilisateurs doivent être connecté à leur compte afin de pouvoir modifier leur profil, ils pourront modifier leur information à propos de leur mot de passe, description, numéro de téléphone et adresse mail.
 
 La méthode utilisée pour l’affichage du profil est la même que pour la connexion à savoir GET mailExist qui renvoi toutes les informations de l’utilisateur en fonction de son mail.
+
+_Maquette :_ <br>
+![profil](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/profil.png)
+<br>
 
 **_-US06 BIS : profil (Mobile)**
 
