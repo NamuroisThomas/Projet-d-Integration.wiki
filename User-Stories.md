@@ -288,7 +288,7 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 
 ### **_-US05 : Communication textuel_**
 
-En tant qu’utilisateur, je souhaite pouvoir entrer en communication avec la personne que j’aide/ qui m’aide, afin de pouvoir discuter avec lui de ses disponibilités, de la compensation ou encore de pouvoir communiquer plus précisément mon adresse.
+En tant qu’utilisateur, je souhaite pouvoir entrer en communication avec la personne que j’aide/ qui m’aide, afin de pouvoir discuter avec lui de ses disponibilités, de la compensation ou encore de pouvoir communiquer plus précisément mon adresse. Je souhaite donc avoir un bouton me permettant d'être mis en lien avec la personne qui m'aide/la personne que j'aide, redirigeant vers une page de chat pour pouvoir s'échanger des messages écrits et communiquer les informations nécessaires pour la tâche à effectuer. Je souhaite sur cette page pouvoir avoir toute les conversations que j'ai avec les différentes personnes.
 
 <details>
 <summary> Détail </summary>
@@ -296,6 +296,12 @@ En tant qu’utilisateur, je souhaite pouvoir entrer en communication avec la pe
 _Description:_ <br>
 
 L’utilisateur doit pouvoir entrer en contact avec un autre utilisateur par le biais d’un chat de communication écrit.<br>
+
+_Critères d'acceptation :_ <br>
+- Avoir un bouton redirigeant vers le chat <br>
+- Pouvoir voir les conversations des personnes avec qui je suis en contact <br>
+- Pouvoir envoyer un message écrit à une personne <br>
+- Pouvoir supprimer une conversation <br>
 </details>
 
 ---
