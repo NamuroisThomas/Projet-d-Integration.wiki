@@ -286,7 +286,7 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 
 ---
 
-### **_-US05 : Communication textuel**
+### **_-US05 : Communication textuel_**
 
 En tant qu’utilisateur, je souhaite pouvoir entrer en communication avec la personne que j’aide/ qui m’aide, afin de pouvoir discuter avec lui de ses disponibilités, de la compensation ou encore de pouvoir communiquer plus précisément mon adresse.
 
@@ -299,7 +299,7 @@ L’utilisateur doit pouvoir entrer en contact avec un autre utilisateur par le 
 </details>
 
 ---
-### **_-US05.1 : Communication vocal(VoIp)**
+### **_-US05.1 : Communication vocal(VoIp)_**
 
 En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’aide/ que j’aide par le biais de message ou d’appel vocaux ou vidéo, afin de me faire une idée plus concrète de qui est la personne que j’aide/ qui m’aide.
 
