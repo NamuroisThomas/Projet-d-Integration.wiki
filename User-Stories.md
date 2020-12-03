@@ -59,13 +59,13 @@ _Maquette :_ <br>
 
 ### **_-US01 Bis : inscription (mobile)_**
 
-En tant qu’utilisateur, je souhaite avoir accès à un formulaire d'inscription afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
+En tant qu’utilisateur, je souhaite avoir accès à un formulaire [d'inscription](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/inscription.JPG) afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
 
 <details>
 <summary> Détail </summary>
 
 _Description :_ <br>
-L’inscription devrait se faire à partir d’un bouton présent sur l’application mobile, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer les informations suivantes à leur sujet.
+L’inscription devrait se faire à partir d’un bouton présent sur [l'accueil](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/Accueil.JPG) de l'application, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer les informations suivantes à leur sujet.
 nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
 L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est déjà présent dans la base de données, l'inscription sera refusée. 
 Si le formulaire n’est pas rempli, le bouton d’envoi est cliquable, mais un message d’erreur « saisie incorrecte » apparaitra au-dessus du bouton. 
@@ -104,7 +104,7 @@ _Maquette :_ <br>
 
 ### **_-US02 bis : connexion (mobile)_**
 
-En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur l'application mobile, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
+En tant qu’utilisateur, je souhaite pouvoir me [connecter](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/Connexion.JPG) à mon compte sur l'application mobile, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
 <details>
 <summary> Détail </summary>
@@ -145,7 +145,7 @@ _Maquette :_ <br>
 
 ### **_-US03 Bis : demande d’aide (mobile)_**
 
-En tant qu’utilisateur, je souhaite pouvoir créer une nouvelle demande d'aide dans l'application, afin que celle-ci soit affichée dans la liste des demandes et qu'une personne puisse l'accepter.
+En tant qu’utilisateur, je souhaite pouvoir créer une [nouvelle demande d'aide](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/NouvelleDemande.jpg) dans l'application, afin que celle-ci soit affichée dans la liste des demandes et qu'une personne puisse l'accepter.
 
 <details>
 <summary> Détail </summary>
@@ -196,7 +196,7 @@ _Maquette :_ <br>
 
 ### **_-US04 Bis: Liste demande d’aide(mobile)_**
 
-En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des demandes faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
+En tant qu’utilisateur, je souhaite avoir un affichage contenant une [liste des demandes](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Maquettes%20appli/ListeDemande.jpg) faites par les autres utilisateurs, afin de pouvoir entreprendre les démarches pour pouvoir les aider.
 
 <details>
 <summary> Détail </summary>
