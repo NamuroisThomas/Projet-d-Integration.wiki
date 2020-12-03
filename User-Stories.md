@@ -286,7 +286,20 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 
 ---
 
-### **_-US05 : Voip chat vocal**
+### **_-US05 : Communication textuel**
+
+En tant qu’utilisateur, je souhaite pouvoir entrer en communication avec la personne que j’aide/ qui m’aide, afin de pouvoir discuter avec lui de ses disponibilités, de la compensation ou encore de pouvoir communiquer plus précisément mon adresse.
+
+<details>
+<summary> Détail </summary>
+
+_Description:_ <br>
+
+L’utilisateur doit pouvoir entrer en contact avec un autre utilisateur par le biais d’un chat de communication écrit.<br>
+</details>
+
+---
+### **_-US05 : Communication vocal(VoIp)**
 
 En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’aide/ que j’aide par le biais de message ou d’appel vocaux ou vidéo, afin de me faire une idée plus concrète de qui est la personne que j’aide/ qui m’aide.
 
@@ -295,7 +308,17 @@ En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’
 
 _Description:_ <br>
 
-L’idée ici est de faire en sorte que dans le chat, il y ait moyen d’envoyer des messages vocaux et de passer des appels vocaux/vidéo. 
+le client souhaite un application qui permet à ses utilisateurs de communiquer ensemble via un chat vocal, ou encore d'envoyer des vidéo/photos et des enregistrement sonore.<br>
+
+_Critères d'acceptation :_ <br>
+
+- cliquer sur le bouton symbole de téléphone permet de lancer l'appel vocal/vidéo. <br>
+- cliquer sur le bouton micro (hors vocal) permet de lancer un enregistrement vocal. <br>
+- cliquer sur le bouton caméra permet de se capturer pour envoyer un vidéo ou une photo. <br>
+- En vocal être capable de couper la vidéo et de la relancer. <br>
+- En vocal être capable de couper son son et de le relancer. <br>
+- En vocal pouvoir raccrocher. <br>
+
 </details>
 
 ---
@@ -491,7 +514,6 @@ En tant qu’utilisateur, je souhaite avec son accord obtenir des informations p
 
 _Description :_ <br>
 Les utilisateurs doivent avoir accès à une information de géolocalisation et un guidage GPS doit pouvoir se lancer lorsque la personne qui aide veut pouvoir se rendre chez la personne qu’il/elle aide. <br>
-(Maxime De Cock)
 </details>
 
 ---
