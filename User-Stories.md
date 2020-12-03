@@ -299,7 +299,7 @@ L’utilisateur doit pouvoir entrer en contact avec un autre utilisateur par le 
 </details>
 
 ---
-### **_-US05 : Communication vocal(VoIp)**
+### **_-US05.1 : Communication vocal(VoIp)**
 
 En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’aide/ que j’aide par le biais de message ou d’appel vocaux ou vidéo, afin de me faire une idée plus concrète de qui est la personne que j’aide/ qui m’aide.
 
@@ -318,7 +318,7 @@ _Critères d'acceptation :_ <br>
 - En vocal être capable de couper la vidéo et de la relancer. <br>
 - En vocal être capable de couper son son et de le relancer. <br>
 - En vocal pouvoir raccrocher. <br>
-
+(Maxime De Cock)<br>
 </details>
 
 ---
