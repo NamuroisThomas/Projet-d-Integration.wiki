@@ -129,11 +129,19 @@ En tant qu’utilisateur, je souhaite pouvoir afficher une demande d'aide sur le
 <summary> Détail </summary>
 
 _Description :_ <br>
-La demande d’aide devrait se faire à partir d’un bouton présent sur le site web, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
-Si l’un des champs n’est pas rempli, le bouton n’est pas cliquable. 
+L'accès à la page de demande se fait via le bouton "<-" Demander une aide "->" situé dans la barre de navigation.<br>
+Cette page présente un formulaire dans lequel l’utilisateur peut écrire les informations concernant sa demande. Les champs Intitulé, Description, Catégorie, Date, Défraiement et Code postal sont obligatoires. Afin de faciliter l'encodage et le tri par la suite, un menu déroulant est disponible pour la catégorie, le code postal et le défraiement. Un calendrier permet de choisir la date.
+Si l’un des champs n’est pas rempli, le bouton "<-" Enregistrer "->" n’est pas cliquable. 
 Lors de l’envoi un pop-up annonce que la tâche est envoyée à la base de données.
 
-La méthode utilisée pour l’inscription des demandes est la méthode POST demande venant de l’API. Cette méthode demande les informations suivantes : l'id de l'utilisateur, titre de la demande, description de la demande, catégorie et code postal. <br>
+La méthode utilisée pour l’introduction des demandes est la méthode POST demande de l’API. Cette méthode demande les informations suivantes : l'id de l'utilisateur, titre de la demande, description de la demande, catégorie, défraiement et code postal. <br>
+L'URL de la méthode est : 
+- "http://62.210.130.145:3000/demande"
+
+_Critères d'acceptation :_<br>
+Quand on clique sur le bouton "<-" Demander une aide "->" dans la barre de navigation, on arrive sur le formulaire.<br>
+Tous les champs doivent être remplis pour pouvoir envoyer la demande, sinon le bouton "<-" Enregistrer "->" est bloqué.<br>
+Un pop-up affiche que la demande est bien introduite dans la base de données.<br>
 
 _Maquette :_ <br>
 ![demaide des aides](https://github.com/NamuroisThomas/Projet-d-Integration/blob/BrianL/CodeWeb/src/assets/img/svg/demandeAide.png)
