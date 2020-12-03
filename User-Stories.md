@@ -269,15 +269,16 @@ URL est la même que l'US04 : liste demande d'aide : <br>
 
 ---
 
-### **_-US05 : Accepter une demande**
+### **_-US05 : Voip chat vocal**
 
-En tant qu'utilisateur, je souhaite pouvoir accepter une demande d'aide afin d'aider une autre personne.
+En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’aide/ que j’aide par le biais de message ou d’appel vocaux ou vidéo, afin de me faire une idée plus concrète de qui est la personne que j’aide/ qui m’aide.
 
 <details>
 <summary> Détail </summary>
 
 _Description:_ <br>
-Au niveau de la liste des demandes, il doit y avoir un bouton pour accepter la demande voulue. Lorsque on clique sur cette demande, la valeur "AcceptePar" de la demande doit être modifiée pour contenir l'id de l'utilisateur ayant accepter cette demande.
+
+L’idée ici est de faire en sorte que dans le chat, il y ait moyen d’envoyer des messages vocaux et de passer des appels vocaux/vidéo. 
 </details>
 
 ---
