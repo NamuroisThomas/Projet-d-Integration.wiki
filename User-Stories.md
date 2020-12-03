@@ -147,7 +147,7 @@ Les différents champs :
 - La catégorie est un menu déroulant des catégories déjà présentes dans la base de données
 - La date est un champ date avec la possibilité d'utiliser un calendrier
 - Le défraiement est un menu déroulant avec soit Oui soit Non
-- Le code postal est un menu déroulant dans lequel on peut écrire le début d'un code postal pour filtrer ceux affichés
+- Le code postal est un menu déroulant dans lequel on peut écrire le début d'un code postal pour filtrer ceux affichés<br>
 Un pop-up affiche que la demande est bien introduite dans la base de données.<br>
 
 _Maquette :_ <br>
