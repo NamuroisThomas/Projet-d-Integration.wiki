@@ -2,6 +2,16 @@
 - https://dzone.com/articles/tutorial-connect-your-angular-app-to-mysql
 - https://www.sitepoint.com/angular-rxjs-create-api-service-rest-backend/
 - https://www.techiediaries.com/angular/angular-8-7-tutorial-example-rest-api-httpclient-get-ngfor/
+- https://www.ukonline.be/programmation/html/tutoriel/chapitre6/page2.php
+- https://jasonwatmore.com/fr/post/2019/06/10/angular-8-tutoriel-et-exemple-sur-lenregistrement-et-lauthentification-des-utilisateurs
+- https://primefaces.org/primeng/showcase/#/rating
+- https://medium.com/@babatundelamidi/build-an-angular-contact-form-and-post-data-to-email-7b7327e56ad3
+- https://blog.sodifrance.fr/angular-4-gestion-de-lauthentification-et-des-habilitations/
+- https://stackoverflow.com/questions/58499341/order-by-start-date-on-ngfor-angular
+- https://getbootstrap.com/docs/4.0/getting-started/introduction/
+- https://www.npmjs.com/package/jw-angular-pagination
+- https://mdbootstrap.com/docs/angular/css/background-image/
+
 
 
 # MySQL
