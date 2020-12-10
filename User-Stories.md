@@ -307,24 +307,39 @@ _Critères d'acceptation :_ <br>
 ---
 ### **_-US05.1 : Communication vocal(VoIp)_**
 
-En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’aide/ que j’aide par le biais de message ou d’appel vocaux ou vidéo, afin de me faire une idée plus concrète de qui est la personne que j’aide/ qui m’aide.
+En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’aide/ que j’aide par le biais de message ou d’appel vocaux, afin de me faire une idée plus concrète de qui est la personne que j’aide/ qui m’aide.
 
 <details>
 <summary> Détail </summary>
 
 _Description:_ <br>
 
-le client souhaite un application qui permet à ses utilisateurs de communiquer ensemble via un chat vocal, ou encore d'envoyer des vidéo/photos et des enregistrement sonore.<br>
+le client souhaite un application qui permet à ses utilisateurs de communiquer ensemble via un chat vocal.<br>
 
 _Critères d'acceptation :_ <br>
 
 - cliquer sur le bouton symbole de téléphone permet de lancer l'appel vocal/vidéo. <br>
-- cliquer sur le bouton micro (hors vocal) permet de lancer un enregistrement vocal. <br>
-- cliquer sur le bouton caméra permet de se capturer pour envoyer un vidéo ou une photo. <br>
-- En vocal être capable de couper la vidéo et de la relancer. <br>
 - En vocal être capable de couper son son et de le relancer. <br>
 - En vocal pouvoir raccrocher. <br>
 (Maxime De Cock)<br>
+</details>
+
+
+### **_-US05.2 : Communication vidéo(VoIp)_**
+
+En tant qu’utilisateur, je souhaite pouvoir voir la personne avec qui je discute afin de mieux discerner qui est le personne que j'aide/qui m'aide.
+
+<details>
+<summary> Détail </summary>
+
+_Description:_ <br>
+
+le client souhaite un application qui permet à ses utilisateurs de communiquer ensemble via un chat vidéo.<br>
+
+_Critères d'acceptation :_ <br>
+
+- cliquer sur le bouton symbole de téléphone permet de lancer l'appel vidéo. <br>
+- En vocal être capable de couper la vidéo et de la relancer. <br>
 </details>
 
 ---
