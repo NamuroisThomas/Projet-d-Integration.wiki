@@ -13,7 +13,8 @@ Certes, React aurais pu également répondre à ses besoins, mais ayant déjà f
 
 
 # DB
-
+Notre choix s'est porté sur l'utilisation de MySQL server pour créer notre base de données. Ce choix s'est fait sur plusieurs critères.
+Tout d'abord, c'est un langage que nous avons déjà beaucoup utilisé par le passé. C'est également une manière d'être sur que notre base de données puisse être maintenue sur le long terme car il est fort peu probable que Oracle fasse faillite. Les documentations et faq concernant MySQL sont nombreux, ce qui permet de trouver facilement les réponses à nos questions.
 
 
 # API
