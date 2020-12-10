@@ -185,11 +185,28 @@ Le serveur VoIP est configuré mais nécessite encore des tests.<br>
 Le wiki demande encore de l'investissement de tous les membres.<br>
 
 ## Démo du 03/12
+La démonstration s'est déroulée très rapidement, seuls quatre membres ont pu démontrer ce qu'ils avaient fait ce sprint ci.
+- Simon a démontré la connexion, inscription, affichage des demandes sur l'application mobile.
+- Brian a démontré la liste des demandes d'aide ainsi que la pagination qui a été mise en place.
+- Gaëtan a démontré la demande d'aide et que celle-ci s'enregistre bien dans la base de données.
+- François a démontré le chat écrit qu'il a développé et que nous devons encore intégrer au site global.
+- Maxime a présenté un prototype de VoIP qui doit encore être amélioré.
 
 
 ## Réunion du 03/12
-Sprint rétrospective : 
+Sprint rétrospective : <br>
+Quasi tout le monde a finit ses US qui lui était attribuées, il reste cependant de la mise en commun à faire pour le chat afin qu'il ne soit pas implémenté à part mais intégré au site.<br>
+Tout le monde doit maintenant se concetrer sur le chat et les rapports.<br>
 
-Préparation pour la démo du finale : 
+
+Préparation pour la démo du finale : <br>
+François et Maxime finissent le chat écrit et vocal sur l'appli web pour la démo finale.<br>
+Brian et Gaëtan sécurisent le formulaire de contact avec un captcha.<br>
+Thomas et Simon terminent l'affichage des demandes d'aides.<br>
 
 
+## Réunion du 07/12
+Gaëtan et Brian ont travaillé sur le captcha.
+
+## Réunion du 10/12
+Mise en commun du chat écrit et du site web en cours.
