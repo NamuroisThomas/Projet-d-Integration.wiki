@@ -315,7 +315,7 @@ En tant qu’utilisateur, je souhaite pouvoir discuter avec la personne qui m’
 _Description:_ <br>
 
 le client souhaite un application qui permet à ses utilisateurs de communiquer ensemble via un chat vocal.<br>
-
+Par le biais de l'installation d'un SIP qui sera relié au serveur VOIP sur le site web, le client pourra communiquer en appel vocal avec un autre client.<br>
 _Critères d'acceptation :_ <br>
 
 - cliquer sur le bouton symbole de téléphone permet de lancer l'appel vocal/vidéo. <br>
@@ -324,6 +324,7 @@ _Critères d'acceptation :_ <br>
 (Maxime De Cock)<br>
 </details>
 
+---
 
 ### **_-US05.2 : Communication vidéo(VoIp)_**
 
@@ -335,7 +336,7 @@ En tant qu’utilisateur, je souhaite pouvoir voir la personne avec qui je discu
 _Description:_ <br>
 
 le client souhaite un application qui permet à ses utilisateurs de communiquer ensemble via un chat vidéo.<br>
-
+Par le biais de l'installation d'un SIP qui sera relié au serveur VOIP sur le site web, le client pourra communiquer en appel vidéo avec un autre client.
 _Critères d'acceptation :_ <br>
 
 - cliquer sur le bouton symbole de téléphone permet de lancer l'appel vidéo. <br>
