@@ -184,6 +184,7 @@ En tant qu’utilisateur, je souhaite avoir un affichage contenant une liste des
 <summary> Détail </summary>
 
 _Description :_ <br>
+Le bouton pour y accéder se trouve dans la barre de navigation.
 L’affichage en question ne doit pas contenir toutes les demandes en une seule page, cela ralentirait l’affichage du au nombre conséquent de demandes attendues par le client, on a donc décidé d'entre mettre 10 demandes par pages. <br>
 Cet affichage doit se faire sous la forme de liste affichant le titre, la date, la catégorie, un bouton détail et un bouton pour accepter la demande.<br>
 Au dessus de la liste, plusieurs boutons aligné qui sert à filtrer les demandes. Les différents boutons sont : "tout", "ordre par date du plus récent au plus ancien", "désordre par date du plus ancien au plus récent", "si il y a un défraiement", "demande accepté", et une liste déroulante avec toutes les catégories. <br>
