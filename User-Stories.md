@@ -116,6 +116,10 @@ Si l’adresse mail n’est pas connue, l’application affiche un message avec 
 Si l’adresse est correcte, mais que le mot de passe est incorrect, l’application affiche un pop-up avec l’information « mot de passe incorrect. ».  
 
 Dans cette situation nous allons, via le script php et une classe java, comparer les informations encodés dans l'application par l'utilisateur, avec les informations présentes dans la bases de données. L'utilisateur pourra se connecter seulement si les informations qu'il a encodé correspondent à une des entrées dans la base de données.<br>
+Critère d'acceptation: <br>
+Dans le premier écran de l'application, un bouton "Connexion" est présent, celui-ci dirige vers un nouvel écran permettant de se connecter. Deux champs sont présent, le champs "mail" doit être rempli afin de correspondre à une adresse mail contenue dans la base de données, si, celle-ci est incorrect, lors de la validation de connexion, un pop-up doit apparaître annonçant que le mail est incorrect.<br>
+Si le mail est correct mais que le mot de passe est incorrect, un pop-up doit également apparaître. Si le mot de passe est correct, le connexion se déroule normalement et mène à un écran "home" contenant par défaut la listes des demandes.<br>
+Le champs mail, doit obligatoirement reçevoir un string de type mail (exemple@exemple.com), et le champ mot de passe peut reçevoir n'importe quel chaîne de caractère.
 (Simon Magnes)
 
  </details>
