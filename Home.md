@@ -24,7 +24,7 @@ Welcome to the Projet-d-Integration wiki!
 ## 3.6 Bonne pratique / linter
 
 ## 4.3 [Documentation API](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/4-API)
-[documentation postman de l'API]((https://documenter.getpostman.com/view/10844583/TVmPBckR#98563ab7-2913-4c7f-9f76-f44947749084))
+[documentation postman de l'API](https://documenter.getpostman.com/view/10844583/TVmPBckR#98563ab7-2913-4c7f-9f76-f44947749084)
 
 ## 4.8 Configuration serveur
 
