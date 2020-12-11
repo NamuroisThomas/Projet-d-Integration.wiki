@@ -3,17 +3,17 @@ Welcome to the Projet-d-Integration wiki!
 
 ## 1.2 [Point d'amélioration](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.2-liste-d'amélioration)
 
-## 2.1 [Description du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/Description-du-sujet)
+## 2.1 [Description du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.1-Description-du-sujet)
 
 ## 2.2 [Backlog / Userstory](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/User-Stories)
 
 ## 2.5 Intéraction client (optionnel)
 
-## 2.6 [Choix technologique](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/Choix-Technologiques)
+## 2.6 [Choix technologique](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.6-Choix-Technologiques)
 
 ## 2.7 [Documentation et schéma](https://github.com/NamuroisThomas/Projet-d-Integration/tree/master/Documents/Maquettes%20page%20web)
 
-## 3. [Retrospective](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/Déroulement-du-projet)
+## 3. [Retrospective](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/3-Déroulement-du-projet)
 
 ## 3.2 [Utilisation du git](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/3.2-Utilisation-du-git)
 
