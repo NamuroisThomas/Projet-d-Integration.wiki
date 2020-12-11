@@ -21,7 +21,7 @@ Welcome to the Projet-d-Integration wiki!
 
 ## 3.4 [Clockify](https://clockify.me/shared/5f6b3df440e1787995ae272d)
 
-## 3.6 Bonne pratique / linter
+## 3.6 [Bonne pratique / linter](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/3.6-bonne-pratique)
 
 ## 4.3 [Documentation API](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/4-API)
 [documentation postman de l'API](https://documenter.getpostman.com/view/10844583/TVmPBckR#98563ab7-2913-4c7f-9f76-f44947749084)
