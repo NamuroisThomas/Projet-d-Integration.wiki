@@ -5,7 +5,7 @@ Welcome to the Projet-d-Integration wiki!
 
 ## 2.1 [Description du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.1-Description-du-sujet)
 
-## 2.2 [Backlog / Userstory](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/User-Stories)
+## 2.2 [Backlog / Userstory](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.2-User-Stories)
 
 ## 2.5 Intéraction client (optionnel)
 
