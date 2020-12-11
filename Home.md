@@ -1,4 +1,4 @@
-Welcome to the Projet-d-Integration wiki!
+# Welcome to the Projet-d-Integration wiki!
 
 
 ## 1.2 [Point d'amélioration](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.2-liste-d'amélioration)
