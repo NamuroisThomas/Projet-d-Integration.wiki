@@ -175,6 +175,16 @@ _Description : _ <br>
 La création d'une nouvelle demande d’aide devrait se faire à partir d’un bouton présent sur la liste des demandes, il doit rediriger les utilisateurs à une page présentant un formulaire dans lequel l’utilisateur peut écrire des informations concernant leur demande à savoir nom de tâche, description, défraiement, catégorie de la tâche, le code postal du lieu dans lequel la tâche a été demandé.
 
 Lors de la création d'une nouvelle demande, nous récupérons et traitons les informations grâce à des class java. Pour envoyer les informations sur la base de données, nous passons par un script php;<br>
+
+Critères d'acceptation :<br>
+La fonctionnalité est valide lorsque l'utilisateur pourra avoir accès à un formulaire de demande d'aide via un bouton "nouvelle demande". Le formulaire devra contenir les champs suivant:<br>
+* Le titre de la demande via un champ texte.
+* La description via un champ texte.
+* Le montant du défraiement via un champ texte.
+* La catégorie correspondant à la demande via une liste des catégorie disponibles prédéfinie.
+* Le code postal de la zone ou la demande se passe.
+
+Un bouton "Nouvelle demande" doit permettre de valider la demande et de l'envoyer à la base de données et un bouton "Annuler" doit permettre d'annuler la création de la demande.
 (Thomas Namurois) 
 </details>
 
