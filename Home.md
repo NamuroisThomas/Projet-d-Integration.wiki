@@ -19,6 +19,16 @@ Welcome to the Projet-d-Integration wiki!
 
 ## 3.2 Utilisation du git
 
+* Thomas et Simon travaillent sur l'application mobile (équipe appli), ils ont commencé à travailler dans la même branche appelé "Simon" puis après quelques semaine, Thomas a décidé de travailler sur sa propre branche, ils push ensuite leur code dans la branche principale "Master"
+* Brian et François travaillent sur le site web (équipe web), ils travaillent sur la même branche "Brian L" et push leur code vers la branche principale "Master" avant les sprint review/coatching
+* Gaëtan et Maxime travaillent sur l'API, la DB et les maquettes (équipe API), ils travaillent chacun sur leur propre branche "Gaetan" et "Maxime", Maxime a, ensuite, commit son code sur la branche de Gaetan et ils travaillent ensemble sur la même branche, il push leur code sur la branche principale "Master" avant les sprint review/coatching <br>
+
+Afin que tout le monde soit au courant des avancements de chaque sous-groupe, en plus du Trello, nous avons prévu un planning de réunion.
+* Lundi après-midi : réunion sur l'avancement du week-end
+* Mercredi après-midi : réunion préparatoire au coaching ou à la démo
+* Jeudi : Démo, coaching et réunion (cours) <br>
+Naturellement Simon a été désigné Product Owner car c'est lui qui a la meilleure vision de l'ensemble du projet. Gaëtan a été désigné Scrum Master afin de faciliter la vie à toute l'équipe en s'occupant du server et des rapports. Ces rôles n'ont pas été changés par la suite car cela convenait à tout le monde.
+
 ## 3.3 [Trello](https://trello.com/b/EK9LyOYb/projet-dintégration)
 
 ## 3.4 [Clockify](https://clockify.me/shared/5f6b3df440e1787995ae272d)
