@@ -34,7 +34,7 @@ Welcome to the Projet-d-Integration wiki!
 
 ## [7.1-2-3 Sécurité](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/7-Sécurité)
 
-## 7.4 Outils pour tester la sécurité
+## [7.4 Outils pour tester la sécurité](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/7-Sécurité)
 
 ## 7.5 GDPR
 
