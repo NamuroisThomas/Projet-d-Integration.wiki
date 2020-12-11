@@ -1,1 +1,50 @@
 Welcome to the Projet-d-Integration wiki!
+
+
+## 1.2 Point d'amélioration
+
+## 1.5 Aspect intéressant
+
+## 2.1 [Description du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/Description-du-sujet)
+
+## 2.2 [Backlog / Userstory](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/User-Stories)
+
+## 2.5 Intéraction client (optionnel)
+
+## 2.6 [Choix technologique](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/Choix-Technologiques)
+
+## 2.7 [Documentation et schéma](https://github.com/NamuroisThomas/Projet-d-Integration/tree/master/Documents/Maquettes%20page%20web)
+
+## 3. [Retrospective](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/Déroulement-du-projet)
+
+## 3.2 Utilisation du git
+
+## 3.3 [Trello](https://trello.com/b/EK9LyOYb/projet-dintégration)
+
+## 3.4 [Clockify](https://clockify.me/shared/5f6b3df440e1787995ae272d)
+
+## 3.6 Bonne pratique / linter
+
+## 4.3 [Documentation API](https://documenter.getpostman.com/view/10844583/TVmPBckR#98563ab7-2913-4c7f-9f76-f44947749084)
+
+## 4.8 Configuration serveur
+
+## 5.6 Outils de mesure métrique (optionnel)
+
+## 6.1-2-3 Test
+
+## 7.1-2-3 Sécurité 
+
+## 7.4 Outils pour tester la sécurité
+
+## 7.5 GDPR
+
+## 8.1 Modèle financier (optionnel)
+
+## 9.1 Outils et compte-rendu accessibilité du site
+
+
+
+
+
+
