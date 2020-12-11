@@ -1,7 +1,7 @@
 Welcome to the Projet-d-Integration wiki!
 
 
-## 1.2 [Point d'amélioration] (https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.2-liste-d'amélioration)
+## 1.2 [Point d'amélioration](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.2-liste-d'amélioration)
 
 ## 2.1 [Description du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/Description-du-sujet)
 
