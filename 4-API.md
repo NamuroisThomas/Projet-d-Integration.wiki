@@ -1,6 +1,13 @@
 # API
 
+La documentation de l'API a été faite avec Postman et est disponible à l'adresse suivante.
 https://documenter.getpostman.com/view/10844583/TVmPBckR#98563ab7-2913-4c7f-9f76-f44947749084
+
+L'API a également été testée via Postman. Des tests de rapidité, status et contenu ont été effectués.
+![Test API](https://user-images.githubusercontent.com/50208294/102009683-61e8a980-3d39-11eb-8ca9-1633f8f3e2dc.PNG)
+
+
+
 
 ## Racine de l'API
 
