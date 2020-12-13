@@ -19,10 +19,10 @@ Favorise également l'intergénérationnel car ce sont en général des plus jeu
 * aide pour refixer un cadre
 		
 Business model a évolué en agrandissant le panel de personnes concernées, à la base c'était pour des personnes handicapées pour au final être disponible pour toutes personnes ayant besoin d'aide, ce qui implique plus de comptes, de demandes donc il faudra un serveur plus puissant
-	
-	## Juridique 
-		Masquer un maximum les informations personnelles des utilisateurs tant qu'aucun accord n'a été trouvé entre demandeur et aidant
-		Vérification des comptes au moyen d'un numéro de téléphone pour limiter les personnes malveillantes et système de report pour signaler ceux-circulaire
+
+## Juridique 
+Masquer un maximum les informations personnelles des utilisateurs tant qu'aucun accord n'a été trouvé entre demandeur et aidant
+Vérification des comptes au moyen d'un numéro de téléphone pour limiter les personnes malveillantes et système de report pour signaler ceux-circulaire
 		
 		
 # 3. Le consommateur
@@ -38,19 +38,19 @@ Si des indépendants peuvent consacrer un peu de leur temps libre pour des petit
 * Mettre une FAQ pour aider aux problèmes courants
 * Police de caractère et taille suffisament grande pour personne malvoyante
 	
-Remarques aprés coaching :
-* Se différencier du groupe 4 en ciblant exclusivement les personens handicapées et leur famille dans un premier temps et ouvrir aux personnes agées dans un second temps
-* Il ne faudra pas hésiter à dire que nous ne sommes pas en concurence avec le groupe 4 mais plutot une complémentarité
+Remarques après coaching :
+* Se différencier du groupe 4 en ciblant exclusivement les personnes handicapées et leur famille dans un premier temps et ouvrir aux personnes agées dans un second temps
+* Il ne faudra pas hésiter à dire que nous ne sommes pas en concurrence avec le groupe 4 mais plutôt une complémentarité
 * Contacter des familles qui sont dans ce créneau la pour avoir leur besoins et retour sur l'application
-* Définir que nous voulons avant tout toucher des personnes en wallonie car principalement en francais
-	Calculer cette population sur base de chiffre (nbre de famille avec enfant handicapé)
+* Définir que nous voulons avant tout toucher des personnes en Wallonie car principalement en français
+	Calculer cette population sur base de chiffre (nombre de famille avec enfant handicapé)
 
 * Quel campagne de pub sera mise en place pour les demandeurs et les aidants <br>
-	-demandeurs : via des établissements qui les acceuilles <br>
-	-aideurs : les personnes qui les aide deja, voir les différents centre/action daide locale et leur proposer le projet <br>
-	- bouche à oreille pour la confiance <br>
+	-demandeurs : via des établissements qui les accueilles <br>
+	-aidants : les personnes qui les aide déjà, voir les différents centre/action daide locale et leur proposer le projet <br>
+	-bouche à oreille pour la confiance <br>
 	
-- Possibilité de subside ? via la région wallone, les mutuelles <br>
-- Comparaison avec le vrai Needhelp et en quoi on se démarque <br>
-- Comparaison habitatkangourou <br>
+- Possibilité de subside ? via la région wallonne, les mutuelles <br>
+- Comparaison avec le vrai NeedHelp et en quoi on se démarque <br>
+- Comparaison habitat kangourou <br>
 
