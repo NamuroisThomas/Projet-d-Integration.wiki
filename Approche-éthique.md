@@ -47,7 +47,7 @@ Remarques après coaching :
 
 * Quel campagne de pub sera mise en place pour les demandeurs et les aidants <br>
 	-demandeurs : via des établissements qui les accueilles <br>
-	-aidants : les personnes qui les aide déjà, voir les différents centre/action daide locale et leur proposer le projet <br>
+	-aidants : les personnes qui les aide déjà, voir les différents centre/action d'aide locale et leur proposer le projet <br>
 	-bouche à oreille pour la confiance <br>
 	
 - Possibilité de subside ? via la région wallonne, les mutuelles <br>
