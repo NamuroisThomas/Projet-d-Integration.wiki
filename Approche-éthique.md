@@ -29,17 +29,17 @@ Vérification des comptes au moyen d'un numéro de téléphone pour limiter les 
 
 Les personnes qui proposent leur aide sont directement acteurs car ce sont eux qui vont fournir les services.
 Les personnes pourront créer des liens afin de ne plus utiliser l'application à terme s'ils deviennent de bon amis,
-impact social très fort car création de lien entre l'aidant et le demandeur surtout si échange régulier entre eux, possibilté de chat / appel via l'application, la page web.
-Si des indépendants peuvent consacrer un peu de leur temps libre pour des petits travaux nécessitant du matériel pro, ce serait un plus sans que cela ne coute au demandeur.
+impact social très fort car création de lien entre l'aidant et le demandeur surtout si échange régulier entre eux, possibilité de chat / appel via l'application, la page web.
+Si des indépendants peuvent consacrer un peu de leur temps libre pour des petits travaux nécessitant du matériel pro, ce serait un plus sans que cela ne coûte au demandeur.
 	
 
 # 4. Le green-it : 
 * Faire une interface la plus simple pour que tout le monde s'y retrouve
 * Mettre une FAQ pour aider aux problèmes courants
-* Police de caractère et taille suffisament grande pour personne malvoyante
+* Police de caractère et taille suffisamment grande pour personne malvoyante
 	
 Remarques après coaching :
-* Se différencier du groupe 4 en ciblant exclusivement les personnes handicapées et leur famille dans un premier temps et ouvrir aux personnes agées dans un second temps
+* Se différencier du groupe 4 en ciblant exclusivement les personnes handicapées et leur famille dans un premier temps et ouvrir aux personnes âgées dans un second temps
 * Il ne faudra pas hésiter à dire que nous ne sommes pas en concurrence avec le groupe 4 mais plutôt une complémentarité
 * Contacter des familles qui sont dans ce créneau la pour avoir leur besoins et retour sur l'application
 * Définir que nous voulons avant tout toucher des personnes en Wallonie car principalement en français
