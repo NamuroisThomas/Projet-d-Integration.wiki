@@ -53,33 +53,57 @@ L'API GET demandes by idCateg se trouve à l'URL : ``` http://62.210.130.145:300
 
 #### GET demandes by idCodePostal
 Cette méthode permet de récupérer les différentes demandes qui ont un code postal spécifique.<br>
-L'API GET demandes by idCodePostal se trouve à l'URL : 
+L'API GET demandes by idCodePostal se trouve à l'URL : ``` http://62.210.130.145:3000/demandes?codePostal=[idCodePostal] ```, le paramètre [idCodePostal] est le code postal dont on souhaite les demandes.
+
+#### GET demandes by idUtilisateur
+Cette méthode permet de récupérer les différentes demandes d'un utilisateur spécifique.<br>
+L'API GET demandes by idUtilisateur se trouve à l'URL : ``` http://62.210.130.145:3000/demandes?utilisateur=[idUtilisateur] ```, le paramètre [idUtilisateur] est l'id de l'utilisateur dont on souhaite les demandes.
 
 
 ## API POST
 
 ### POST inscription
+Cette méthode permet d'inscrire un nouvel utilisateur dans la base de données.<br>
+L'API POST inscription se trouve sur l'URL : ``` http://62.210.130.145:3000/inscription```. Le formulaire passé en argument doit contenir les champs suivants : 
+- formInscriptionNom : qui contient le nom du nouvel utilisateur
+- formInscriptionPrenom : qui contient le prénom du nouvel utilisateur
+- formInscriptionMail : qui contient le mail du nouvel utilisateur
+- formInscriptionTel : qui contient le numéro de télephonne du nouvel utilisateur
+- formInscriptionMdp : qui contient le condensat du mot de passe du nouvel utilisateur
 
-L'API POST inscription se trouve sur l'URL : ``` http://62.210.130.145:3000/inscription```
-
-dans le cadre du projet cela nous permettra d'envoyer les données du formulaire d'inscription vers la table utilisateur  
+### POST profil
+Cette méthode permet à un utilisateur de modifier certaines données de son profil.<br>
+L'API POST profil se trouve à l'URL : ``` http://62.210.130.145:3000/profil```. Le formulaire passé en argument doit contenir les champs suivants :
+- formProfilIdUtilisateur : l'id de l'utilisateur dont il faut changer les données 
+- formProfilMailUtilisateur : permettant de changer son adresse mail
+- formProfilTelUtilisateur : permettant de changer son numéro de téléphone
+- formProfilDescriptionUtilisateur : permettant de changer sa description
 
 ### POST demande 
+Cette méthode permet d'ajouter une demande dans la base de données.<br>
+L'API POST demande se trouve sur l'URL : ``` http://62.210.130.145:3000/demande```. Le formulaire passé en argument doit contenir les champs suivants : 
+- formDemandeTitre : le titre de la demande
+- formDemandeDescription : la description plus précise de la demande
+- formDemandeDate : la date pour laquelle on souhaite que la demande soit faite
+- formDemandeIdUtilisateur : l'id de l'utilisateur qui fait la demande
+- formDemandeIdCategorie : l'id de la catégorie à laquelle la demande appartient
+- formDemandeDefraiement : si la demande propose un défraiement ou non
+- formDemandeIdCodePostal : le code postal du lieu où la demande se fait
 
-L'API POST inscription se trouve sur l'URL : ``` http://62.210.130.145:3000/demandes```
+### POST accepteDemande by idDemande
+Cette méthode permet d'attribuer une demande à un aidant.<br>
+L'API POST accepteDemande se trouve à l'URL :  ``` http://62.210.130.145:3000/accepteDemande```. Le formulaire passé en argument doit contenir les champs suivants : 
+- formAccepteDemandeIdAccepteur: l'id de l'utilisateur qui accepte la demande
+- formAccepteDemandeIdDemande : l'id de la demande qui est acceptée
 
-dans le cadre du projet cela nous permettra d'envoyer les données du formulaire de création de demande d'aide vers la table demandes 
-
-### POST demandeAccepte by demande
-
-dans le cadre du projet cela nous permettra d'envoyer à la base de données le fais que la tache est acceptée par un autre utilisateur 
-
-### POST avertissements by mail
-
-dans le cadre du projet cela nous permettra de mettre un avertissement à un utilisateur en fonction de son mail
---> cet avertissement 
+### POST desaccepteDemande by idDemande
+Cette méthode permet de désattribuer une demande.<br>
+L'API POST desaccepteDemande se trouve à l'URL :  ``` http://62.210.130.145:3000/desaccepteDemande```. Le formulaire passé en argument doit contenir les champs suivants : 
+- formAccepteDemandeIdDemande : l'id de la demande qui est acceptée
 
 
 ## API DELETE
-
+### DELETE demande by id
+Cette méthode permet de supprimer une demande de la base de données.<br>
+L'API DELETE demande se trouve à l'URL : ``` http://62.210.130.145:3000/demande?idDemande=[idDemande]``` , le paramètre [idDemande] permet de spécifier l'id de la demande que l'on souhaite supprimer.
 
