@@ -1,5 +1,5 @@
 # Schéma de la base de données
-![Diagramme](https://user-images.githubusercontent.com/50208294/95002360-46dc1980-05d3-11eb-95dc-e0a090df40a4.PNG)
+![diagramme new](https://user-images.githubusercontent.com/50208294/102095290-a6e90a80-3e23-11eb-8ea9-f227751ea9ec.png)
 
 
 # Explications du diagramme
@@ -23,6 +23,8 @@ La table _demandes_, elle contient toutes les demandes que les utilisateurs peuv
 - _idCategorie_ : il s'agit d'un _int_, il fait référence à la table _categories_, il permet de savoir dans quelle catégorie se situe la demande.
 - _defraiementDemande_ : il s'agit d'un _int_, qui agire comme un booléen pour déterminer si le demandeur est prêt à défraier l'aideur.
 - _idCodePostal_ : il s'agit d'un _int_, il fait référence à la table _codepostal_, il permet de savoir dans quelle commune la demande se situe.
+- _accepteDemande_ : il s'agit d'un _int_, il peut avoir deux états pour savoir si la demande est acceptée (0) ou non (1).
+- _acceptePar_ : il s'agit d'un _int_, il fait référence à la table _utilisateur_, il permet de savoir qui a accepté la demande.
 
 La table _evaluations_, elle contient les évaluations que les utilisateurs peuvent donner lorsqu'une demande est finie. Dans cette table, nous retrouvons : 
 - _idEvaluation_ : il s'agit d'un _int_, il permet de représenter de manière unique une évaluation, il est auto-incrémenté.
@@ -44,22 +46,3 @@ La table _codepostal_, elle contient tous les codes postaux de Belgique afin de 
 La table _status_, elle contient les différents status qu'un utilisateur peut avoir en utilisant notre application. Dans cette table, nous retrouvons : 
 - _idStatus_ : il s'agit d'un _int_, il permet d'identifier de manière unique un status.
 - _nomStatus_ : il s'agit d'un _varchar_, il traduit l'_idStatus_ en un status.
-
-
-
-# Évolution de la base de données
-## Première version de la base de données
-Ceci est la première version de la base de données qui a été mise en ligne. Elle doit pouvoir répondre aux premières user stories que nous comptons développer. La base de données sera amenée à évoluer au cours des différents sprints.
-<br>
-La première table dont nous avons besoin est une table permettant de stocker les utilisateurs, afin que l'user story 03 puisse être accomplie. La table _utilisateurs_ permettra aussi la conenction (US04)
-La seconde table dont nous avons besoin est la table _demandes_, afin que l'user story 06 puisse être accomplie.
-
-
-
-
-
-
-# Choix de MySQL
-Notre choix s'est porté sur l'utilisation de MySQL server pour créer notre base de données. Ce choix s'est fait sur plusieurs critères.<br>
-Tout d'abord, c'est un langage que nous avons déjà beaucoup utilisé par le passé. C'est également une manière d'être sur que notre base de données puisse être maintenue sur le long terme car il est fort peu probable que Oracle fasse faillite.
-Les documentations et faq concernant MySQL sont nombreux, ce qui permet de trouver facilement les réponses à nos questions.
