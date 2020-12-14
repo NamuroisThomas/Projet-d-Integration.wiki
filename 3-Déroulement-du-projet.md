@@ -135,7 +135,7 @@ Brian termine les différents filtres sur l'affichage des demandes en web (US04)
 Gaëtan et François préparent la présentation de l'aspect RSE du projet.
 
 ## Démo du 19/11
-Le client était très content de l'état d'avancement. 
+Le client était très content de l'état d'avancement. (jouer par Madame Vroman)
 - En effet, le web permet de s'inscrire, se connecter, voir la liste des demandes d'aides, accepter une demande d'aide et contacter notre page de support.
 - L'application mobile permet également de s'inscrire, de se connecter et de lister les demandes de la base de données.
 Le client souhaite que nous avancions pour la VoIP et ainsi que voir s'il y aurait moyen de trier sur base de la distance.
