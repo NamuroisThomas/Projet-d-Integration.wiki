@@ -1,8 +1,10 @@
-# 7.1-2-3 Sécurité 
+# Sécurité
+## Sécurtié web
 Pour la sécurité, nous avons décidé d'implémenter des mots de passe hashés et salés à l'aide de CryptoJS avec la méthode SHA256, nous avons également implémenté un système de captcha sur la page de contact à l'aide de recaptcha.
 
 Pour l'API, nous utilisons le CORS pour protéger les requêtes.
 
+## Sécurité serveur
 Ports ouverts : 
 - 22 pour la connexion ssh
 - 80 pour le script PHP
@@ -19,12 +21,13 @@ Pour bloquer des adresses IP malveillantes, nous avons installé Fail2Ban sur no
 
 Nous n'utilisons pas d'utilisateur root pour avoir accès à notre serveur mais un compte non administrateur. Pour pouvoir modifier le serveur, on doit passer par la commande _sudo_ .
 
+## Sécurité base de données
 Pour la base de données, nous avons un utilisateur spécifique pour notre projet, mais il possède uniquement les droits de base (SELECT, INSERT, UPDATE, DELETE) sur les tables et rien d'autre.
 
 
 ***
 
-# 7.4 Outils
+# Outils
 
 ## VirusTotal
 
