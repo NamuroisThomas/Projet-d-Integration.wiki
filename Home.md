@@ -4,7 +4,7 @@
 
 ## 1.2 [Point d'amélioration](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.2-Liste-d'améliorations)
 
-## 1.5 [Aspect intéressant du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.5-Aspect-intéressant-du-projet)
+## 1.5 [Aspect intéressant du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.5-Aspects-intéressants-du-projet)
 
 ## 2.1 [Description du projet](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.1-Description-du-sujet)
 
