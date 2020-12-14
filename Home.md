@@ -1,6 +1,6 @@
 # Welcome to the Projet-d-Integration wiki!
 
-# Évaluation : 
+# Évaluation pour le jeudi 10/12 : 
 
 ## 1.2 [Point d'amélioration](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.2-Liste-d'améliorations)
 
