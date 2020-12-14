@@ -211,3 +211,10 @@ Gaëtan et Brian ont travaillé sur le captcha.
 ## Réunion du 10/12
 Mise en commun du chat écrit et du site web en cours.<br>
 Lors du coaching, Monsieur Van Dormael nous a demandé de retravailler le trello. En effet, les userstories ne sont pas indiquées dans quel sprint elles ont été faites. De plus le wiki n'a été pas fait correctement pour ce jour, il faut donc le compléter. Il faut retravailler les points 2.6, 2.7, 3.2, 3.4, 3.6, 4.3 et tout ce qu'il y a après le 5
+
+## Réunion du 11/12
+Travail sur le wiki, mise à jour de la page home, création de plusieurs pages demandé pour la mise en ordre du wiki pour jeudi passé et utilisation de différents outils de sécurité et d'accessibilité
+
+## Réunion du 14/12
+Travail final du wiki et ajout du Google Analytics sur le site web
+
