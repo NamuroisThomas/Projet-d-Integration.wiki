@@ -10,6 +10,8 @@ Ports ouverts :
 - 3000 pour l'API
 - 4200 pour le site web
 
+Tout les ports sont en TCP.
+
 Pour bloquer des adresses IP malveillant, nous avons installer Fail2Ban sur notre serveur.
 
 Nous utilisons pas d'utilisateur root pour avoir accès à notre serveur mais un compte non administrateur. Pour pouvoir modifier le serveur, on doit passer par la commande _sudo_
