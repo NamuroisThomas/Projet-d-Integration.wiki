@@ -27,7 +27,7 @@
 ## 4.3 [Documentation API](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/4-API)
 [documentation postman de l'API](https://documenter.getpostman.com/view/10844583/TVmPBckR#98563ab7-2913-4c7f-9f76-f44947749084)
 
-## 4.8 Configuration serveur
+## 4.8 [Configuration serveur](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/4.8-Configuration-serveur)
 
 ## 5.6 Outils de mesure métrique (optionnel)
 
