@@ -1,7 +1,7 @@
 # 7.1-2-3 Sécurité 
 Pour la sécurité, on a décidé d'implémenter des mots de passe hashé et salé à l'aide de CryptoJS avec la méthode SHA256, on a également implémenter un système de captcha sur la page de contact à l'aide de recaptcha.
 
-
+Pour l'API, nous utilisons le CORS pour protéger les requêtes.
 ***
 
 # 7.4 Outils
