@@ -1,5 +1,6 @@
 # Welcome to the Projet-d-Integration wiki!
 
+# Évaluation : 
 
 ## 1.2 [Point d'amélioration](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/1.2-Liste-d'améliorations)
 
