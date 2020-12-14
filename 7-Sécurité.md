@@ -14,6 +14,8 @@ Pour bloquer des adresses IP malveillant, nous avons installer Fail2Ban sur notr
 
 Nous utilisons pas d'utilisateur root pour avoir accès à notre serveur mais un compte non administrateur. Pour pouvoir modifier le serveur, on doit passer par la commande _sudo_
 
+Pour la base de donnée, nous avons un utilisateur spécifique pour notre projet, mais il possède uniquement les droits de base sur les tables et rien d'autre (INSERT, DELETE, PUT, UPDATE).
+
 
 ***
 
