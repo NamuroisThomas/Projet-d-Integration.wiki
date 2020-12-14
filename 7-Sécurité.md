@@ -10,7 +10,7 @@ Ports ouverts :
 - 2000 pour Asterisk
 - 3000 pour l'API
 - 4200 pour le site web
-- 8080 pour le monitoring et paramétrage de Jenkins
+- 8080 pour le monitoring et paramétrage de Jenkins<br>
 Tout les ports sont en TCP.<br>
 ![Port scanner](https://user-images.githubusercontent.com/50208294/102093886-f75f6880-3e21-11eb-94ac-1f264b9b25a1.PNG)
 
