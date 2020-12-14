@@ -30,7 +30,7 @@
 
 ## 4.8 [Configuration serveur](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/4.8-Configuration-serveur)
 
-## 5.6 [Outils de mesure métrique (optionnel)](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/5.6-Mesure métrique)
+## 5.6 [Outils de mesure métrique (optionnel)](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/5.6-Mesure-métrique)
 
 ## 6.1-2-3 [Test](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/6.1-2-3-Test)
 
