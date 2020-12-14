@@ -10,7 +10,7 @@
 
 ## 2.2 [Backlog / Userstory](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.2-User-Stories)
 
-## 2.6 [Choix technologique](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.6-Choix-Technologiques)
+## 2.6 [Choix technologiques](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.6-Choix-Technologiques)
 
 ## 2.7 [Documentation et schéma](https://github.com/NamuroisThomas/Projet-d-Integration/tree/master/Documents/Maquettes%20page%20web)
 
