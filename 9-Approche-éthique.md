@@ -1,7 +1,7 @@
 # 1. Economie circulaire 
 Peu présent dans notre projet car pas de produit, cependant, le serveur ne sera pas jeter à la poubelle à la fin du projet car celui-ci sera réutilisé pour nos portfolios.
 	
-# 2. Economie de partage
+# 2. Economie de partage 
 Service pour aider toutes personnes dans le besoin, de manière plus simple et plus rapide qu'avec des ouvriers ou des titres services, car pas de nécessité de prendre rendez-vous et d'attendre une place de libre dans leur agenda et moins cher car sur base bénévole avec une possibilité de défraiement.
 Au plus il y aura d'utilisateurs, au plus le service pourra être rapide (plus de disponibilité partagée) et complet (plus de diversité de talents)
 Favorise également l'intergénérationnel car ce sont en général des plus jeunes qui aideront des plus âgées pour le jardinage, petits travaux, transports et inversement pour la couture, cuisine. <br>
