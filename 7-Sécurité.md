@@ -8,4 +8,6 @@ Pour l'API, nous utilisons le CORS pour protéger les requêtes.
 
 ## VirusTotal
 
+VirusTotal est un site web qui analyse les fichiers suspects et facilite la détection rapide des virus ou autres logiciels malveillants.
+
 ![](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/CodeWeb/src/assets/img/svg/virusTotal.png)
