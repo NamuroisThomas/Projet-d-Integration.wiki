@@ -38,7 +38,7 @@
 
 ## [7.4 Outils pour tester la sécurité](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/7-Sécurité)
 
-## 7.5 GDPR
+## [7.5 GDPR](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/7.5-GDPR)
 
 ## [8.1 Modèle financier (optionnel)](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/8.-Aspect-business)
 
