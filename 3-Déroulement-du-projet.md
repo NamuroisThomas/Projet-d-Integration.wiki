@@ -209,4 +209,5 @@ Thomas et Simon terminent l'affichage des demandes d'aides.<br>
 Gaëtan et Brian ont travaillé sur le captcha.
 
 ## Réunion du 10/12
-Mise en commun du chat écrit et du site web en cours. Monsieur Van Dormael nous a demandé de retravailler le trello, les userstory sont pas indiqué dans quel sprint ils ont été faites, le wiki n'a été pas fait correctement pour ce jour-ci, il faut donc le refaire. il faut retravailler le 2.6, 2.7, 3.2, 3.4, 3.6, 4.3 et tout ce qui a après le 5
+Mise en commun du chat écrit et du site web en cours.<br>
+Lors du coaching, Monsieur Van Dormael nous a demandé de retravailler le trello. En effet, les userstories ne sont pas indiquées dans quel sprint elles ont été faites. De plus le wiki n'a été pas fait correctement pour ce jour, il faut donc le compléter. Il faut retravailler les points 2.6, 2.7, 3.2, 3.4, 3.6, 4.3 et tout ce qu'il y a après le 5
