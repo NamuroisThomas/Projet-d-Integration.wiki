@@ -5,6 +5,8 @@ Pour l'API, nous utilisons le CORS pour protéger les requêtes.
 
 
 Ports ouverts : 
+- 3306 pour la base de donnée MySQL
+- 80 pour le script PHP
 - 8080 pour le monitoring et paramétrage de Jenkins
 - 22 pour la connexion ssh
 - 3000 pour l'API
