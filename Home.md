@@ -21,7 +21,7 @@
 ## 3.3 [Trello](https://trello.com/b/EK9LyOYb/projet-dintégration)
 
 ## 3.4 [Clockify](https://clockify.me/shared/5f6b3df440e1787995ae272d)
-[Schéma du clockify](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/3.4-Schéma-clockify)
+[Schéma du clockify](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/3.4-Schémas-clockify)
 
 ## 3.6 [Bonne pratique / linter](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/3.6-bonne-pratique)
 
