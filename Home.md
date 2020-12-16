@@ -12,7 +12,7 @@
 
 ## 2.6 [Choix technologiques](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/2.6-Choix-Technologiques)
 
-## 2.7 [Documentation et schéma](https://github.com/NamuroisThomas/Projet-d-Integration/tree/master/Documents/Maquettes%20page%20web)
+## 2.7 [Documentation et schéma](https://github.com/NamuroisThomas/Projet-d-Integration/tree/master/Documents)
 
 ## 3. [Retrospective](https://github.com/NamuroisThomas/Projet-d-Integration/wiki/3-Déroulement-du-projet)
 
