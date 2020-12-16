@@ -219,3 +219,6 @@ Travail sur le wiki, mise à jour de la page home, création de plusieurs pages 
 ## Réunion du 14/12
 Travail final du wiki et ajout du Google Analytics sur le site web
 
+## Réunion du 15/12
+Implémentation du chat sur le site web
+
