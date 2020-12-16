@@ -11,11 +11,9 @@
 - https://getbootstrap.com/docs/4.0/getting-started/introduction/
 - https://www.npmjs.com/package/jw-angular-pagination
 - https://mdbootstrap.com/docs/angular/css/background-image/
+- https://www.codingnepalweb.com/2020/04/responsive-menu-bar-in-html-css.html
 
 
-
-# MySQL
-- 
 
 # PHP / Apache
 - https://askubuntu.com/questions/1025667/apache2-welcome-page-not-showing
@@ -28,13 +26,19 @@
 
 # Android Studio
 
-* https://www.youtube.com/playlist?list=PLRR7wjtXb1cB-jibndUw-qv79O2KQkG6U
-* https://code.tutsplus.com/tutorials/how-to-create-an-android-chat-app-using-firebase--cms-27397
-* https://stackoverflow.com/questions/48351579/firebase-google-services-json-file
-* https://stackoverrun.com/fr/q/8833523
-* https://openclassrooms.com/fr/courses/4872916-creez-un-backend-scalable-et-performant-sur-firebase/4982771-implementez-un-chat-de-discussion
+- https://www.youtube.com/playlist?list=PLRR7wjtXb1cB-jibndUw-qv79O2KQkG6U
+- https://code.tutsplus.com/tutorials/how-to-create-an-android-chat-app-using-firebase--cms-27397
+- https://stackoverflow.com/questions/48351579/firebase-google-services-json-file
+- https://stackoverrun.com/fr/q/8833523
+- https://openclassrooms.com/fr/courses/4872916-creez-un-backend-scalable-et-performant-sur-firebase/4982771-implementez-un-chat-de-discussion
 
 # Sécurité
+- https://www.npmjs.com/package/ng-recaptcha
+- https://medium.com/@samuelhenshaw2020/recaptcha-v2-in-angular-8-with-back-end-verification-with-nodejs-9574f297fdef
+- https://linuxize.com/post/creating-a-self-signed-ssl-certificate/
+- https://medium.com/@munteanu210/how-to-install-an-ssl-certificate-on-node-js-e38448f0b9ba
+- https://howto.wared.fr/ubuntu-certificats-ssl-tls-certbot/
+- https://certbot.eff.org/all-instructions
 
 
 # API
