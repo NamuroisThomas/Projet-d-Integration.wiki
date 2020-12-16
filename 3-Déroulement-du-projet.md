@@ -170,7 +170,7 @@ Le web et l'API travaillent ensemble pour l'affichage en pagination et l'accepta
 ## Coaching du 26/11
 Présentation des Users Stories de Simon (US01M) Brian (US04W), François(US01W), Gaëtan(US03W).<br>
 Dans l'ensemble, les critères d'acceptation ne sont pas toujours bien définis dans une section à part de la US. Pas de présence des tests unitaires.<br>
-Rapport complet disponible [ici](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20coaching/RC%20-%20201116.txt)
+Rapport complet disponible [ici](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/Rapports%20coaching/RC%20-%20201126.txt)
 
 ## Cours du 26/11
 L'équipe qui travaille sur le chat (US05) doit avancer.<br>
