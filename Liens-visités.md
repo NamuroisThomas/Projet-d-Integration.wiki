@@ -44,7 +44,7 @@
 - https://levelup.gitconnected.com/fixing-cors-errors-with-angular-cli-proxy-e5e0ef143f85
 - https://www.youtube.com/watch?v=3JflsnMN3GQ&ab_channel=phpstepbystep
 - https://tutorialedge.net/javascript/angularjs/interacting-with-apis-using-http-angularjs/
-- 
+- https://learning.postman.com/docs/running-collections/using-newman-cli/integration-with-jenkins/
 - 
 
 # Intégration continue
