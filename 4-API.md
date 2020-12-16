@@ -59,6 +59,22 @@ L'API GET demandes by idCodePostal se trouve à l'URL : ``` http://62.210.130.14
 Cette méthode permet de récupérer les différentes demandes d'un utilisateur spécifique.<br>
 L'API GET demandes by idUtilisateur se trouve à l'URL : ``` http://62.210.130.145:3000/demandes?utilisateur=[idUtilisateur] ```, le paramètre [idUtilisateur] est l'id de l'utilisateur dont on souhaite les demandes.
 
+### GET demandes acceptées
+Cette méthode permet de récupérer les différentes demandes déjà acceptées, présentes en base de données.
+L'API GET demandes acceptées se trouve à l'URL : ``` http://62.210.130.145:3000/demandeAcceptee ```.
+
+### GET demandes non acceptées
+Cette méthode permet de récupérer les différentes demandes pas encore acceptées, présentes en base de données.
+L'API GET demandes non acceptées se trouve à l'URL : ``` http://62.210.130.145:3000/demandeNonAcceptee ```.
+
+### GET demandes defraiement
+Cette méthode permet de récupérer les différentes demandes ayant un défraiement, présentes en base de données.
+L'API GET demandes defraiement se trouve à l'URL : ``` http://62.210.130.145:3000/demandeDefraiement```.
+
+
+
+
+
 
 ## API POST
 
