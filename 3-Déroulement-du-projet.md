@@ -204,6 +204,7 @@ François et Maxime finissent le chat écrit et vocal sur l'appli web pour la d�
 Brian et Gaëtan sécurisent le formulaire de contact avec un captcha.<br>
 Thomas et Simon terminent l'affichage des demandes d'aides.<br>
 
+# Sprint final - 4 décembre au 18 décembre
 
 ## Réunion du 07/12
 Gaëtan et Brian ont travaillé sur le captcha.
