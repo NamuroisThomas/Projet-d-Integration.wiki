@@ -28,7 +28,11 @@
 
 # Android Studio
 
-
+* https://www.youtube.com/playlist?list=PLRR7wjtXb1cB-jibndUw-qv79O2KQkG6U
+* https://code.tutsplus.com/tutorials/how-to-create-an-android-chat-app-using-firebase--cms-27397
+* https://stackoverflow.com/questions/48351579/firebase-google-services-json-file
+* https://stackoverrun.com/fr/q/8833523
+* https://openclassrooms.com/fr/courses/4872916-creez-un-backend-scalable-et-performant-sur-firebase/4982771-implementez-un-chat-de-discussion
 
 # Sécurité
 
