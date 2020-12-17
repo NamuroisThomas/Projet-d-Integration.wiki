@@ -223,3 +223,6 @@ Travail final du wiki et ajout du Google Analytics sur le site web
 Implémentation du chat sur le site web
 test VoIP webrtc pour la communication avec SIPml5
 
+comme le montre cette photo la VoIP à rencontré des problèmes qui nous ont forcé à faire un retour en arrière pour pouvoir présenter quelque chose le jour de la présentation.
+
+![erreur VoIP SSL](https://github.com/NamuroisThomas/Projet-d-Integration/blob/master/Documents/error%20voip.png?raw=true)
