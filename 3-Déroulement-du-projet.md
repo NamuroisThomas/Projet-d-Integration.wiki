@@ -200,7 +200,7 @@ Tout le monde doit maintenant se concetrer sur le chat et les rapports.<br>
 
 
 Préparation pour la démo du finale : <br>
-François et Maxime finissent le chat écrit et vocal sur l'appli web pour la démo finale.<br>
+François et Maxime avancent sur le chat écrit et vocal sur l'appli web pour la démo finale.<br>
 Brian et Gaëtan sécurisent le formulaire de contact avec un captcha.<br>
 Thomas et Simon terminent l'affichage des demandes d'aides.<br>
 
@@ -221,4 +221,5 @@ Travail final du wiki et ajout du Google Analytics sur le site web
 
 ## Réunion du 15/12
 Implémentation du chat sur le site web
+test VoIP webrtc pour la communication avec SIPml5
 
